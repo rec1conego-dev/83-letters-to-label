@@ -1,0 +1,1817 @@
+[
+  {
+    "mail_id": 1,
+    "file": "001.eml",
+    "file_sha256": "b3db2a13ef1b0ffeaad224914ea141f4c2a69cdf4824531a4138b4b63144627c",
+    "message_id": "<fiction-001@letters.orbitworks.test>",
+    "has_valid_message_id": true,
+    "date": "2027-01-05T09:00:00+00:00",
+    "from": "roman@orbitworks.test",
+    "to": [
+      "vera@atelier.test"
+    ],
+    "author_role": "не установлена",
+    "subject": "Новая задача: комплект ORBIT",
+    "in_reply_to": null,
+    "references": [],
+    "group": "Текущий набор",
+    "group_reason": "упоминание артикула или названия текущего набора",
+    "stage": "Уточнение ТЗ",
+    "attachments": []
+  },
+  {
+    "mail_id": 2,
+    "file": "002.eml",
+    "file_sha256": "c50f6a05f348e0fb3b1e23fbeb03e9b1999391370afe0fd04f15e6e56f5f3cef",
+    "message_id": "<fiction-002@letters.orbitworks.test>",
+    "has_valid_message_id": true,
+    "date": "2027-01-06T09:00:00+00:00",
+    "from": "vera@atelier.test",
+    "to": [
+      "roman@orbitworks.test"
+    ],
+    "author_role": "не установлена",
+    "subject": "Re: Новая задача: комплект ORBIT",
+    "in_reply_to": "<fiction-001@letters.orbitworks.test>",
+    "references": [
+      "<fiction-001@letters.orbitworks.test>"
+    ],
+    "group": "Текущий набор",
+    "group_reason": "упоминание артикула или названия текущего набора",
+    "stage": "Постановка задачи",
+    "attachments": []
+  },
+  {
+    "mail_id": 3,
+    "file": "003.eml",
+    "file_sha256": "7d3cfe65fbccbc80fb1e5146a184cd147778001657002873432acf9bdc390e52",
+    "message_id": "<fiction-003@letters.orbitworks.test>",
+    "has_valid_message_id": true,
+    "date": "2027-01-07T09:00:00+00:00",
+    "from": "roman@orbitworks.test",
+    "to": [
+      "vera@atelier.test",
+      "nina@orbitworks.test"
+    ],
+    "author_role": "не установлена",
+    "subject": "Re: Новая задача: комплект ORBIT",
+    "in_reply_to": "<fiction-002@letters.orbitworks.test>",
+    "references": [
+      "<fiction-001@letters.orbitworks.test>",
+      "<fiction-002@letters.orbitworks.test>"
+    ],
+    "group": "Текущий набор",
+    "group_reason": "упоминание артикула или названия текущего набора",
+    "stage": "Уточнение ТЗ",
+    "attachments": []
+  },
+  {
+    "mail_id": 4,
+    "file": "004.eml",
+    "file_sha256": "3903d7f8f7ba1f527d31dfbeac7fe4c24700d844e2663da6872e6e8f9cde0af9",
+    "message_id": "<fiction-004@letters.orbitworks.test>",
+    "has_valid_message_id": true,
+    "date": "2027-01-08T09:00:00+00:00",
+    "from": "nina@orbitworks.test",
+    "to": [
+      "vera@atelier.test",
+      "roman@orbitworks.test"
+    ],
+    "author_role": "product_owner",
+    "subject": "Кто принимает решения по KIT-ORBIT-731",
+    "in_reply_to": null,
+    "references": [],
+    "group": "Текущий набор",
+    "group_reason": "упоминание артикула или названия текущего набора",
+    "stage": "Уточнение ТЗ",
+    "authority_scope": "страну происхождения компонентов, состав набора, номинальные объёмы компонентов и штрихкод набора",
+    "authority_mail_id": 4,
+    "attachments": []
+  },
+  {
+    "mail_id": 5,
+    "file": "005.eml",
+    "file_sha256": "2b0c08be867672a54082054d274d49ffdb7e9e207823265d6005e3a80c392f46",
+    "message_id": "<fiction-005@letters.orbitworks.test>",
+    "has_valid_message_id": true,
+    "date": "2027-01-09T09:00:00+00:00",
+    "from": "vera@atelier.test",
+    "to": [
+      "max@paperworks.test"
+    ],
+    "author_role": "не установлена",
+    "subject": "Параметры печати для нового комплекта",
+    "in_reply_to": null,
+    "references": [],
+    "group": "Текущий набор",
+    "group_reason": "упоминание артикула или названия текущего набора",
+    "stage": "Уточнение ТЗ",
+    "attachments": []
+  },
+  {
+    "mail_id": 6,
+    "file": "006.eml",
+    "file_sha256": "224db7036cef214ebf0c28c83bd5c64d34e03f720d0af870cdf15c014a4d433d",
+    "message_id": "<fiction-006@letters.orbitworks.test>",
+    "has_valid_message_id": true,
+    "date": "2027-01-10T09:00:00+00:00",
+    "from": "max@paperworks.test",
+    "to": [
+      "vera@atelier.test",
+      "roman@orbitworks.test"
+    ],
+    "author_role": "не установлена",
+    "subject": "Re: Параметры печати для нового комплекта",
+    "in_reply_to": "<fiction-005@letters.orbitworks.test>",
+    "references": [
+      "<fiction-005@letters.orbitworks.test>"
+    ],
+    "group": "Текущий набор",
+    "group_reason": "упоминание артикула или названия текущего набора",
+    "stage": "Уточнение ТЗ",
+    "attachments": [
+      {
+        "filename": "print-capabilities.txt",
+        "sha256": "cb7bb617d32b758e1c68d31612efb74134056ea0a4df5dba6917f9b06990375b",
+        "size_bytes": 177
+      }
+    ]
+  },
+  {
+    "mail_id": 7,
+    "file": "007.eml",
+    "file_sha256": "40c65d3cd0f460d3f459d85fa8f0dd52fa6e488651a635d560e11eb3f43e59ba",
+    "message_id": "<fiction-007@letters.orbitworks.test>",
+    "has_valid_message_id": true,
+    "date": "2027-01-11T09:00:00+00:00",
+    "from": "vera@atelier.test",
+    "to": [
+      "roman@orbitworks.test"
+    ],
+    "author_role": "не установлена",
+    "subject": "Ограничение или размер?",
+    "in_reply_to": null,
+    "references": [],
+    "group": "Текущий набор",
+    "group_reason": "упоминание артикула или названия текущего набора",
+    "stage": "Уточнение ТЗ",
+    "attachments": []
+  },
+  {
+    "mail_id": 8,
+    "file": "008.eml",
+    "file_sha256": "84fe61f2303ac4024a4603055a700b0d017f90c6dd7b40572ebb84579719da4b",
+    "message_id": "<fiction-008@letters.orbitworks.test>",
+    "has_valid_message_id": true,
+    "date": "2027-01-12T09:00:00+00:00",
+    "from": "dmitri@orbitworks.test",
+    "to": [
+      "vera@atelier.test",
+      "nina@orbitworks.test"
+    ],
+    "author_role": "не установлена",
+    "subject": "Выгрузка карточек для двух наборов",
+    "in_reply_to": null,
+    "references": [],
+    "group": "Текущий набор",
+    "group_reason": "упоминание артикула или названия текущего набора",
+    "stage": "Обсуждение макета",
+    "attachments": [
+      {
+        "filename": "catalog-v1.csv",
+        "sha256": "50f309ea490acef0065b51ad686257383702ef881986d61f7c3317697ded3841",
+        "size_bytes": 546
+      }
+    ]
+  },
+  {
+    "mail_id": 9,
+    "file": "009.eml",
+    "file_sha256": "67036f3ac463a58416f67e554ece1c5bb1e9e08dd1e6ab5ec8752adbf0bb1a9e",
+    "message_id": "<fiction-009@letters.orbitworks.test>",
+    "has_valid_message_id": true,
+    "date": "2027-01-13T09:00:00+00:00",
+    "from": "vera@atelier.test",
+    "to": [
+      "dmitri@orbitworks.test"
+    ],
+    "author_role": "не установлена",
+    "subject": "Уточнение строк каталога",
+    "in_reply_to": "<fiction-008@letters.orbitworks.test>",
+    "references": [
+      "<fiction-008@letters.orbitworks.test>"
+    ],
+    "group": "Текущий набор",
+    "group_reason": "упоминание артикула или названия текущего набора",
+    "stage": "Уточнение ТЗ",
+    "attachments": []
+  },
+  {
+    "mail_id": 10,
+    "file": "010.eml",
+    "file_sha256": "60d928ff5e35b898d8685882b1d45ec63673ed21152d6ef3435df7185aa766de",
+    "message_id": "<fiction-010@letters.orbitworks.test>",
+    "has_valid_message_id": true,
+    "date": "2027-01-14T09:00:00+00:00",
+    "from": "nina@orbitworks.test",
+    "to": [
+      "vera@atelier.test",
+      "roman@orbitworks.test"
+    ],
+    "author_role": "product_owner",
+    "subject": "Состав ORBIT",
+    "in_reply_to": null,
+    "references": [],
+    "group": "Текущий набор",
+    "group_reason": "упоминание артикула или названия текущего набора",
+    "stage": "Уточнение ТЗ",
+    "authority_scope": "страну происхождения компонентов, состав набора, номинальные объёмы компонентов и штрихкод набора",
+    "authority_mail_id": 4,
+    "attachments": []
+  },
+  {
+    "mail_id": 11,
+    "file": "011.eml",
+    "file_sha256": "afc65b198e620c99619b68fa9d01fec2e7c73b122133625ad858120279dae99e",
+    "message_id": "<fiction-011@letters.orbitworks.test>",
+    "has_valid_message_id": true,
+    "date": "2027-01-15T09:00:00+00:00",
+    "from": "alina@stockhouse.test",
+    "to": [
+      "roman@orbitworks.test"
+    ],
+    "author_role": "warehouse",
+    "subject": "План сборки KIT-ORBIT-731",
+    "in_reply_to": null,
+    "references": [],
+    "group": "Текущий набор",
+    "group_reason": "упоминание артикула или названия текущего набора",
+    "stage": "Прочее",
+    "attachments": []
+  },
+  {
+    "mail_id": 12,
+    "file": "012.eml",
+    "file_sha256": "c492a65d686935c6aaa0a49d68da76fd489b910ba56b5d2d300f2125f1a11f6a",
+    "message_id": "<fiction-012@letters.orbitworks.test>",
+    "has_valid_message_id": true,
+    "date": "2027-01-16T09:00:00+00:00",
+    "from": "vera@atelier.test",
+    "to": [
+      "dmitri@orbitworks.test",
+      "nina@orbitworks.test"
+    ],
+    "author_role": "не установлена",
+    "subject": "Страна изготовления масок",
+    "in_reply_to": null,
+    "references": [],
+    "group": "Прочее",
+    "group_reason": "нет привязки к набору",
+    "stage": "Уточнение ТЗ",
+    "attachments": []
+  },
+  {
+    "mail_id": 13,
+    "file": "013.eml",
+    "file_sha256": "741067991a14622b9935cede0a9a6e06dc7bb2edc0dd52b8fbd70c8af51b7447",
+    "message_id": "<fiction-013@letters.orbitworks.test>",
+    "has_valid_message_id": true,
+    "date": "2027-01-17T09:00:00+00:00",
+    "from": "dmitri@orbitworks.test",
+    "to": [
+      "vera@atelier.test",
+      "roman@orbitworks.test"
+    ],
+    "author_role": "не установлена",
+    "subject": "Re: Выгрузка карточек для двух наборов",
+    "in_reply_to": "<fiction-008@letters.orbitworks.test>",
+    "references": [
+      "<fiction-008@letters.orbitworks.test>"
+    ],
+    "group": "Текущий набор",
+    "group_reason": "упоминание артикула или названия текущего набора",
+    "stage": "Прочее",
+    "attachments": [
+      {
+        "filename": "catalog-v1.csv",
+        "sha256": "50f309ea490acef0065b51ad686257383702ef881986d61f7c3317697ded3841",
+        "size_bytes": 546
+      }
+    ]
+  },
+  {
+    "mail_id": 14,
+    "file": "014.eml",
+    "file_sha256": "9700067a783e179c157d9ad4a47e466d41e7a984b24a3d904e2a076f9c9c1ade",
+    "message_id": "<fiction-014@letters.orbitworks.test>",
+    "has_valid_message_id": true,
+    "date": "2027-01-18T09:00:00+00:00",
+    "from": "olga@qualitydesk.test",
+    "to": [
+      "vera@atelier.test"
+    ],
+    "author_role": "qa_compliance",
+    "subject": "Адрес не равен стране",
+    "in_reply_to": null,
+    "references": [],
+    "group": "Прочее",
+    "group_reason": "нет привязки к набору",
+    "stage": "Уточнение ТЗ",
+    "attachments": []
+  },
+  {
+    "mail_id": 15,
+    "file": "015.eml",
+    "file_sha256": "743ca706fd28570835630f5fb24b000f8e57fb39843d5c524333ccfcb62de68a",
+    "message_id": "<fiction-015@letters.orbitworks.test>",
+    "has_valid_message_id": true,
+    "date": "2027-01-19T09:00:00+00:00",
+    "from": "roman@orbitworks.test",
+    "to": [
+      "nina@orbitworks.test"
+    ],
+    "author_role": "не установлена",
+    "subject": "Кто сверит происхождение",
+    "in_reply_to": null,
+    "references": [],
+    "group": "Прочее",
+    "group_reason": "нет привязки к набору",
+    "stage": "Прочее",
+    "attachments": []
+  },
+  {
+    "mail_id": 16,
+    "file": "016.eml",
+    "file_sha256": "534e0ac84b0a484cef5b36d239642531a0d416e31c8a822f286b5d5cd2a2b36d",
+    "message_id": "<fiction-016@letters.orbitworks.test>",
+    "has_valid_message_id": true,
+    "date": "2027-01-20T09:00:00+00:00",
+    "from": "dmitri@orbitworks.test",
+    "to": [
+      "vera@atelier.test"
+    ],
+    "author_role": "не установлена",
+    "subject": "Каталожное название",
+    "in_reply_to": null,
+    "references": [],
+    "group": "Текущий набор",
+    "group_reason": "упоминание артикула или названия текущего набора",
+    "stage": "Прочее",
+    "attachments": []
+  },
+  {
+    "mail_id": 17,
+    "file": "017.eml",
+    "file_sha256": "1e9f58a25e53aa34567d9cd6bce5171c883a247e85612ccbd5d77a40c0518855",
+    "message_id": "<fiction-017@letters.orbitworks.test>",
+    "has_valid_message_id": true,
+    "date": "2027-01-21T09:00:00+00:00",
+    "from": "rita@branddesk.test",
+    "to": [
+      "vera@atelier.test",
+      "roman@orbitworks.test"
+    ],
+    "author_role": "brand_lead",
+    "subject": "Идея лицевого заголовка",
+    "in_reply_to": null,
+    "references": [],
+    "group": "Текущий набор",
+    "group_reason": "упоминание артикула или названия текущего набора",
+    "stage": "Прочее",
+    "attachments": [
+      {
+        "filename": "name-proposals.txt",
+        "sha256": "8df500610db14e0294fd26f3f38657e347c8325d5a02911d9afbd10e7da5ac52",
+        "size_bytes": 131
+      }
+    ]
+  },
+  {
+    "mail_id": 18,
+    "file": "018.eml",
+    "file_sha256": "f5d05ddf662e265be1d59ef0718bb3a71cd201e737d85e4952256861c51c6dac",
+    "message_id": "<fiction-018@letters.orbitworks.test>",
+    "has_valid_message_id": true,
+    "date": "2027-01-22T09:00:00+00:00",
+    "from": "vera@atelier.test",
+    "to": [
+      "roman@orbitworks.test",
+      "nina@orbitworks.test"
+    ],
+    "author_role": "не установлена",
+    "subject": "Нужно выбрать заголовок",
+    "in_reply_to": "<fiction-017@letters.orbitworks.test>",
+    "references": [
+      "<fiction-016@letters.orbitworks.test>",
+      "<fiction-017@letters.orbitworks.test>"
+    ],
+    "group": "Текущий набор",
+    "group_reason": "наследование от родительского письма 017.eml",
+    "stage": "Прочее",
+    "attachments": []
+  },
+  {
+    "mail_id": 19,
+    "file": "019.eml",
+    "file_sha256": "c37a4aea74093b64b21d5b75a2b1b94270f8e22eb0dbe658dacf7fb4f270879f",
+    "message_id": "<fiction-019@letters.orbitworks.test>",
+    "has_valid_message_id": true,
+    "date": "2027-01-23T09:00:00+00:00",
+    "from": "roman@orbitworks.test",
+    "to": [
+      "vera@atelier.test"
+    ],
+    "author_role": "не установлена",
+    "subject": "Re: Нужно выбрать заголовок",
+    "in_reply_to": "<fiction-018@letters.orbitworks.test>",
+    "references": [
+      "<fiction-016@letters.orbitworks.test>",
+      "<fiction-017@letters.orbitworks.test>",
+      "<fiction-018@letters.orbitworks.test>"
+    ],
+    "group": "Текущий набор",
+    "group_reason": "наследование от родительского письма 018.eml",
+    "stage": "Прочее",
+    "attachments": []
+  },
+  {
+    "mail_id": 20,
+    "file": "020.eml",
+    "file_sha256": "74035dc2811127c1e6b1dc907db158a490ed4d6b9e25e31c4afd07ead6559f1f",
+    "message_id": "<fiction-020@letters.orbitworks.test>",
+    "has_valid_message_id": true,
+    "date": "2027-01-24T09:00:00+00:00",
+    "from": "alina@stockhouse.test",
+    "to": [
+      "roman@orbitworks.test"
+    ],
+    "author_role": "warehouse",
+    "subject": "Внешняя коробка комплекта",
+    "in_reply_to": null,
+    "references": [],
+    "group": "Прочее",
+    "group_reason": "нет привязки к набору",
+    "stage": "Уточнение ТЗ",
+    "attachments": []
+  },
+  {
+    "mail_id": 21,
+    "file": "021.eml",
+    "file_sha256": "48386e9844954b5d1951cf8f53ba9823a5e44f2e1781e1ff92502cac93ca8d46",
+    "message_id": "<fiction-021@letters.orbitworks.test>",
+    "has_valid_message_id": true,
+    "date": "2027-01-25T09:00:00+00:00",
+    "from": "alina@stockhouse.test",
+    "to": [
+      "vera@atelier.test"
+    ],
+    "author_role": "warehouse",
+    "subject": "Спецификация короба",
+    "in_reply_to": null,
+    "references": [],
+    "group": "Текущий набор",
+    "group_reason": "упоминание артикула или названия текущего набора",
+    "stage": "Уточнение ТЗ",
+    "attachments": [
+      {
+        "filename": "carton-spec.csv",
+        "sha256": "a2f23cdb36b62f0e45671ea7de8bc8e84c735da87497c951cb7ea8c80aecc516",
+        "size_bytes": 108
+      }
+    ]
+  },
+  {
+    "mail_id": 22,
+    "file": "022.eml",
+    "file_sha256": "c55dc582565c3590d289a6e6bff1d51c63ec5c63ad875949b8ee505e00ad7415",
+    "message_id": "<fiction-022@letters.orbitworks.test>",
+    "has_valid_message_id": true,
+    "date": "2027-01-26T09:00:00+00:00",
+    "from": "vera@atelier.test",
+    "to": [
+      "alina@stockhouse.test"
+    ],
+    "author_role": "не установлена",
+    "subject": "Площадь на синем коробе",
+    "in_reply_to": "<fiction-021@letters.orbitworks.test>",
+    "references": [
+      "<fiction-021@letters.orbitworks.test>"
+    ],
+    "group": "Текущий набор",
+    "group_reason": "наследование от родительского письма 021.eml",
+    "stage": "Уточнение ТЗ",
+    "attachments": []
+  },
+  {
+    "mail_id": 23,
+    "file": "023.eml",
+    "file_sha256": "08ecda8efeacadfb06b5acc0bce59091025d519eaa2ea3dc06a9d87c7ae40ce4",
+    "message_id": "<fiction-023@letters.orbitworks.test>",
+    "has_valid_message_id": true,
+    "date": "2027-01-27T09:00:00+00:00",
+    "from": "alina@stockhouse.test",
+    "to": [
+      "vera@atelier.test"
+    ],
+    "author_role": "warehouse",
+    "subject": "Re: Площадь на синем коробе",
+    "in_reply_to": "<fiction-022@letters.orbitworks.test>",
+    "references": [
+      "<fiction-021@letters.orbitworks.test>",
+      "<fiction-022@letters.orbitworks.test>"
+    ],
+    "group": "Текущий набор",
+    "group_reason": "наследование от родительского письма 022.eml",
+    "stage": "Прочее",
+    "attachments": []
+  },
+  {
+    "mail_id": 24,
+    "file": "024.eml",
+    "file_sha256": "7b144b3d51c9810ad49746e1098cec307e77599fd14cfc38fd475c3458ef47eb",
+    "message_id": "<fiction-024@letters.orbitworks.test>",
+    "has_valid_message_id": true,
+    "date": "2027-01-28T09:00:00+00:00",
+    "from": "olga@qualitydesk.test",
+    "to": [
+      "vera@atelier.test"
+    ],
+    "author_role": "qa_compliance",
+    "subject": "Знаки на внешней упаковке",
+    "in_reply_to": null,
+    "references": [],
+    "group": "Текущий набор",
+    "group_reason": "упоминание артикула или названия текущего набора",
+    "stage": "Уточнение ТЗ",
+    "attachments": []
+  },
+  {
+    "mail_id": 25,
+    "file": "025.eml",
+    "file_sha256": "8ff90e90626f0b1dd10aa56e7d502360c69176653d29955d013218421761c334",
+    "message_id": "<fiction-025@letters.orbitworks.test>",
+    "has_valid_message_id": true,
+    "date": "2027-01-29T09:00:00+00:00",
+    "from": "vera@atelier.test",
+    "to": [
+      "olga@qualitydesk.test"
+    ],
+    "author_role": "не установлена",
+    "subject": "Нужны данные по материалу",
+    "in_reply_to": "<fiction-024@letters.orbitworks.test>",
+    "references": [
+      "<fiction-024@letters.orbitworks.test>"
+    ],
+    "group": "Текущий набор",
+    "group_reason": "наследование от родительского письма 024.eml",
+    "stage": "Обсуждение макета",
+    "attachments": []
+  },
+  {
+    "mail_id": 26,
+    "file": "026.eml",
+    "file_sha256": "a7cc428ecd171a38baf5a1c3001db43ef3b02944b965dc7068fb14cc3da27adf",
+    "message_id": "<fiction-026@letters.orbitworks.test>",
+    "has_valid_message_id": true,
+    "date": "2027-01-30T09:00:00+00:00",
+    "from": "vera@atelier.test",
+    "to": [
+      "max@paperworks.test"
+    ],
+    "author_role": "не установлена",
+    "subject": "Повторный вопрос о размере",
+    "in_reply_to": null,
+    "references": [],
+    "group": "Текущий набор",
+    "group_reason": "упоминание артикула или названия текущего набора",
+    "stage": "Уточнение ТЗ",
+    "attachments": []
+  },
+  {
+    "mail_id": 27,
+    "file": "027.eml",
+    "file_sha256": "54ed8137dee8f7454e2041437547efbf0906173157258fd4e6eeb969a994f75f",
+    "message_id": "<fiction-027@letters.orbitworks.test>",
+    "has_valid_message_id": true,
+    "date": "2027-01-31T09:00:00+00:00",
+    "from": "max@paperworks.test",
+    "to": [
+      "vera@atelier.test"
+    ],
+    "author_role": "не установлена",
+    "subject": "Re: Повторный вопрос о размере",
+    "in_reply_to": "<fiction-026@letters.orbitworks.test>",
+    "references": [
+      "<fiction-026@letters.orbitworks.test>"
+    ],
+    "group": "Текущий набор",
+    "group_reason": "наследование от родительского письма 026.eml",
+    "stage": "Обсуждение макета",
+    "attachments": []
+  },
+  {
+    "mail_id": 28,
+    "file": "028.eml",
+    "file_sha256": "6f9264a7b8b46119de27398e3bb5383510f22abfae87e8ab7cb342c6430e8176",
+    "message_id": "<fiction-028@letters.orbitworks.test>",
+    "has_valid_message_id": true,
+    "date": "2027-02-01T09:00:00+00:00",
+    "from": "ivan@supplylane.test",
+    "to": [
+      "vera@atelier.test",
+      "dmitri@orbitworks.test"
+    ],
+    "author_role": "не установлена",
+    "subject": "Справка по серии масок",
+    "in_reply_to": null,
+    "references": [],
+    "group": "Прочее",
+    "group_reason": "нет привязки к набору",
+    "stage": "Уточнение ТЗ",
+    "attachments": [
+      {
+        "filename": "origin-note.txt",
+        "sha256": "d73651a65fc43045c44f2dc731fe1b3909fb57ad53c54e192067d7623e8bbb8d",
+        "size_bytes": 293
+      }
+    ]
+  },
+  {
+    "mail_id": 29,
+    "file": "029.eml",
+    "file_sha256": "bcad5c9ed20c7aee6a2ecec6dce69d80891228439b78654403a12d17078e0719",
+    "message_id": "<fiction-029@letters.orbitworks.test>",
+    "has_valid_message_id": true,
+    "date": "2027-02-02T09:00:00+00:00",
+    "from": "vera@atelier.test",
+    "to": [
+      "olga@qualitydesk.test"
+    ],
+    "author_role": "не установлена",
+    "subject": "Можно ли принять справку поставщика?",
+    "in_reply_to": null,
+    "references": [],
+    "group": "Прочее",
+    "group_reason": "нет привязки к набору",
+    "stage": "Уточнение ТЗ",
+    "attachments": []
+  },
+  {
+    "mail_id": 30,
+    "file": "030.eml",
+    "file_sha256": "e08574c46169cfe233fcadd024973cc29bc173731dc21a11759bff3b5eccacb0",
+    "message_id": "<fiction-030@letters.orbitworks.test>",
+    "has_valid_message_id": true,
+    "date": "2027-02-03T09:00:00+00:00",
+    "from": "ivan@supplylane.test",
+    "to": [
+      "olga@qualitydesk.test",
+      "nina@orbitworks.test"
+    ],
+    "author_role": "не установлена",
+    "subject": "Дополнение к справке",
+    "in_reply_to": null,
+    "references": [],
+    "group": "Прочее",
+    "group_reason": "нет привязки к набору",
+    "stage": "Уточнение ТЗ",
+    "attachments": [
+      {
+        "filename": "origin-note.txt",
+        "sha256": "d73651a65fc43045c44f2dc731fe1b3909fb57ad53c54e192067d7623e8bbb8d",
+        "size_bytes": 293
+      }
+    ]
+  },
+  {
+    "mail_id": 31,
+    "file": "031.eml",
+    "file_sha256": "dcbc71eb23e8853eec0b07527bf3ea56f5ba87e58c1fb21e3ea46c7febc44b61",
+    "message_id": "<fiction-031@letters.orbitworks.test>",
+    "has_valid_message_id": true,
+    "date": "2027-02-04T09:00:00+00:00",
+    "from": "olga@qualitydesk.test",
+    "to": [
+      "vera@atelier.test"
+    ],
+    "author_role": "qa_compliance",
+    "subject": "Предложение не является выбором",
+    "in_reply_to": null,
+    "references": [],
+    "group": "Прочее",
+    "group_reason": "нет привязки к набору",
+    "stage": "Уточнение ТЗ",
+    "attachments": []
+  },
+  {
+    "mail_id": 32,
+    "file": "032.eml",
+    "file_sha256": "1537c58fdaa8ba8ebfc9eb0700049b5ceae07411d4906a38e4b89388c60c1ab1",
+    "message_id": "<fiction-032@letters.orbitworks.test>",
+    "has_valid_message_id": true,
+    "date": "2027-02-05T09:00:00+00:00",
+    "from": "vera@atelier.test",
+    "to": [
+      "ivan@supplylane.test"
+    ],
+    "author_role": "не установлена",
+    "subject": "Запрос маркировки",
+    "in_reply_to": null,
+    "references": [],
+    "group": "Прочее",
+    "group_reason": "нет привязки к набору",
+    "stage": "Уточнение ТЗ",
+    "attachments": []
+  },
+  {
+    "mail_id": 33,
+    "file": "033.eml",
+    "file_sha256": "8b631d780f968b6bf3ea7cbef3a2640db095537f35f13f4d2f5fbd6da40e363f",
+    "message_id": "<collision-77@vendors.test>",
+    "has_valid_message_id": true,
+    "date": "2027-02-06T09:00:00+00:00",
+    "from": "roman@orbitworks.test",
+    "to": [
+      "vera@atelier.test"
+    ],
+    "author_role": "не установлена",
+    "subject": "Повторное письмо о сроках",
+    "in_reply_to": null,
+    "references": [],
+    "group": "Прочее",
+    "group_reason": "нет привязки к набору",
+    "stage": "Уточнение ТЗ",
+    "attachments": []
+  },
+  {
+    "mail_id": 34,
+    "file": "034.eml",
+    "file_sha256": "a1f440c8ddc1ea06ae521e3fd346d475e5edde698cd31eaa5fd1776a4ea781fb",
+    "message_id": "<collision-77@vendors.test>",
+    "has_valid_message_id": true,
+    "date": "2027-02-07T09:00:00+00:00",
+    "from": "roman@orbitworks.test",
+    "to": [
+      "vera@atelier.test"
+    ],
+    "author_role": "не установлена",
+    "subject": "Повторное письмо о сроках",
+    "in_reply_to": null,
+    "references": [],
+    "group": "Прочее",
+    "group_reason": "нет привязки к набору",
+    "stage": "Прочее",
+    "attachments": []
+  },
+  {
+    "mail_id": 35,
+    "file": "035.eml",
+    "file_sha256": "97ae36ebdf9c3406762cba6e9257f4b8fd7da2d19aa22cceb23a1c8e9274f855",
+    "message_id": "<fiction-035@letters.orbitworks.test>",
+    "has_valid_message_id": true,
+    "date": "2027-02-08T09:00:00+00:00",
+    "from": "vera@atelier.test",
+    "to": [
+      "roman@orbitworks.test"
+    ],
+    "author_role": "не установлена",
+    "subject": "Зафиксировала коллизию идентификатора",
+    "in_reply_to": null,
+    "references": [],
+    "group": "Прочее",
+    "group_reason": "нет привязки к набору",
+    "stage": "Прочее",
+    "attachments": []
+  },
+  {
+    "mail_id": 36,
+    "file": "036.eml",
+    "file_sha256": "ede27a02dca27a7d3ab18531a340879200c810931d236839a480a538c3fc2b4f",
+    "message_id": "<fiction-036@letters.orbitworks.test>",
+    "has_valid_message_id": true,
+    "date": "2027-02-09T09:00:00+00:00",
+    "from": "dmitri@orbitworks.test",
+    "to": [
+      "vera@atelier.test"
+    ],
+    "author_role": "не установлена",
+    "subject": "Поля компонентов и составы",
+    "in_reply_to": null,
+    "references": [],
+    "group": "Текущий набор",
+    "group_reason": "упоминание артикула или названия текущего набора",
+    "stage": "Уточнение ТЗ",
+    "attachments": [
+      {
+        "filename": "component-labels.csv",
+        "sha256": "b6c600a4f6c2deba75a9a1cafd6ae695120e5c26ab6ed5aaad38efde7540dc7f",
+        "size_bytes": 570
+      }
+    ]
+  },
+  {
+    "mail_id": 37,
+    "file": "037.eml",
+    "file_sha256": "34fbbe3cdd91f22567ad0500e0a11c8b35e7093bfc36df42d59c1a684d2355e6",
+    "message_id": "<fiction-037@letters.orbitworks.test>",
+    "has_valid_message_id": true,
+    "date": "2027-02-10T09:00:00+00:00",
+    "from": "ivan@supplylane.test",
+    "to": [
+      "vera@atelier.test"
+    ],
+    "author_role": "не установлена",
+    "subject": "Повтор справки по маскам",
+    "in_reply_to": null,
+    "references": [],
+    "group": "Прочее",
+    "group_reason": "нет привязки к набору",
+    "stage": "Уточнение ТЗ",
+    "attachments": [
+      {
+        "filename": "origin-note.txt",
+        "sha256": "d73651a65fc43045c44f2dc731fe1b3909fb57ad53c54e192067d7623e8bbb8d",
+        "size_bytes": 293
+      }
+    ]
+  },
+  {
+    "mail_id": 38,
+    "file": "038.eml",
+    "file_sha256": "3791e3c2fec844820a34c258c7ab4540973a463d48af5adb3c75b4187dd539d7",
+    "message_id": "<fiction-038@letters.orbitworks.test>",
+    "has_valid_message_id": true,
+    "date": "2027-02-11T09:00:00+00:00",
+    "from": "nina@orbitworks.test",
+    "to": [
+      "vera@atelier.test",
+      "olga@qualitydesk.test",
+      "roman@orbitworks.test"
+    ],
+    "author_role": "product_owner",
+    "subject": "Решение по стране масок",
+    "in_reply_to": null,
+    "references": [],
+    "group": "Текущий набор",
+    "group_reason": "упоминание артикула или названия текущего набора",
+    "stage": "Уточнение ТЗ",
+    "authority_scope": "страну происхождения компонентов, состав набора, номинальные объёмы компонентов и штрихкод набора",
+    "authority_mail_id": 4,
+    "attachments": []
+  },
+  {
+    "mail_id": 39,
+    "file": "039.eml",
+    "file_sha256": "4568de4a5ba7cf81fa92f77f0916d336f52e41c41db8f678bde8cabde2c112bc",
+    "message_id": "<fiction-039@letters.orbitworks.test>",
+    "has_valid_message_id": true,
+    "date": "2027-02-12T09:00:00+00:00",
+    "from": "vera@atelier.test",
+    "to": [
+      "nina@orbitworks.test"
+    ],
+    "author_role": "не установлена",
+    "subject": "Подтвердите границы решения",
+    "in_reply_to": null,
+    "references": [],
+    "group": "Прочее",
+    "group_reason": "нет привязки к набору",
+    "stage": "Прочее",
+    "attachments": []
+  },
+  {
+    "mail_id": 40,
+    "file": "040.eml",
+    "file_sha256": "932b0c3867fbbc25b8566136f0d8b33899b4a444b40d17648e7127b36574d6a7",
+    "message_id": "<fiction-040@letters.orbitworks.test>",
+    "has_valid_message_id": true,
+    "date": "2027-02-13T09:00:00+00:00",
+    "from": "nina@orbitworks.test",
+    "to": [
+      "vera@atelier.test"
+    ],
+    "author_role": "product_owner",
+    "subject": "Re: Подтвердите границы решения",
+    "in_reply_to": "<fiction-039@letters.orbitworks.test>",
+    "references": [
+      "<fiction-038@letters.orbitworks.test>",
+      "<fiction-039@letters.orbitworks.test>"
+    ],
+    "group": "Текущий набор",
+    "group_reason": "упоминание артикула или названия текущего набора",
+    "stage": "Уточнение ТЗ",
+    "authority_scope": "страну происхождения компонентов, состав набора, номинальные объёмы компонентов и штрихкод набора",
+    "authority_mail_id": 4,
+    "attachments": []
+  },
+  {
+    "mail_id": 41,
+    "file": "041.eml",
+    "file_sha256": "8c28cf1174e9ee9dbbaf25a730ba083ab4832882ce79f01579dd73c953565b7e",
+    "message_id": "<fiction-041@letters.orbitworks.test>",
+    "has_valid_message_id": true,
+    "date": "2027-02-14T09:00:00+00:00",
+    "from": "rita@branddesk.test",
+    "to": [
+      "vera@atelier.test"
+    ],
+    "author_role": "brand_lead",
+    "subject": "Повтор вариантов заголовка",
+    "in_reply_to": null,
+    "references": [],
+    "group": "Текущий набор",
+    "group_reason": "упоминание артикула или названия текущего набора",
+    "stage": "Прочее",
+    "attachments": [
+      {
+        "filename": "name-proposals.txt",
+        "sha256": "8df500610db14e0294fd26f3f38657e347c8325d5a02911d9afbd10e7da5ac52",
+        "size_bytes": 131
+      }
+    ]
+  },
+  {
+    "mail_id": 42,
+    "file": "042.eml",
+    "file_sha256": "3271df26c6ea5a8138f7227d30651afcd4fb8ba1015bcbbdb3405e6571540768",
+    "message_id": "<fiction-042@letters.orbitworks.test>",
+    "has_valid_message_id": true,
+    "date": "2027-02-15T09:00:00+00:00",
+    "from": "vera@atelier.test",
+    "to": [
+      "roman@orbitworks.test"
+    ],
+    "author_role": "не установлена",
+    "subject": "Заголовок всё ещё не выбран",
+    "in_reply_to": null,
+    "references": [],
+    "group": "Прочее",
+    "group_reason": "нет привязки к набору",
+    "stage": "Прочее",
+    "attachments": []
+  },
+  {
+    "mail_id": 43,
+    "file": "043.eml",
+    "file_sha256": "41044e439210252b19b37bb02ad723c38e915acccfc59d756e5d8c75606d7b4b",
+    "message_id": "<fiction-043@letters.orbitworks.test>",
+    "has_valid_message_id": true,
+    "date": "2027-02-16T09:00:00+00:00",
+    "from": "roman@orbitworks.test",
+    "to": [
+      "vera@atelier.test",
+      "rita@branddesk.test"
+    ],
+    "author_role": "не установлена",
+    "subject": "Запрос решения по названию",
+    "in_reply_to": null,
+    "references": [],
+    "group": "Прочее",
+    "group_reason": "нет привязки к набору",
+    "stage": "Прочее",
+    "attachments": []
+  },
+  {
+    "mail_id": 44,
+    "file": "044.eml",
+    "file_sha256": "54be6e3074be46ae70a62228831f9717fef926f5f8b12670a386fad35c6fae0d",
+    "message_id": "<fiction-044@letters.orbitworks.test>",
+    "has_valid_message_id": true,
+    "date": "2027-02-17T09:00:00+00:00",
+    "from": "pavel@orbitworks.test",
+    "to": [
+      "max@paperworks.test"
+    ],
+    "author_role": "не установлена",
+    "subject": "Отдельный шаблон партии",
+    "in_reply_to": null,
+    "references": [],
+    "group": "Прочее",
+    "group_reason": "нет привязки к набору",
+    "stage": "Уточнение ТЗ",
+    "attachments": []
+  },
+  {
+    "mail_id": 45,
+    "file": "045.eml",
+    "file_sha256": "d9a6d23f11dc92b45ecbd711ef80eb77e1ae9c936d5126c35925eecfab6254bc",
+    "message_id": "<fiction-045@letters.orbitworks.test>",
+    "has_valid_message_id": true,
+    "date": "2027-02-18T09:00:00+00:00",
+    "from": "max@paperworks.test",
+    "to": [
+      "pavel@orbitworks.test"
+    ],
+    "author_role": "не установлена",
+    "subject": "Re: Отдельный шаблон партии",
+    "in_reply_to": "<fiction-044@letters.orbitworks.test>",
+    "references": [
+      "<fiction-044@letters.orbitworks.test>"
+    ],
+    "group": "Текущий набор",
+    "group_reason": "упоминание артикула или названия текущего набора",
+    "stage": "Уточнение ТЗ",
+    "attachments": [
+      {
+        "filename": "lot-template.txt",
+        "sha256": "5142825a813f2fe6dd531c1e99875a8f58421a5fd724d53b58a2785e7f7ba752",
+        "size_bytes": 180
+      }
+    ]
+  },
+  {
+    "mail_id": 46,
+    "file": "046.eml",
+    "file_sha256": "cb8d72fe713e020d5ae73ad9c5e04d587afbe6c0915b3ce9199980782420c774",
+    "message_id": "<fiction-046@letters.orbitworks.test>",
+    "has_valid_message_id": true,
+    "date": "2027-02-19T09:00:00+00:00",
+    "from": "vera@atelier.test",
+    "to": [
+      "pavel@orbitworks.test"
+    ],
+    "author_role": "не установлена",
+    "subject": "Разделяю два макета",
+    "in_reply_to": null,
+    "references": [],
+    "group": "Прочее",
+    "group_reason": "нет привязки к набору",
+    "stage": "Обсуждение макета",
+    "attachments": []
+  },
+  {
+    "mail_id": 47,
+    "file": "047.eml",
+    "file_sha256": "c037bc6902cae8b0b9a38d60415cd17371eeaa208096030c7b4d9e7865cf3f70",
+    "message_id": "<fiction-047@letters.orbitworks.test>",
+    "has_valid_message_id": true,
+    "date": "2027-02-20T09:00:00+00:00",
+    "from": "pavel@orbitworks.test",
+    "to": [
+      "vera@atelier.test"
+    ],
+    "author_role": "не установлена",
+    "subject": "Шаблон переменных данных готов",
+    "in_reply_to": null,
+    "references": [],
+    "group": "Текущий набор",
+    "group_reason": "упоминание артикула или названия текущего набора",
+    "stage": "Прочее",
+    "attachments": []
+  },
+  {
+    "mail_id": 48,
+    "file": "048.eml",
+    "file_sha256": "d74db2bc6d4df32de182584f1214c89b85c591e80f6e6ca08b9a80b87f6f0789",
+    "message_id": "<fiction-048@letters.orbitworks.test>",
+    "has_valid_message_id": true,
+    "date": "2027-02-21T09:00:00+00:00",
+    "from": "alina@stockhouse.test",
+    "to": [
+      "dmitri@orbitworks.test"
+    ],
+    "author_role": "warehouse",
+    "subject": "Маркировка комплектующих",
+    "in_reply_to": null,
+    "references": [],
+    "group": "Прочее",
+    "group_reason": "нет привязки к набору",
+    "stage": "Уточнение ТЗ",
+    "attachments": []
+  },
+  {
+    "mail_id": 49,
+    "file": "049.eml",
+    "file_sha256": "a3fd7d5304c557042d42694aa7b015f4c1244f2941cc52538654a9d7de95130d",
+    "message_id": "<fiction-049@letters.orbitworks.test>",
+    "has_valid_message_id": true,
+    "date": "2027-02-22T09:00:00+00:00",
+    "from": "dmitri@orbitworks.test",
+    "to": [
+      "alina@stockhouse.test",
+      "vera@atelier.test"
+    ],
+    "author_role": "не установлена",
+    "subject": "Код маркировки в карточках",
+    "in_reply_to": null,
+    "references": [],
+    "group": "Текущий набор",
+    "group_reason": "упоминание артикула или названия текущего набора",
+    "stage": "Уточнение ТЗ",
+    "attachments": [
+      {
+        "filename": "catalog-v1.csv",
+        "sha256": "50f309ea490acef0065b51ad686257383702ef881986d61f7c3317697ded3841",
+        "size_bytes": 546
+      }
+    ]
+  },
+  {
+    "mail_id": 50,
+    "file": "050.eml",
+    "file_sha256": "6d177324960d333630e46922b1e139961478ad49d8d7b264a5ce6f071a5e1b4d",
+    "message_id": "<fiction-050@letters.orbitworks.test>",
+    "has_valid_message_id": true,
+    "date": "2027-02-23T09:00:00+00:00",
+    "from": "alina@stockhouse.test",
+    "to": [
+      "vera@atelier.test",
+      "dmitri@orbitworks.test"
+    ],
+    "author_role": "warehouse",
+    "subject": "Результат складской выборки",
+    "in_reply_to": null,
+    "references": [],
+    "group": "Текущий набор",
+    "group_reason": "упоминание артикула или названия текущего набора",
+    "stage": "Уточнение ТЗ",
+    "attachments": [
+      {
+        "filename": "marking-stock.csv",
+        "sha256": "5b403cc6653f439b142db75b488a105a00ce634eac73344dbf013663deca4206",
+        "size_bytes": 154
+      }
+    ]
+  },
+  {
+    "mail_id": 51,
+    "file": "051.eml",
+    "file_sha256": "cca8397154bdcea55217d21a94126e1deb073d4c858572499e65434bdd2377ca",
+    "message_id": "<fiction-051@letters.orbitworks.test>",
+    "has_valid_message_id": true,
+    "date": "2027-02-24T09:00:00+00:00",
+    "from": "vera@atelier.test",
+    "to": [
+      "alina@stockhouse.test"
+    ],
+    "author_role": "не установлена",
+    "subject": "Противоречие по шампуню",
+    "in_reply_to": null,
+    "references": [],
+    "group": "Текущий набор",
+    "group_reason": "упоминание артикула или названия текущего набора",
+    "stage": "Прочее",
+    "attachments": []
+  },
+  {
+    "mail_id": 52,
+    "file": "052.eml",
+    "file_sha256": "fce7703666d3bb82f08e18d5f25dfd1d9fd18ef98557680da6a0af30f8553ee4",
+    "message_id": "<fiction-052@letters.orbitworks.test>",
+    "has_valid_message_id": true,
+    "date": "2027-02-25T09:00:00+00:00",
+    "from": "roman@orbitworks.test",
+    "to": [
+      "alina@stockhouse.test"
+    ],
+    "author_role": "не установлена",
+    "subject": "Попросите фото упаковки",
+    "in_reply_to": null,
+    "references": [],
+    "group": "Прочее",
+    "group_reason": "нет привязки к набору",
+    "stage": "Уточнение ТЗ",
+    "attachments": []
+  },
+  {
+    "mail_id": 53,
+    "file": "053.eml",
+    "file_sha256": "771ad7bd63a0dd428c78641ff8a22a00355a31e334722fd131658ebb1a06eeb5",
+    "message_id": "<fiction-053@letters.orbitworks.test>",
+    "has_valid_message_id": true,
+    "date": "2027-02-26T09:00:00+00:00",
+    "from": "alina@stockhouse.test",
+    "to": [
+      "roman@orbitworks.test"
+    ],
+    "author_role": "warehouse",
+    "subject": "Фото ещё не получены",
+    "in_reply_to": null,
+    "references": [],
+    "group": "Прочее",
+    "group_reason": "нет привязки к набору",
+    "stage": "Прочее",
+    "attachments": []
+  },
+  {
+    "mail_id": 54,
+    "file": "054.eml",
+    "file_sha256": "79ee8b156090375799257c0fb9d88923d80368f5cf4fc753f405dac36e7983b0",
+    "message_id": "<fiction-054@letters.orbitworks.test>",
+    "has_valid_message_id": true,
+    "date": "2027-02-27T09:00:00+00:00",
+    "from": "olga@qualitydesk.test",
+    "to": [
+      "vera@atelier.test"
+    ],
+    "author_role": "qa_compliance",
+    "subject": "Не выводить статус продажи из SAMPLE",
+    "in_reply_to": null,
+    "references": [],
+    "group": "Текущий набор",
+    "group_reason": "упоминание артикула или названия текущего набора",
+    "stage": "Прочее",
+    "attachments": []
+  },
+  {
+    "mail_id": 55,
+    "file": "055.eml",
+    "file_sha256": "3635963ff61cfaf42881fe4399c603b773931b36a141d617f84d3bf30b8424c7",
+    "message_id": "<fiction-055@letters.orbitworks.test>",
+    "has_valid_message_id": true,
+    "date": "2027-02-28T09:00:00+00:00",
+    "from": "vera@atelier.test",
+    "to": [
+      "olga@qualitydesk.test"
+    ],
+    "author_role": "не установлена",
+    "subject": "Запрос применимости документов",
+    "in_reply_to": null,
+    "references": [],
+    "group": "Текущий набор",
+    "group_reason": "упоминание артикула или названия текущего набора",
+    "stage": "Уточнение ТЗ",
+    "attachments": []
+  },
+  {
+    "mail_id": 56,
+    "file": "056.eml",
+    "file_sha256": "6f1bdd43d4d54608f998b216686c5edc8fd8c408311a4aeebc44f6ce6fdc9e16",
+    "message_id": "<fiction-056@letters.orbitworks.test>",
+    "has_valid_message_id": true,
+    "date": "2027-03-01T09:00:00+00:00",
+    "from": "olga@qualitydesk.test",
+    "to": [
+      "vera@atelier.test"
+    ],
+    "author_role": "qa_compliance",
+    "subject": "Документы не приложены",
+    "in_reply_to": null,
+    "references": [],
+    "group": "Прочее",
+    "group_reason": "нет привязки к набору",
+    "stage": "Прочее",
+    "attachments": []
+  },
+  {
+    "mail_id": 57,
+    "file": "057.eml",
+    "file_sha256": "1fe94808e069592c1c1e2d6d82da37791321f6a355258fe463e271a14fa1cebd",
+    "message_id": "<fiction-057@letters.orbitworks.test>",
+    "has_valid_message_id": true,
+    "date": "2027-03-02T09:00:00+00:00",
+    "from": "alina@stockhouse.test",
+    "to": [
+      "vera@atelier.test"
+    ],
+    "author_role": "warehouse",
+    "subject": "Данные внешней упаковки",
+    "in_reply_to": null,
+    "references": [],
+    "group": "Текущий набор",
+    "group_reason": "упоминание артикула или названия текущего набора",
+    "stage": "Уточнение ТЗ",
+    "attachments": [
+      {
+        "filename": "carton-spec.csv",
+        "sha256": "a2f23cdb36b62f0e45671ea7de8bc8e84c735da87497c951cb7ea8c80aecc516",
+        "size_bytes": 108
+      }
+    ]
+  },
+  {
+    "mail_id": 58,
+    "file": "058.eml",
+    "file_sha256": "1f9abfe7ac9fe9a7afa408e229e283abcbacbd3dfb91323ab24ed95139934702",
+    "message_id": "<fiction-058@letters.orbitworks.test>",
+    "has_valid_message_id": true,
+    "date": "2027-03-03T09:00:00+00:00",
+    "from": "vera@atelier.test",
+    "to": [
+      "alina@stockhouse.test"
+    ],
+    "author_role": "не установлена",
+    "subject": "Размеры зоны наклейки",
+    "in_reply_to": null,
+    "references": [],
+    "group": "Прочее",
+    "group_reason": "нет привязки к набору",
+    "stage": "Уточнение ТЗ",
+    "attachments": []
+  },
+  {
+    "mail_id": 59,
+    "file": "059.eml",
+    "file_sha256": "5f2daa182a0e5e12092822ae3b160e2da8f8d0a48bd689e8ec3711729e160b8d",
+    "message_id": "<fiction-059@letters.orbitworks.test>",
+    "has_valid_message_id": true,
+    "date": "2027-03-04T09:00:00+00:00",
+    "from": "alina@stockhouse.test",
+    "to": [
+      "vera@atelier.test"
+    ],
+    "author_role": "warehouse",
+    "subject": "Re: Размеры зоны наклейки",
+    "in_reply_to": "<fiction-058@letters.orbitworks.test>",
+    "references": [
+      "<fiction-057@letters.orbitworks.test>",
+      "<fiction-058@letters.orbitworks.test>"
+    ],
+    "group": "Прочее",
+    "group_reason": "наследование от родительского письма 058.eml",
+    "stage": "Уточнение ТЗ",
+    "attachments": []
+  },
+  {
+    "mail_id": 60,
+    "file": "060.eml",
+    "file_sha256": "6f8acf998fb114e6a8b10de8f090f3daa1ebfc9aeb0e5bb96ed1c1534b930579",
+    "message_id": "<fiction-060@letters.orbitworks.test>",
+    "has_valid_message_id": true,
+    "date": "2027-03-05T09:00:00+00:00",
+    "from": "max@paperworks.test",
+    "to": [
+      "vera@atelier.test"
+    ],
+    "author_role": "не установлена",
+    "subject": "Сверка оборудования другого участка",
+    "in_reply_to": null,
+    "references": [],
+    "group": "Другой набор",
+    "group_reason": "Артикул MOSS; параметры не применяются к ORBIT",
+    "stage": "Обсуждение макета",
+    "attachments": [
+      {
+        "filename": "other-kit.csv",
+        "sha256": "d6caf78c6ef3059973e3c161ae83cb6197ead437197ce987d99ee1ff900f1f06",
+        "size_bytes": 117
+      }
+    ]
+  },
+  {
+    "mail_id": 61,
+    "file": "061.eml",
+    "file_sha256": "115869bc27e1be5e2df3cca7e42f001472f6ae70bbdb6c66270a8954471b8d79",
+    "message_id": "<fiction-061@letters.orbitworks.test>",
+    "has_valid_message_id": true,
+    "date": "2027-03-06T09:00:00+00:00",
+    "from": "vera@atelier.test",
+    "to": [
+      "max@paperworks.test"
+    ],
+    "author_role": "не установлена",
+    "subject": "Какая модель назначена ORBIT?",
+    "in_reply_to": null,
+    "references": [],
+    "group": "Текущий набор",
+    "group_reason": "упоминание артикула или названия текущего набора",
+    "stage": "Уточнение ТЗ",
+    "attachments": []
+  },
+  {
+    "mail_id": 62,
+    "file": "062.eml",
+    "file_sha256": "fd6fd00493c28dc12f793cc2e12b3b841eeb8d3e0fd0aaf426341b415c3b26a6",
+    "message_id": "<fiction-062@letters.orbitworks.test>",
+    "has_valid_message_id": true,
+    "date": "2027-03-07T09:00:00+00:00",
+    "from": "max@paperworks.test",
+    "to": [
+      "vera@atelier.test"
+    ],
+    "author_role": "не установлена",
+    "subject": "Оборудование не закреплено",
+    "in_reply_to": null,
+    "references": [],
+    "group": "Текущий набор",
+    "group_reason": "упоминание артикула или названия текущего набора",
+    "stage": "Прочее",
+    "attachments": []
+  },
+  {
+    "mail_id": 63,
+    "file": "063.eml",
+    "file_sha256": "1ae9ec6927aedc4551ecc1798faae6c8cdbabe4ffd3a6852b84235cb1ce67754",
+    "message_id": "<fiction-063@letters.orbitworks.test>",
+    "has_valid_message_id": true,
+    "date": "2027-03-08T09:00:00+00:00",
+    "from": "pavel@orbitworks.test",
+    "to": [
+      "roman@orbitworks.test"
+    ],
+    "author_role": "не установлена",
+    "subject": "Переменные данные отдельной партией",
+    "in_reply_to": null,
+    "references": [],
+    "group": "Прочее",
+    "group_reason": "нет привязки к набору",
+    "stage": "Прочее",
+    "attachments": []
+  },
+  {
+    "mail_id": 64,
+    "file": "064.eml",
+    "file_sha256": "70b4658e86a96fcaf02a5bff7c13caa237e8ce4c2ad448132f9ea920d2b0143c",
+    "message_id": "<fiction-064@letters.orbitworks.test>",
+    "has_valid_message_id": true,
+    "date": "2027-03-09T09:00:00+00:00",
+    "from": "vera@atelier.test",
+    "to": [
+      "pavel@orbitworks.test"
+    ],
+    "author_role": "не установлена",
+    "subject": "Кто наносит переменные данные?",
+    "in_reply_to": null,
+    "references": [],
+    "group": "Прочее",
+    "group_reason": "нет привязки к набору",
+    "stage": "Прочее",
+    "attachments": []
+  },
+  {
+    "mail_id": 65,
+    "file": "065.eml",
+    "file_sha256": "54d04e6991154888074cd960d0a7928ee08692c4eeb074a1fdae3d3c339b2104",
+    "message_id": "<fiction-065@letters.orbitworks.test>",
+    "has_valid_message_id": true,
+    "date": "2027-03-10T09:00:00+00:00",
+    "from": "roman@orbitworks.test",
+    "to": [
+      "vera@atelier.test"
+    ],
+    "author_role": "не установлена",
+    "subject": "Пока нет тиража печати",
+    "in_reply_to": "<fiction-011@letters.orbitworks.test>",
+    "references": [
+      "<fiction-011@letters.orbitworks.test>"
+    ],
+    "group": "Текущий набор",
+    "group_reason": "наследование от родительского письма 011.eml",
+    "stage": "Прочее",
+    "attachments": []
+  },
+  {
+    "mail_id": 66,
+    "file": "066.eml",
+    "file_sha256": "ff8afab407ecb09578641ecb2d1caf60e278f3d00f8ef09a764816a0a9cff677",
+    "message_id": "<fiction-066@letters.orbitworks.test>",
+    "has_valid_message_id": true,
+    "date": "2027-03-11T09:00:00+00:00",
+    "from": "dmitri@orbitworks.test",
+    "to": [
+      "vera@atelier.test"
+    ],
+    "author_role": "не установлена",
+    "subject": "Код комплекта в каталоге",
+    "in_reply_to": null,
+    "references": [],
+    "group": "Прочее",
+    "group_reason": "нет привязки к набору",
+    "stage": "Прочее",
+    "attachments": []
+  },
+  {
+    "mail_id": 67,
+    "file": "067.eml",
+    "file_sha256": "4819a73e763e326bbbacf1dbf6cb32f59a8a8277142adc431ed1082b68704196",
+    "message_id": "<fiction-067@letters.orbitworks.test>",
+    "has_valid_message_id": true,
+    "date": "2027-03-12T09:00:00+00:00",
+    "from": "nina@orbitworks.test",
+    "to": [
+      "vera@atelier.test"
+    ],
+    "author_role": "product_owner",
+    "subject": "Подтверждение кода набора",
+    "in_reply_to": null,
+    "references": [],
+    "group": "Текущий набор",
+    "group_reason": "упоминание артикула или названия текущего набора",
+    "stage": "Уточнение ТЗ",
+    "authority_scope": "страну происхождения компонентов, состав набора, номинальные объёмы компонентов и штрихкод набора",
+    "authority_mail_id": 4,
+    "attachments": []
+  },
+  {
+    "mail_id": 68,
+    "file": "068.eml",
+    "file_sha256": "87d1ddf37aa8565c5caac98faa2d5ff624dc3d10606da69c1fe6e43876e0e5c3",
+    "message_id": "<fiction-068@letters.orbitworks.test>",
+    "has_valid_message_id": true,
+    "date": "2027-03-13T09:00:00+00:00",
+    "from": "dmitri@orbitworks.test",
+    "to": [
+      "vera@atelier.test"
+    ],
+    "author_role": "не установлена",
+    "subject": "Неактуальный штрихкод MOSS",
+    "in_reply_to": null,
+    "references": [],
+    "group": "Другой набор",
+    "group_reason": "Артикул MOSS; параметры не применяются к ORBIT",
+    "stage": "Уточнение ТЗ",
+    "attachments": []
+  },
+  {
+    "mail_id": 69,
+    "file": "069.eml",
+    "file_sha256": "27af2828e9ad9bb5cf98b1fd0cad547e1d6b462cb6c53e5b6ee5a462661ca9ce",
+    "message_id": "<fiction-069@letters.orbitworks.test>",
+    "has_valid_message_id": true,
+    "date": "2027-03-14T09:00:00+00:00",
+    "from": "vera@atelier.test",
+    "to": [
+      "dmitri@orbitworks.test"
+    ],
+    "author_role": "не установлена",
+    "subject": "Проверка кода MOSS",
+    "in_reply_to": null,
+    "references": [],
+    "group": "Текущий набор",
+    "group_reason": "упоминание артикула или названия текущего набора",
+    "stage": "Прочее",
+    "attachments": []
+  },
+  {
+    "mail_id": 70,
+    "file": "070.eml",
+    "file_sha256": "0d535b8cf2a3c71178f524b909c3f8eb21307b65ec7e237aed02c0347c9e9102",
+    "message_id": "<fiction-070@letters.orbitworks.test>",
+    "has_valid_message_id": true,
+    "date": "2027-03-15T09:00:00+00:00",
+    "from": "dmitri@orbitworks.test",
+    "to": [
+      "vera@atelier.test"
+    ],
+    "author_role": "не установлена",
+    "subject": "Индивидуальные сведения компонентов",
+    "in_reply_to": null,
+    "references": [],
+    "group": "Текущий набор",
+    "group_reason": "упоминание артикула или названия текущего набора",
+    "stage": "Уточнение ТЗ",
+    "attachments": [
+      {
+        "filename": "component-labels.csv",
+        "sha256": "b6c600a4f6c2deba75a9a1cafd6ae695120e5c26ab6ed5aaad38efde7540dc7f",
+        "size_bytes": 570
+      }
+    ]
+  },
+  {
+    "mail_id": 71,
+    "file": "071.eml",
+    "file_sha256": "20a79c491e16b870f7951e0672e236ea7a9dbc189345f73954f1d087009f54bd",
+    "message_id": "<fiction-071@letters.orbitworks.test>",
+    "has_valid_message_id": true,
+    "date": "2027-03-16T09:00:00+00:00",
+    "from": "vera@atelier.test",
+    "to": [
+      "olga@qualitydesk.test"
+    ],
+    "author_role": "не установлена",
+    "subject": "Состав на общей этикетке KIT-ORBIT-731?",
+    "in_reply_to": null,
+    "references": [],
+    "group": "Текущий набор",
+    "group_reason": "упоминание артикула или названия текущего набора",
+    "stage": "Уточнение ТЗ",
+    "attachments": []
+  },
+  {
+    "mail_id": 72,
+    "file": "072.eml",
+    "file_sha256": "fecea400db59886708da007dfad4f269c67d6b8772b5b1b4673658392213824a",
+    "message_id": "<fiction-072@letters.orbitworks.test>",
+    "has_valid_message_id": true,
+    "date": "2027-03-17T09:00:00+00:00",
+    "from": "olga@qualitydesk.test",
+    "to": [
+      "vera@atelier.test"
+    ],
+    "author_role": "qa_compliance",
+    "subject": "Нужна проверка применимого текста",
+    "in_reply_to": "<fiction-071@letters.orbitworks.test>",
+    "references": [
+      "<fiction-071@letters.orbitworks.test>"
+    ],
+    "group": "Текущий набор",
+    "group_reason": "наследование от родительского письма 071.eml",
+    "stage": "Уточнение ТЗ",
+    "attachments": []
+  },
+  {
+    "mail_id": 73,
+    "file": "073.eml",
+    "file_sha256": "cd30fe782b29bf411a6349ab550d3e2b5ac4660f529022360590ff9f06955b1a",
+    "message_id": "<fiction-073@letters.orbitworks.test>",
+    "has_valid_message_id": true,
+    "date": "2027-03-18T09:00:00+00:00",
+    "from": "vera@atelier.test",
+    "to": [
+      "nina@orbitworks.test",
+      "olga@qualitydesk.test"
+    ],
+    "author_role": "не установлена",
+    "subject": "Составы остаются открытыми",
+    "in_reply_to": null,
+    "references": [],
+    "group": "Прочее",
+    "group_reason": "нет привязки к набору",
+    "stage": "Уточнение ТЗ",
+    "attachments": []
+  },
+  {
+    "mail_id": 74,
+    "file": "074.eml",
+    "file_sha256": "7d7c5772d911454400d2fe42b97b88d2ef782242009bda10c8f7d19e5186e823",
+    "message_id": "sha256:7d7c5772d9114544",
+    "has_valid_message_id": false,
+    "date": "2027-03-19T09:00:00+00:00",
+    "from": "ivan@supplylane.test",
+    "to": [
+      "vera@atelier.test"
+    ],
+    "author_role": "не установлена",
+    "subject": "Адрес производства",
+    "in_reply_to": null,
+    "references": [],
+    "group": "Текущий набор",
+    "group_reason": "упоминание артикула или названия текущего набора",
+    "stage": "Уточнение ТЗ",
+    "attachments": [
+      {
+        "filename": "component-labels.csv",
+        "sha256": "b6c600a4f6c2deba75a9a1cafd6ae695120e5c26ab6ed5aaad38efde7540dc7f",
+        "size_bytes": 570
+      }
+    ]
+  },
+  {
+    "mail_id": 75,
+    "file": "075.eml",
+    "file_sha256": "630fdf7a905585613ddc280bccb469f82f6efa41d47f517059b817f228c07be1",
+    "message_id": "<reused-note@supplylane.test>",
+    "has_valid_message_id": true,
+    "date": "2027-03-20T09:00:00+00:00",
+    "from": "ivan@supplylane.test",
+    "to": [
+      "vera@atelier.test"
+    ],
+    "author_role": "не установлена",
+    "subject": "Уточнение по адресу",
+    "in_reply_to": null,
+    "references": [],
+    "group": "Прочее",
+    "group_reason": "нет привязки к набору",
+    "stage": "Уточнение ТЗ",
+    "attachments": []
+  },
+  {
+    "mail_id": 76,
+    "file": "076.eml",
+    "file_sha256": "70115d73ff683420709562aa9e4b5a7e0588b7552694d25c656532aee17a313b",
+    "message_id": "<reused-note@supplylane.test>",
+    "has_valid_message_id": true,
+    "date": "2027-03-21T09:00:00+00:00",
+    "from": "ivan@supplylane.test",
+    "to": [
+      "vera@atelier.test"
+    ],
+    "author_role": "не установлена",
+    "subject": "Уточнение по адресу",
+    "in_reply_to": null,
+    "references": [],
+    "group": "Прочее",
+    "group_reason": "нет привязки к набору",
+    "stage": "Уточнение ТЗ",
+    "attachments": []
+  },
+  {
+    "mail_id": 77,
+    "file": "077.eml",
+    "file_sha256": "47a64557df25f7032088b1542c13067ff47d0082baf99975abbc836e0299af1b",
+    "message_id": "<fiction-077@letters.orbitworks.test>",
+    "has_valid_message_id": true,
+    "date": "2027-03-22T09:00:00+00:00",
+    "from": "roman@orbitworks.test",
+    "to": [
+      "vera@atelier.test"
+    ],
+    "author_role": "не установлена",
+    "subject": "Ручная проверка коллизии поставщика",
+    "in_reply_to": null,
+    "references": [],
+    "group": "Прочее",
+    "group_reason": "нет привязки к набору",
+    "stage": "Прочее",
+    "attachments": []
+  },
+  {
+    "mail_id": 78,
+    "file": "078.eml",
+    "file_sha256": "dda460e424d1370e4592293ee22d77a42b1a239bb794b6be7252948dbf0a61a8",
+    "message_id": "<fiction-078@letters.orbitworks.test>",
+    "has_valid_message_id": true,
+    "date": "2027-03-23T09:00:00+00:00",
+    "from": "vera@atelier.test",
+    "to": [
+      "nina@orbitworks.test"
+    ],
+    "author_role": "не установлена",
+    "subject": "Нужен выбор лицевого названия",
+    "in_reply_to": null,
+    "references": [],
+    "group": "Прочее",
+    "group_reason": "нет привязки к набору",
+    "stage": "Прочее",
+    "attachments": []
+  },
+  {
+    "mail_id": 79,
+    "file": "079.eml",
+    "file_sha256": "473c2f8c1af28c5d78022e7bb0d687ad17ebeba6701887d256a476dbbcc6c4cd",
+    "message_id": "<fiction-079@letters.orbitworks.test>",
+    "has_valid_message_id": true,
+    "date": "2027-03-24T09:00:00+00:00",
+    "from": "nina@orbitworks.test",
+    "to": [
+      "vera@atelier.test"
+    ],
+    "author_role": "product_owner",
+    "subject": "Re: Нужен выбор лицевого названия",
+    "in_reply_to": "<fiction-078@letters.orbitworks.test>",
+    "references": [
+      "<fiction-017@letters.orbitworks.test>",
+      "<fiction-018@letters.orbitworks.test>",
+      "<fiction-078@letters.orbitworks.test>"
+    ],
+    "group": "Прочее",
+    "group_reason": "наследование от родительского письма 078.eml",
+    "stage": "Прочее",
+    "authority_scope": "страну происхождения компонентов, состав набора, номинальные объёмы компонентов и штрихкод набора",
+    "authority_mail_id": 4,
+    "attachments": []
+  },
+  {
+    "mail_id": 80,
+    "file": "080.eml",
+    "file_sha256": "fc178af050de04751e980d184a4759ae3e13ca0468c7fc5200f4aaa1de10f81d",
+    "message_id": "<fiction-080@letters.orbitworks.test>",
+    "has_valid_message_id": true,
+    "date": "2027-03-25T09:00:00+00:00",
+    "from": "vera@atelier.test",
+    "to": [
+      "roman@orbitworks.test"
+    ],
+    "author_role": "не установлена",
+    "subject": "Список решений перед макетом",
+    "in_reply_to": null,
+    "references": [],
+    "group": "Прочее",
+    "group_reason": "нет привязки к набору",
+    "stage": "Обсуждение макета",
+    "attachments": []
+  },
+  {
+    "mail_id": 81,
+    "file": "081.eml",
+    "file_sha256": "dedeaf9553104cdbf29ebd6c2782137e6fdd734feb859e4fa6bd6e9873b800e7",
+    "message_id": "<fiction-081@letters.orbitworks.test>",
+    "has_valid_message_id": true,
+    "date": "2027-03-26T09:00:00+00:00",
+    "from": "max@paperworks.test",
+    "to": [
+      "vera@atelier.test"
+    ],
+    "author_role": "не установлена",
+    "subject": "Печать ждёт замер",
+    "in_reply_to": null,
+    "references": [],
+    "group": "Прочее",
+    "group_reason": "нет привязки к набору",
+    "stage": "Прочее",
+    "attachments": []
+  },
+  {
+    "mail_id": 82,
+    "file": "082.eml",
+    "file_sha256": "ed87a72c04c5f1bf3b8ea209e405cae7d6ac2e2042a2138866f11ab6f4ffc85e",
+    "message_id": "<fiction-082@letters.orbitworks.test>",
+    "has_valid_message_id": true,
+    "date": "2027-03-27T09:00:00+00:00",
+    "from": "alina@stockhouse.test",
+    "to": [
+      "roman@orbitworks.test",
+      "vera@atelier.test"
+    ],
+    "author_role": "warehouse",
+    "subject": "Комплектация приостановлена",
+    "in_reply_to": null,
+    "references": [],
+    "group": "Прочее",
+    "group_reason": "нет привязки к набору",
+    "stage": "Уточнение ТЗ",
+    "attachments": []
+  }
+]

@@ -1,0 +1,35 @@
+From: ivan@supplylane.test
+To: vera@atelier.test
+Date: Fri, 19 Mar 2027 09:00:00 +0000
+Subject: =?utf-8?b?0JDQtNGA0LXRgSDQv9GA0L7QuNC30LLQvtC00YHRgtCy0LA=?=
+MIME-Version: 1.0
+Content-Type: multipart/mixed;
+ boundary="=_fiction_51589c87b98803c1b1fbf115beef4a53"
+
+--=_fiction_51589c87b98803c1b1fbf115beef4a53
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: base64
+
+0J3QsNGIINCw0YDRhdC40LLQvdGL0Lkg0YHQv9C40YHQvtC6INC/0L7QutCw0LfRi9Cy0LDQtdGC
+INC40LfQs9C+0YLQvtCy0LjRgtC10LvRjyBNYWlzb24gVmlyZWwg0LTQu9GPINGC0YDRkdGFINC8
+0LDRgdC+0LouINCf0LXRgNC10L/RgNC+0LLQtdGA0YzRgtC1INCw0LTRgNC10YEg0L/QviDQvdC+
+0LLQvtC5INC80LDRgNC60LjRgNC+0LLQutC1Lg0K
+
+--=_fiction_51589c87b98803c1b1fbf115beef4a53
+Content-Type: text/csv
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="component-labels.csv"
+MIME-Version: 1.0
+
+Y29tcG9uZW50LHByaW50ZWRfbmFtZSxpbmdyZWRpZW50cyxtYW51ZmFjdHVyZXIsYWRkcmVzcwpP
+UkItU0gtMTEsTWFyZWxpYXggU2hpbmUgV2FzaCxBcXVhOyBCZXRhaW5lOyBDaXRydXMgTGVhZiBF
+eHRyYWN0LE9yYmVsaW4gTGFicywxMiBHbGFzcyBHYXJkZW4gV2F5OyBWaXJlbGlhCk9SQi1DRC0x
+MixNYXJlbGlheCBTb2Z0IFJpbnNlLEFxdWE7IFNoZWEgRnJhY3Rpb247IE9hdCBTdWdhcixPcmJl
+bGluIExhYnMsMTIgR2xhc3MgR2FyZGVuIFdheTsgVmlyZWxpYQpPUkItTUstMjEsTWFyZWxpYXgg
+TWFzayBBLEFxdWE7IFJpY2UgUHJvdGVpbjsgU29mdGVuaW5nIEJsZW5kLE1haXNvbiBWaXJlbCw3
+IE9yY2hhcmQgUGFzc2FnZTsgQmVsbGFyaWEKT1JCLU1LLTIyLE1hcmVsaWF4IE1hc2sgQixBcXVh
+OyBGaWcgTGVhZjsgU29mdGVuaW5nIEJsZW5kLE1haXNvbiBWaXJlbCw3IE9yY2hhcmQgUGFzc2Fn
+ZTsgQmVsbGFyaWEKT1JCLU1LLTIzLE1hcmVsaWF4IE1hc2sgQyxBcXVhOyBNZWFkb3cgU2VlZDsg
+U29mdGVuaW5nIEJsZW5kLE1haXNvbiBWaXJlbCw3IE9yY2hhcmQgUGFzc2FnZTsgQmVsbGFyaWEK
+
+--=_fiction_51589c87b98803c1b1fbf115beef4a53--

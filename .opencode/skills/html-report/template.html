@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{ЗАГОЛОВОК}}</title>
+<style>
+  :root{--ink:#1f1b2e;--muted:#5b5475;--line:#e7e3f3;--bg:#f7f6fc;--card:#fff;--accent:#6C5CE7;--accent2:#A99BFF;--good:#1f9d6b;--bad:#d64545}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 -apple-system,"Segoe UI",Inter,Roboto,sans-serif}
+  .wrap{max-width:920px;margin:0 auto;padding:40px 20px 64px}
+  .hero{background:linear-gradient(135deg,#6C5CE7 0%,#8B7CF6 55%,#A99BFF 100%);color:#fff;border-radius:18px;padding:28px 30px}
+  .hero small{opacity:.85;letter-spacing:.04em;text-transform:uppercase;font-size:12px}
+  .hero h1{margin:6px 0 10px;font-size:30px;line-height:1.2}
+  .hero p{margin:0;font-size:17px;max-width:720px}
+  .meta{margin-top:14px;font-size:13px;opacity:.9}
+  h2{font-size:20px;margin:36px 0 12px}
+  .kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin-top:20px}
+  .kpi{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+  .kpi b{display:block;font-size:26px;line-height:1.2}
+  .kpi span{color:var(--muted);font-size:13px}
+  .kpi i{font-style:normal;font-size:13px}
+  .up{color:var(--good)} .down{color:var(--bad)}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+  .bar{display:grid;grid-template-columns:150px 1fr 110px;gap:10px;align-items:center;margin:8px 0;font-size:14px}
+  .bar .track{background:#efedf8;border-radius:6px;height:14px;overflow:hidden}
+  .bar .fill{background:linear-gradient(90deg,var(--accent),var(--accent2));height:100%;border-radius:6px}
+  .bar .v{text-align:right;font-variant-numeric:tabular-nums}
+  table{width:100%;border-collapse:collapse;font-size:14px}
+  th,td{padding:9px 10px;border-bottom:1px solid var(--line);text-align:left}
+  th{color:var(--muted);font-weight:600;font-size:12px;text-transform:uppercase;letter-spacing:.03em}
+  td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+  ul{margin:0;padding-left:20px}
+  .foot{margin-top:40px;color:var(--muted);font-size:12px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <section class="hero">
+    <small>{{РАЗДЕЛ / ПРОЕКТ}}</small>
+    <h1>{{ЗАГОЛОВОК}}</h1>
+    <p>{{ГЛАВНЫЙ ВЫВОД: 1-3 предложения — что выяснили и что делать}}</p>
+    <div class="meta">{{ПЕРИОД}} · данные: {{ИСТОЧНИК}} · собрано {{ДАТА}}</div>
+  </section>
+
+  <div class="kpis">
+    <!-- KPI: повторить блок 3-4 раза -->
+    <div class="kpi"><span>{{МЕТРИКА}}</span><b>{{ЗНАЧЕНИЕ}}</b><i class="{{up|down}}">{{ИЗМЕНЕНИЕ или пояснение}}</i></div>
+  </div>
+
+  <h2>{{ЗАГОЛОВОК ГРАФИКА}}</h2>
+  <div class="card">
+    <!-- Бар: width = доля от максимума, в процентах -->
+    <div class="bar"><span>{{КАТЕГОРИЯ}}</span><div class="track"><div class="fill" style="width:{{0-100}}%"></div></div><span class="v">{{ЗНАЧЕНИЕ}}</span></div>
+  </div>
+
+  <h2>{{ЗАГОЛОВОК ТАБЛИЦЫ}}</h2>
+  <div class="card">
+    <table>
+      <thead><tr><th>{{КОЛОНКА}}</th><th class="n">{{ЧИСЛОВАЯ КОЛОНКА}}</th></tr></thead>
+      <tbody>
+        <tr><td>{{ЗНАЧЕНИЕ}}</td><td class="n">{{ЧИСЛО}}</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>Как считали</h2>
+  <div class="card"><ul>
+    <li>Источник: {{ФАЙЛ / ТАБЛИЦА / API}}</li>
+    <li>Скрипт: <code>{{scripts/....py}}</code></li>
+    <li>{{ФИЛЬТРЫ, ПЕРИОД, ОПРЕДЕЛЕНИЯ МЕТРИК}}</li>
+  </ul></div>
+
+  <h2>Ограничения</h2>
+  <div class="card"><ul>
+    <li>{{ЧЕГО ДАННЫЕ НЕ ПОКАЗЫВАЮТ / ДОПУЩЕНИЯ}}</li>
+  </ul></div>
+
+  <p class="foot">Отчёт собран CLI-агентом по шаблону html-report. Цифры проверены запуском скрипта.</p>
+</div>
+</body>
+</html>

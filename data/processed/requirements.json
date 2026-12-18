@@ -1,0 +1,1753 @@
+[
+  {
+    "object": "KIT-ORBIT-731",
+    "field": "Название на лицевой стороне",
+    "status": "Есть расхождение",
+    "values": [
+      "Mareliax набор: дуэт и три маски",
+      "Mareliax by Avenor — ритуал обновления"
+    ],
+    "sources": [
+      {
+        "mail_id": 16,
+        "locator": "body",
+        "quote": "Текущее учётное название комплекта: «Mareliax набор: дуэт и три маски». Это строка каталога, не согласование заголовка на коробке."
+      },
+      {
+        "mail_id": 17,
+        "attachment": "name-proposals.txt",
+        "attachment_sha256": "8df500610db14e0294fd26f3f38657e347c8325d5a02911d9afbd10e7da5ac52",
+        "locator": "section [marketing]",
+        "quote": "Mareliax by Avenor — ритуал обновления"
+      },
+      {
+        "mail_id": 41,
+        "attachment": "name-proposals.txt",
+        "attachment_sha256": "8df500610db14e0294fd26f3f38657e347c8325d5a02911d9afbd10e7da5ac52",
+        "locator": "section [marketing]",
+        "quote": "Mareliax by Avenor — ритуал обновления"
+      }
+    ],
+    "authority_mail_id": null,
+    "history": [],
+    "open_question": "Какое значение утвердить для «KIT-ORBIT-731 / Название на лицевой стороне»: Mareliax набор: дуэт и три маски или Mareliax by Avenor — ритуал обновления?"
+  },
+  {
+    "object": "KIT-ORBIT-731",
+    "field": "Состав комплекта",
+    "status": "Подтверждено",
+    "values": [
+      "ORB-SH-11; ORB-CD-12; ORB-MK-21; ORB-MK-22; ORB-MK-23"
+    ],
+    "sources": [
+      {
+        "mail_id": 10,
+        "locator": "body",
+        "quote": "Подтверждаю для заказа KIT-ORBIT-731: шампунь ORB-SH-11, кондиционер ORB-CD-12 и маски ORB-MK-21, ORB-MK-22, ORB-MK-23. Это пять отдельных продуктов."
+      }
+    ],
+    "authority_mail_id": 4,
+    "history": [],
+    "open_question": null
+  },
+  {
+    "object": "KIT-ORBIT-731",
+    "field": "Штрихкод набора",
+    "status": "Подтверждено",
+    "values": [
+      "SIM-K731"
+    ],
+    "sources": [
+      {
+        "mail_id": 67,
+        "locator": "body",
+        "quote": "Подтверждаю SIM-K731 для комплекта KIT-ORBIT-731. Отдельные коды продуктов остаются в таблице компонентов."
+      }
+    ],
+    "authority_mail_id": 4,
+    "history": [],
+    "open_question": null
+  },
+  {
+    "object": "ORB-CD-12",
+    "field": "INCI",
+    "status": "Нет подтверждения",
+    "values": [
+      "Aqua; Shea Fraction; Oat Sugar"
+    ],
+    "sources": [
+      {
+        "mail_id": 36,
+        "attachment": "component-labels.csv",
+        "attachment_sha256": "b6c600a4f6c2deba75a9a1cafd6ae695120e5c26ab6ed5aaad38efde7540dc7f",
+        "locator": "CSV row 3 column ingredients",
+        "quote": "Aqua; Shea Fraction; Oat Sugar"
+      },
+      {
+        "mail_id": 70,
+        "attachment": "component-labels.csv",
+        "attachment_sha256": "b6c600a4f6c2deba75a9a1cafd6ae695120e5c26ab6ed5aaad38efde7540dc7f",
+        "locator": "CSV row 3 column ingredients",
+        "quote": "Aqua; Shea Fraction; Oat Sugar"
+      },
+      {
+        "mail_id": 74,
+        "attachment": "component-labels.csv",
+        "attachment_sha256": "b6c600a4f6c2deba75a9a1cafd6ae695120e5c26ab6ed5aaad38efde7540dc7f",
+        "locator": "CSV row 3 column ingredients",
+        "quote": "Aqua; Shea Fraction; Oat Sugar"
+      }
+    ],
+    "authority_mail_id": null,
+    "history": [],
+    "open_question": "Требуется подтверждение для «ORB-CD-12 / INCI»."
+  },
+  {
+    "object": "ORB-CD-12",
+    "field": "Адрес изготовителя",
+    "status": "Нет подтверждения",
+    "values": [
+      "12 Glass Garden Way; Virelia"
+    ],
+    "sources": [
+      {
+        "mail_id": 36,
+        "attachment": "component-labels.csv",
+        "attachment_sha256": "b6c600a4f6c2deba75a9a1cafd6ae695120e5c26ab6ed5aaad38efde7540dc7f",
+        "locator": "CSV row 3 column address",
+        "quote": "12 Glass Garden Way; Virelia"
+      },
+      {
+        "mail_id": 70,
+        "attachment": "component-labels.csv",
+        "attachment_sha256": "b6c600a4f6c2deba75a9a1cafd6ae695120e5c26ab6ed5aaad38efde7540dc7f",
+        "locator": "CSV row 3 column address",
+        "quote": "12 Glass Garden Way; Virelia"
+      },
+      {
+        "mail_id": 74,
+        "attachment": "component-labels.csv",
+        "attachment_sha256": "b6c600a4f6c2deba75a9a1cafd6ae695120e5c26ab6ed5aaad38efde7540dc7f",
+        "locator": "CSV row 3 column address",
+        "quote": "12 Glass Garden Way; Virelia"
+      }
+    ],
+    "authority_mail_id": null,
+    "history": [],
+    "open_question": "Требуется подтверждение для «ORB-CD-12 / Адрес изготовителя»."
+  },
+  {
+    "object": "ORB-CD-12",
+    "field": "Изготовитель",
+    "status": "Нет подтверждения",
+    "values": [
+      "Orbelin Labs"
+    ],
+    "sources": [
+      {
+        "mail_id": 8,
+        "attachment": "catalog-v1.csv",
+        "attachment_sha256": "50f309ea490acef0065b51ad686257383702ef881986d61f7c3317697ded3841",
+        "locator": "CSV row 4 column manufacturer",
+        "quote": "Orbelin Labs"
+      },
+      {
+        "mail_id": 13,
+        "attachment": "catalog-v1.csv",
+        "attachment_sha256": "50f309ea490acef0065b51ad686257383702ef881986d61f7c3317697ded3841",
+        "locator": "CSV row 4 column manufacturer",
+        "quote": "Orbelin Labs"
+      },
+      {
+        "mail_id": 36,
+        "attachment": "component-labels.csv",
+        "attachment_sha256": "b6c600a4f6c2deba75a9a1cafd6ae695120e5c26ab6ed5aaad38efde7540dc7f",
+        "locator": "CSV row 3 column manufacturer",
+        "quote": "Orbelin Labs"
+      },
+      {
+        "mail_id": 49,
+        "attachment": "catalog-v1.csv",
+        "attachment_sha256": "50f309ea490acef0065b51ad686257383702ef881986d61f7c3317697ded3841",
+        "locator": "CSV row 4 column manufacturer",
+        "quote": "Orbelin Labs"
+      },
+      {
+        "mail_id": 70,
+        "attachment": "component-labels.csv",
+        "attachment_sha256": "b6c600a4f6c2deba75a9a1cafd6ae695120e5c26ab6ed5aaad38efde7540dc7f",
+        "locator": "CSV row 3 column manufacturer",
+        "quote": "Orbelin Labs"
+      },
+      {
+        "mail_id": 74,
+        "attachment": "component-labels.csv",
+        "attachment_sha256": "b6c600a4f6c2deba75a9a1cafd6ae695120e5c26ab6ed5aaad38efde7540dc7f",
+        "locator": "CSV row 3 column manufacturer",
+        "quote": "Orbelin Labs"
+      }
+    ],
+    "authority_mail_id": null,
+    "history": [],
+    "open_question": "Требуется подтверждение для «ORB-CD-12 / Изготовитель»."
+  },
+  {
+    "object": "ORB-CD-12",
+    "field": "Код маркировки",
+    "status": "Нет подтверждения",
+    "values": [
+      "Yes"
+    ],
+    "sources": [
+      {
+        "mail_id": 8,
+        "attachment": "catalog-v1.csv",
+        "attachment_sha256": "50f309ea490acef0065b51ad686257383702ef881986d61f7c3317697ded3841",
+        "locator": "CSV row 4 column cm",
+        "quote": "Yes"
+      },
+      {
+        "mail_id": 13,
+        "attachment": "catalog-v1.csv",
+        "attachment_sha256": "50f309ea490acef0065b51ad686257383702ef881986d61f7c3317697ded3841",
+        "locator": "CSV row 4 column cm",
+        "quote": "Yes"
+      },
+      {
+        "mail_id": 49,
+        "attachment": "catalog-v1.csv",
+        "attachment_sha256": "50f309ea490acef0065b51ad686257383702ef881986d61f7c3317697ded3841",
+        "locator": "CSV row 4 column cm",
+        "quote": "Yes"
+      },
+      {
+        "mail_id": 50,
+        "attachment": "marking-stock.csv",
+        "attachment_sha256": "5b403cc6653f439b142db75b488a105a00ce634eac73344dbf013663deca4206",
+        "locator": "CSV row 3 column scan_result",
+        "quote": "Yes"
+      }
+    ],
+    "authority_mail_id": null,
+    "history": [],
+    "open_question": "Требуется подтверждение для «ORB-CD-12 / Код маркировки»."
+  },
+  {
+    "object": "ORB-CD-12",
+    "field": "Название компонента",
+    "status": "Нет подтверждения",
+    "values": [
+      "Mareliax Soft Rinse"
+    ],
+    "sources": [
+      {
+        "mail_id": 8,
+        "attachment": "catalog-v1.csv",
+        "attachment_sha256": "50f309ea490acef0065b51ad686257383702ef881986d61f7c3317697ded3841",
+        "locator": "CSV row 4 column name",
+        "quote": "Mareliax Soft Rinse"
+      },
+      {
+        "mail_id": 13,
+        "attachment": "catalog-v1.csv",
+        "attachment_sha256": "50f309ea490acef0065b51ad686257383702ef881986d61f7c3317697ded3841",
+        "locator": "CSV row 4 column name",
+        "quote": "Mareliax Soft Rinse"
+      },
+      {
+        "mail_id": 36,
+        "attachment": "component-labels.csv",
+        "attachment_sha256": "b6c600a4f6c2deba75a9a1cafd6ae695120e5c26ab6ed5aaad38efde7540dc7f",
+        "locator": "CSV row 3 column printed_name",
+        "quote": "Mareliax Soft Rinse"
+      },
+      {
+        "mail_id": 49,
+        "attachment": "catalog-v1.csv",
+        "attachment_sha256": "50f309ea490acef0065b51ad686257383702ef881986d61f7c3317697ded3841",
+        "locator": "CSV row 4 column name",
+        "quote": "Mareliax Soft Rinse"
+      },
+      {
+        "mail_id": 70,
+        "attachment": "component-labels.csv",
+        "attachment_sha256": "b6c600a4f6c2deba75a9a1cafd6ae695120e5c26ab6ed5aaad38efde7540dc7f",
+        "locator": "CSV row 3 column printed_name",
+        "quote": "Mareliax Soft Rinse"
+      },
+      {
+        "mail_id": 74,
+        "attachment": "component-labels.csv",
+        "attachment_sha256": "b6c600a4f6c2deba75a9a1cafd6ae695120e5c26ab6ed5aaad38efde7540dc7f",
+        "locator": "CSV row 3 column printed_name",
+        "quote": "Mareliax Soft Rinse"
+      }
+    ],
+    "authority_mail_id": null,
+    "history": [],
+    "open_question": "Требуется подтверждение для «ORB-CD-12 / Название компонента»."
+  },
+  {
+    "object": "ORB-CD-12",
+    "field": "Номинальный объём",
+    "status": "Подтверждено",
+    "values": [
+      "200 ml"
+    ],
+    "sources": [
+      {
+        "mail_id": 40,
+        "locator": "body",
+        "quote": "Верно. Моё письмо не меняет изготовителей и происхождение шампуня или кондиционера. Отдельно подтверждаю номинальные объёмы по продуктовой спецификации: ORB-SH-11 — 250 ml; ORB-CD-12 — 200 ml; ORB-MK-21, ORB-MK-22 и ORB-MK-23 — по 15 ml."
+      }
+    ],
+    "authority_mail_id": 4,
+    "history": [],
+    "open_question": null
+  },
+  {
+    "object": "ORB-CD-12",
+    "field": "Страна изготовления",
+    "status": "Нет подтверждения",
+    "values": [
+      "Italy"
+    ],
+    "sources": [
+      {
+        "mail_id": 8,
+        "attachment": "catalog-v1.csv",
+        "attachment_sha256": "50f309ea490acef0065b51ad686257383702ef881986d61f7c3317697ded3841",
+        "locator": "CSV row 4 column origin",
+        "quote": "Italy"
+      },
+      {
+        "mail_id": 13,
+        "attachment": "catalog-v1.csv",
+        "attachment_sha256": "50f309ea490acef0065b51ad686257383702ef881986d61f7c3317697ded3841",
+        "locator": "CSV row 4 column origin",
+        "quote": "Italy"
+      },
+      {
+        "mail_id": 49,
+        "attachment": "catalog-v1.csv",
+        "attachment_sha256": "50f309ea490acef0065b51ad686257383702ef881986d61f7c3317697ded3841",
+        "locator": "CSV row 4 column origin",
+        "quote": "Italy"
+      }
+    ],
+    "authority_mail_id": null,
+    "history": [],
+    "open_question": "Требуется подтверждение для «ORB-CD-12 / Страна изготовления»."
+  },
+  {
+    "object": "ORB-CD-12",
+    "field": "Штрихкод компонента",
+    "status": "Нет подтверждения",
+    "values": [
+      "SIM-P012"
+    ],
+    "sources": [
+      {
+        "mail_id": 8,
+        "attachment": "catalog-v1.csv",
+        "attachment_sha256": "50f309ea490acef0065b51ad686257383702ef881986d61f7c3317697ded3841",
+        "locator": "CSV row 4 column barcode",
+        "quote": "SIM-P012"
+      },
+      {
+        "mail_id": 13,
+        "attachment": "catalog-v1.csv",
+        "attachment_sha256": "50f309ea490acef0065b51ad686257383702ef881986d61f7c3317697ded3841",
+        "locator": "CSV row 4 column barcode",
+        "quote": "SIM-P012"
+      },
+      {
+        "mail_id": 49,
+        "attachment": "catalog-v1.csv",
+        "attachment_sha256": "50f309ea490acef0065b51ad686257383702ef881986d61f7c3317697ded3841",
+        "locator": "CSV row 4 column barcode",
+        "quote": "SIM-P012"
+      }
+    ],
+    "authority_mail_id": null,
+    "history": [],
+    "open_question": "Требуется подтверждение для «ORB-CD-12 / Штрихкод компонента»."
+  },
+  {
+    "object": "ORB-MK-21",
+    "field": "INCI",
+    "status": "Нет подтверждения",
+    "values": [
+      "Aqua; Rice Protein; Softening Blend"
+    ],
+    "sources": [
+      {
+        "mail_id": 36,
+        "attachment": "component-labels.csv",
+        "attachment_sha256": "b6c600a4f6c2deba75a9a1cafd6ae695120e5c26ab6ed5aaad38efde7540dc7f",
+        "locator": "CSV row 4 column ingredients",
+        "quote": "Aqua; Rice Protein; Softening Blend"
+      },
+      {
+        "mail_id": 70,
+        "attachment": "component-labels.csv",
+        "attachment_sha256": "b6c600a4f6c2deba75a9a1cafd6ae695120e5c26ab6ed5aaad38efde7540dc7f",
+        "locator": "CSV row 4 column ingredients",
+        "quote": "Aqua; Rice Protein; Softening Blend"
+      },
+      {
+        "mail_id": 74,
+        "attachment": "component-labels.csv",
+        "attachment_sha256": "b6c600a4f6c2deba75a9a1cafd6ae695120e5c26ab6ed5aaad38efde7540dc7f",
+        "locator": "CSV row 4 column ingredients",
+        "quote": "Aqua; Rice Protein; Softening Blend"
+      }
+    ],
+    "authority_mail_id": null,
+    "history": [],
+    "open_question": "Требуется подтверждение для «ORB-MK-21 / INCI»."
+  },
+  {
+    "object": "ORB-MK-21",
+    "field": "Адрес изготовителя",
+    "status": "Нет подтверждения",
+    "values": [
+      "7 Orchard Passage; Bellaria"
+    ],
+    "sources": [
+      {
+        "mail_id": 36,
+        "attachment": "component-labels.csv",
+        "attachment_sha256": "b6c600a4f6c2deba75a9a1cafd6ae695120e5c26ab6ed5aaad38efde7540dc7f",
+        "locator": "CSV row 4 column address",
+        "quote": "7 Orchard Passage; Bellaria"
+      },
+      {
+        "mail_id": 70,
+        "attachment": "component-labels.csv",
+        "attachment_sha256": "b6c600a4f6c2deba75a9a1cafd6ae695120e5c26ab6ed5aaad38efde7540dc7f",
+        "locator": "CSV row 4 column address",
+        "quote": "7 Orchard Passage; Bellaria"
+      },
+      {
+        "mail_id": 74,
+        "attachment": "component-labels.csv",
+        "attachment_sha256": "b6c600a4f6c2deba75a9a1cafd6ae695120e5c26ab6ed5aaad38efde7540dc7f",
+        "locator": "CSV row 4 column address",
+        "quote": "7 Orchard Passage; Bellaria"
+      }
+    ],
+    "authority_mail_id": null,
+    "history": [],
+    "open_question": "Требуется подтверждение для «ORB-MK-21 / Адрес изготовителя»."
+  },
+  {
+    "object": "ORB-MK-21",
+    "field": "Изготовитель",
+    "status": "Нет подтверждения",
+    "values": [
+      "Maison Virel"
+    ],
+    "sources": [
+      {
+        "mail_id": 8,
+        "attachment": "catalog-v1.csv",
+        "attachment_sha256": "50f309ea490acef0065b51ad686257383702ef881986d61f7c3317697ded3841",
+        "locator": "CSV row 5 column manufacturer",
+        "quote": "Maison Virel"
+      },
+      {
+        "mail_id": 13,
+        "attachment": "catalog-v1.csv",
+        "attachment_sha256": "50f309ea490acef0065b51ad686257383702ef881986d61f7c3317697ded3841",
+        "locator": "CSV row 5 column manufacturer",
+        "quote": "Maison Virel"
+      },
+      {
+        "mail_id": 36,
+        "attachment": "component-labels.csv",
+        "attachment_sha256": "b6c600a4f6c2deba75a9a1cafd6ae695120e5c26ab6ed5aaad38efde7540dc7f",
+        "locator": "CSV row 4 column manufacturer",
+        "quote": "Maison Virel"
+      },
+      {
+        "mail_id": 49,
+        "attachment": "catalog-v1.csv",
+        "attachment_sha256": "50f309ea490acef0065b51ad686257383702ef881986d61f7c3317697ded3841",
+        "locator": "CSV row 5 column manufacturer",
+        "quote": "Maison Virel"
+      },
+      {
+        "mail_id": 70,
+        "attachment": "component-labels.csv",
+        "attachment_sha256": "b6c600a4f6c2deba75a9a1cafd6ae695120e5c26ab6ed5aaad38efde7540dc7f",
+        "locator": "CSV row 4 column manufacturer",
+        "quote": "Maison Virel"
+      },
+      {
+        "mail_id": 74,
+        "attachment": "component-labels.csv",
+        "attachment_sha256": "b6c600a4f6c2deba75a9a1cafd6ae695120e5c26ab6ed5aaad38efde7540dc7f",
+        "locator": "CSV row 4 column manufacturer",
+        "quote": "Maison Virel"
+      }
+    ],
+    "authority_mail_id": null,
+    "history": [],
+    "open_question": "Требуется подтверждение для «ORB-MK-21 / Изготовитель»."
+  },
+  {
+    "object": "ORB-MK-21",
+    "field": "Код маркировки",
+    "status": "Нет подтверждения",
+    "values": [
+      "No"
+    ],
+    "sources": [
+      {
+        "mail_id": 8,
+        "attachment": "catalog-v1.csv",
+        "attachment_sha256": "50f309ea490acef0065b51ad686257383702ef881986d61f7c3317697ded3841",
+        "locator": "CSV row 5 column cm",
+        "quote": "No"
+      },
+      {
+        "mail_id": 13,
+        "attachment": "catalog-v1.csv",
+        "attachment_sha256": "50f309ea490acef0065b51ad686257383702ef881986d61f7c3317697ded3841",
+        "locator": "CSV row 5 column cm",
+        "quote": "No"
+      },
+      {
+        "mail_id": 49,
+        "attachment": "catalog-v1.csv",
+        "attachment_sha256": "50f309ea490acef0065b51ad686257383702ef881986d61f7c3317697ded3841",
+        "locator": "CSV row 5 column cm",
+        "quote": "No"
+      },
+      {
+        "mail_id": 50,
+        "attachment": "marking-stock.csv",
+        "attachment_sha256": "5b403cc6653f439b142db75b488a105a00ce634eac73344dbf013663deca4206",
+        "locator": "CSV row 4 column scan_result",
+        "quote": "No"
+      }
+    ],
+    "authority_mail_id": null,
+    "history": [],
+    "open_question": "Требуется подтверждение для «ORB-MK-21 / Код маркировки»."
+  },
+  {
+    "object": "ORB-MK-21",
+    "field": "Название компонента",
+    "status": "Нет подтверждения",
+    "values": [
+      "Mareliax Mask A"
+    ],
+    "sources": [
+      {
+        "mail_id": 8,
+        "attachment": "catalog-v1.csv",
+        "attachment_sha256": "50f309ea490acef0065b51ad686257383702ef881986d61f7c3317697ded3841",
+        "locator": "CSV row 5 column name",
+        "quote": "Mareliax Mask A"
+      },
+      {
+        "mail_id": 13,
+        "attachment": "catalog-v1.csv",
+        "attachment_sha256": "50f309ea490acef0065b51ad686257383702ef881986d61f7c3317697ded3841",
+        "locator": "CSV row 5 column name",
+        "quote": "Mareliax Mask A"
+      },
+      {
+        "mail_id": 36,
+        "attachment": "component-labels.csv",
+        "attachment_sha256": "b6c600a4f6c2deba75a9a1cafd6ae695120e5c26ab6ed5aaad38efde7540dc7f",
+        "locator": "CSV row 4 column printed_name",
+        "quote": "Mareliax Mask A"
+      },
+      {
+        "mail_id": 49,
+        "attachment": "catalog-v1.csv",
+        "attachment_sha256": "50f309ea490acef0065b51ad686257383702ef881986d61f7c3317697ded3841",
+        "locator": "CSV row 5 column name",
+        "quote": "Mareliax Mask A"
+      },
+      {
+        "mail_id": 70,
+        "attachment": "component-labels.csv",
+        "attachment_sha256": "b6c600a4f6c2deba75a9a1cafd6ae695120e5c26ab6ed5aaad38efde7540dc7f",
+        "locator": "CSV row 4 column printed_name",
+        "quote": "Mareliax Mask A"
+      },
+      {
+        "mail_id": 74,
+        "attachment": "component-labels.csv",
+        "attachment_sha256": "b6c600a4f6c2deba75a9a1cafd6ae695120e5c26ab6ed5aaad38efde7540dc7f",
+        "locator": "CSV row 4 column printed_name",
+        "quote": "Mareliax Mask A"
+      }
+    ],
+    "authority_mail_id": null,
+    "history": [],
+    "open_question": "Требуется подтверждение для «ORB-MK-21 / Название компонента»."
+  },
+  {
+    "object": "ORB-MK-21",
+    "field": "Номинальный объём",
+    "status": "Подтверждено",
+    "values": [
+      "15 ml"
+    ],
+    "sources": [
+      {
+        "mail_id": 40,
+        "locator": "body",
+        "quote": "Верно. Моё письмо не меняет изготовителей и происхождение шампуня или кондиционера. Отдельно подтверждаю номинальные объёмы по продуктовой спецификации: ORB-SH-11 — 250 ml; ORB-CD-12 — 200 ml; ORB-MK-21, ORB-MK-22 и ORB-MK-23 — по 15 ml."
+      }
+    ],
+    "authority_mail_id": 4,
+    "history": [],
+    "open_question": null
+  },
+  {
+    "object": "ORB-MK-21",
+    "field": "Страна изготовления",
+    "status": "Подтверждено",
+    "values": [
+      "Италия"
+    ],
+    "sources": [
+      {
+        "mail_id": 38,
+        "locator": "body",
+        "quote": "Подтверждаю: все три маски для комплекта произведены в Италии. Эта запись заменяет Францию в каталожной выгрузке. Решение относится только к ORB-MK-21, ORB-MK-22 и ORB-MK-23."
+      }
+    ],
+    "authority_mail_id": 4,
+    "history": [
+      {
+        "value": "France",
+        "confirmed": false,
+        "source": {
+          "mail_id": 8,
+          "attachment": "catalog-v1.csv",
+          "attachment_sha256": "50f309ea490acef0065b51ad686257383702ef881986d61f7c3317697ded3841",
+          "locator": "CSV row 5 column origin",
+          "quote": "France"
+        }
+      }
+    ],
+    "open_question": null
+  },
+  {
+    "object": "ORB-MK-21",
+    "field": "Штрихкод компонента",
+    "status": "Нет подтверждения",
+    "values": [
+      "SIM-P021"
+    ],
+    "sources": [
+      {
+        "mail_id": 8,
+        "attachment": "catalog-v1.csv",
+        "attachment_sha256": "50f309ea490acef0065b51ad686257383702ef881986d61f7c3317697ded3841",
+        "locator": "CSV row 5 column barcode",
+        "quote": "SIM-P021"
+      },
+      {
+        "mail_id": 13,
+        "attachment": "catalog-v1.csv",
+        "attachment_sha256": "50f309ea490acef0065b51ad686257383702ef881986d61f7c3317697ded3841",
+        "locator": "CSV row 5 column barcode",
+        "quote": "SIM-P021"
+      },
+      {
+        "mail_id": 49,
+        "attachment": "catalog-v1.csv",
+        "attachment_sha256": "50f309ea490acef0065b51ad686257383702ef881986d61f7c3317697ded3841",
+        "locator": "CSV row 5 column barcode",
+        "quote": "SIM-P021"
+      }
+    ],
+    "authority_mail_id": null,
+    "history": [],
+    "open_question": "Требуется подтверждение для «ORB-MK-21 / Штрихкод компонента»."
+  },
+  {
+    "object": "ORB-MK-22",
+    "field": "INCI",
+    "status": "Нет подтверждения",
+    "values": [
+      "Aqua; Fig Leaf; Softening Blend"
+    ],
+    "sources": [
+      {
+        "mail_id": 36,
+        "attachment": "component-labels.csv",
+        "attachment_sha256": "b6c600a4f6c2deba75a9a1cafd6ae695120e5c26ab6ed5aaad38efde7540dc7f",
+        "locator": "CSV row 5 column ingredients",
+        "quote": "Aqua; Fig Leaf; Softening Blend"
+      },
+      {
+        "mail_id": 70,
+        "attachment": "component-labels.csv",
+        "attachment_sha256": "b6c600a4f6c2deba75a9a1cafd6ae695120e5c26ab6ed5aaad38efde7540dc7f",
+        "locator": "CSV row 5 column ingredients",
+        "quote": "Aqua; Fig Leaf; Softening Blend"
+      },
+      {
+        "mail_id": 74,
+        "attachment": "component-labels.csv",
+        "attachment_sha256": "b6c600a4f6c2deba75a9a1cafd6ae695120e5c26ab6ed5aaad38efde7540dc7f",
+        "locator": "CSV row 5 column ingredients",
+        "quote": "Aqua; Fig Leaf; Softening Blend"
+      }
+    ],
+    "authority_mail_id": null,
+    "history": [],
+    "open_question": "Требуется подтверждение для «ORB-MK-22 / INCI»."
+  },
+  {
+    "object": "ORB-MK-22",
+    "field": "Адрес изготовителя",
+    "status": "Нет подтверждения",
+    "values": [
+      "7 Orchard Passage; Bellaria"
+    ],
+    "sources": [
+      {
+        "mail_id": 36,
+        "attachment": "component-labels.csv",
+        "attachment_sha256": "b6c600a4f6c2deba75a9a1cafd6ae695120e5c26ab6ed5aaad38efde7540dc7f",
+        "locator": "CSV row 5 column address",
+        "quote": "7 Orchard Passage; Bellaria"
+      },
+      {
+        "mail_id": 70,
+        "attachment": "component-labels.csv",
+        "attachment_sha256": "b6c600a4f6c2deba75a9a1cafd6ae695120e5c26ab6ed5aaad38efde7540dc7f",
+        "locator": "CSV row 5 column address",
+        "quote": "7 Orchard Passage; Bellaria"
+      },
+      {
+        "mail_id": 74,
+        "attachment": "component-labels.csv",
+        "attachment_sha256": "b6c600a4f6c2deba75a9a1cafd6ae695120e5c26ab6ed5aaad38efde7540dc7f",
+        "locator": "CSV row 5 column address",
+        "quote": "7 Orchard Passage; Bellaria"
+      }
+    ],
+    "authority_mail_id": null,
+    "history": [],
+    "open_question": "Требуется подтверждение для «ORB-MK-22 / Адрес изготовителя»."
+  },
+  {
+    "object": "ORB-MK-22",
+    "field": "Изготовитель",
+    "status": "Нет подтверждения",
+    "values": [
+      "Maison Virel"
+    ],
+    "sources": [
+      {
+        "mail_id": 8,
+        "attachment": "catalog-v1.csv",
+        "attachment_sha256": "50f309ea490acef0065b51ad686257383702ef881986d61f7c3317697ded3841",
+        "locator": "CSV row 6 column manufacturer",
+        "quote": "Maison Virel"
+      },
+      {
+        "mail_id": 13,
+        "attachment": "catalog-v1.csv",
+        "attachment_sha256": "50f309ea490acef0065b51ad686257383702ef881986d61f7c3317697ded3841",
+        "locator": "CSV row 6 column manufacturer",
+        "quote": "Maison Virel"
+      },
+      {
+        "mail_id": 36,
+        "attachment": "component-labels.csv",
+        "attachment_sha256": "b6c600a4f6c2deba75a9a1cafd6ae695120e5c26ab6ed5aaad38efde7540dc7f",
+        "locator": "CSV row 5 column manufacturer",
+        "quote": "Maison Virel"
+      },
+      {
+        "mail_id": 49,
+        "attachment": "catalog-v1.csv",
+        "attachment_sha256": "50f309ea490acef0065b51ad686257383702ef881986d61f7c3317697ded3841",
+        "locator": "CSV row 6 column manufacturer",
+        "quote": "Maison Virel"
+      },
+      {
+        "mail_id": 70,
+        "attachment": "component-labels.csv",
+        "attachment_sha256": "b6c600a4f6c2deba75a9a1cafd6ae695120e5c26ab6ed5aaad38efde7540dc7f",
+        "locator": "CSV row 5 column manufacturer",
+        "quote": "Maison Virel"
+      },
+      {
+        "mail_id": 74,
+        "attachment": "component-labels.csv",
+        "attachment_sha256": "b6c600a4f6c2deba75a9a1cafd6ae695120e5c26ab6ed5aaad38efde7540dc7f",
+        "locator": "CSV row 5 column manufacturer",
+        "quote": "Maison Virel"
+      }
+    ],
+    "authority_mail_id": null,
+    "history": [],
+    "open_question": "Требуется подтверждение для «ORB-MK-22 / Изготовитель»."
+  },
+  {
+    "object": "ORB-MK-22",
+    "field": "Код маркировки",
+    "status": "Нет подтверждения",
+    "values": [
+      "No"
+    ],
+    "sources": [
+      {
+        "mail_id": 8,
+        "attachment": "catalog-v1.csv",
+        "attachment_sha256": "50f309ea490acef0065b51ad686257383702ef881986d61f7c3317697ded3841",
+        "locator": "CSV row 6 column cm",
+        "quote": "No"
+      },
+      {
+        "mail_id": 13,
+        "attachment": "catalog-v1.csv",
+        "attachment_sha256": "50f309ea490acef0065b51ad686257383702ef881986d61f7c3317697ded3841",
+        "locator": "CSV row 6 column cm",
+        "quote": "No"
+      },
+      {
+        "mail_id": 49,
+        "attachment": "catalog-v1.csv",
+        "attachment_sha256": "50f309ea490acef0065b51ad686257383702ef881986d61f7c3317697ded3841",
+        "locator": "CSV row 6 column cm",
+        "quote": "No"
+      },
+      {
+        "mail_id": 50,
+        "attachment": "marking-stock.csv",
+        "attachment_sha256": "5b403cc6653f439b142db75b488a105a00ce634eac73344dbf013663deca4206",
+        "locator": "CSV row 5 column scan_result",
+        "quote": "No"
+      }
+    ],
+    "authority_mail_id": null,
+    "history": [],
+    "open_question": "Требуется подтверждение для «ORB-MK-22 / Код маркировки»."
+  },
+  {
+    "object": "ORB-MK-22",
+    "field": "Название компонента",
+    "status": "Нет подтверждения",
+    "values": [
+      "Mareliax Mask B"
+    ],
+    "sources": [
+      {
+        "mail_id": 8,
+        "attachment": "catalog-v1.csv",
+        "attachment_sha256": "50f309ea490acef0065b51ad686257383702ef881986d61f7c3317697ded3841",
+        "locator": "CSV row 6 column name",
+        "quote": "Mareliax Mask B"
+      },
+      {
+        "mail_id": 13,
+        "attachment": "catalog-v1.csv",
+        "attachment_sha256": "50f309ea490acef0065b51ad686257383702ef881986d61f7c3317697ded3841",
+        "locator": "CSV row 6 column name",
+        "quote": "Mareliax Mask B"
+      },
+      {
+        "mail_id": 36,
+        "attachment": "component-labels.csv",
+        "attachment_sha256": "b6c600a4f6c2deba75a9a1cafd6ae695120e5c26ab6ed5aaad38efde7540dc7f",
+        "locator": "CSV row 5 column printed_name",
+        "quote": "Mareliax Mask B"
+      },
+      {
+        "mail_id": 49,
+        "attachment": "catalog-v1.csv",
+        "attachment_sha256": "50f309ea490acef0065b51ad686257383702ef881986d61f7c3317697ded3841",
+        "locator": "CSV row 6 column name",
+        "quote": "Mareliax Mask B"
+      },
+      {
+        "mail_id": 70,
+        "attachment": "component-labels.csv",
+        "attachment_sha256": "b6c600a4f6c2deba75a9a1cafd6ae695120e5c26ab6ed5aaad38efde7540dc7f",
+        "locator": "CSV row 5 column printed_name",
+        "quote": "Mareliax Mask B"
+      },
+      {
+        "mail_id": 74,
+        "attachment": "component-labels.csv",
+        "attachment_sha256": "b6c600a4f6c2deba75a9a1cafd6ae695120e5c26ab6ed5aaad38efde7540dc7f",
+        "locator": "CSV row 5 column printed_name",
+        "quote": "Mareliax Mask B"
+      }
+    ],
+    "authority_mail_id": null,
+    "history": [],
+    "open_question": "Требуется подтверждение для «ORB-MK-22 / Название компонента»."
+  },
+  {
+    "object": "ORB-MK-22",
+    "field": "Номинальный объём",
+    "status": "Подтверждено",
+    "values": [
+      "15 ml"
+    ],
+    "sources": [
+      {
+        "mail_id": 40,
+        "locator": "body",
+        "quote": "Верно. Моё письмо не меняет изготовителей и происхождение шампуня или кондиционера. Отдельно подтверждаю номинальные объёмы по продуктовой спецификации: ORB-SH-11 — 250 ml; ORB-CD-12 — 200 ml; ORB-MK-21, ORB-MK-22 и ORB-MK-23 — по 15 ml."
+      }
+    ],
+    "authority_mail_id": 4,
+    "history": [],
+    "open_question": null
+  },
+  {
+    "object": "ORB-MK-22",
+    "field": "Страна изготовления",
+    "status": "Подтверждено",
+    "values": [
+      "Италия"
+    ],
+    "sources": [
+      {
+        "mail_id": 38,
+        "locator": "body",
+        "quote": "Подтверждаю: все три маски для комплекта произведены в Италии. Эта запись заменяет Францию в каталожной выгрузке. Решение относится только к ORB-MK-21, ORB-MK-22 и ORB-MK-23."
+      }
+    ],
+    "authority_mail_id": 4,
+    "history": [
+      {
+        "value": "France",
+        "confirmed": false,
+        "source": {
+          "mail_id": 8,
+          "attachment": "catalog-v1.csv",
+          "attachment_sha256": "50f309ea490acef0065b51ad686257383702ef881986d61f7c3317697ded3841",
+          "locator": "CSV row 6 column origin",
+          "quote": "France"
+        }
+      }
+    ],
+    "open_question": null
+  },
+  {
+    "object": "ORB-MK-22",
+    "field": "Штрихкод компонента",
+    "status": "Нет подтверждения",
+    "values": [
+      "SIM-P022"
+    ],
+    "sources": [
+      {
+        "mail_id": 8,
+        "attachment": "catalog-v1.csv",
+        "attachment_sha256": "50f309ea490acef0065b51ad686257383702ef881986d61f7c3317697ded3841",
+        "locator": "CSV row 6 column barcode",
+        "quote": "SIM-P022"
+      },
+      {
+        "mail_id": 13,
+        "attachment": "catalog-v1.csv",
+        "attachment_sha256": "50f309ea490acef0065b51ad686257383702ef881986d61f7c3317697ded3841",
+        "locator": "CSV row 6 column barcode",
+        "quote": "SIM-P022"
+      },
+      {
+        "mail_id": 49,
+        "attachment": "catalog-v1.csv",
+        "attachment_sha256": "50f309ea490acef0065b51ad686257383702ef881986d61f7c3317697ded3841",
+        "locator": "CSV row 6 column barcode",
+        "quote": "SIM-P022"
+      }
+    ],
+    "authority_mail_id": null,
+    "history": [],
+    "open_question": "Требуется подтверждение для «ORB-MK-22 / Штрихкод компонента»."
+  },
+  {
+    "object": "ORB-MK-23",
+    "field": "INCI",
+    "status": "Нет подтверждения",
+    "values": [
+      "Aqua; Meadow Seed; Softening Blend"
+    ],
+    "sources": [
+      {
+        "mail_id": 36,
+        "attachment": "component-labels.csv",
+        "attachment_sha256": "b6c600a4f6c2deba75a9a1cafd6ae695120e5c26ab6ed5aaad38efde7540dc7f",
+        "locator": "CSV row 6 column ingredients",
+        "quote": "Aqua; Meadow Seed; Softening Blend"
+      },
+      {
+        "mail_id": 70,
+        "attachment": "component-labels.csv",
+        "attachment_sha256": "b6c600a4f6c2deba75a9a1cafd6ae695120e5c26ab6ed5aaad38efde7540dc7f",
+        "locator": "CSV row 6 column ingredients",
+        "quote": "Aqua; Meadow Seed; Softening Blend"
+      },
+      {
+        "mail_id": 74,
+        "attachment": "component-labels.csv",
+        "attachment_sha256": "b6c600a4f6c2deba75a9a1cafd6ae695120e5c26ab6ed5aaad38efde7540dc7f",
+        "locator": "CSV row 6 column ingredients",
+        "quote": "Aqua; Meadow Seed; Softening Blend"
+      }
+    ],
+    "authority_mail_id": null,
+    "history": [],
+    "open_question": "Требуется подтверждение для «ORB-MK-23 / INCI»."
+  },
+  {
+    "object": "ORB-MK-23",
+    "field": "Адрес изготовителя",
+    "status": "Нет подтверждения",
+    "values": [
+      "7 Orchard Passage; Bellaria"
+    ],
+    "sources": [
+      {
+        "mail_id": 36,
+        "attachment": "component-labels.csv",
+        "attachment_sha256": "b6c600a4f6c2deba75a9a1cafd6ae695120e5c26ab6ed5aaad38efde7540dc7f",
+        "locator": "CSV row 6 column address",
+        "quote": "7 Orchard Passage; Bellaria"
+      },
+      {
+        "mail_id": 70,
+        "attachment": "component-labels.csv",
+        "attachment_sha256": "b6c600a4f6c2deba75a9a1cafd6ae695120e5c26ab6ed5aaad38efde7540dc7f",
+        "locator": "CSV row 6 column address",
+        "quote": "7 Orchard Passage; Bellaria"
+      },
+      {
+        "mail_id": 74,
+        "attachment": "component-labels.csv",
+        "attachment_sha256": "b6c600a4f6c2deba75a9a1cafd6ae695120e5c26ab6ed5aaad38efde7540dc7f",
+        "locator": "CSV row 6 column address",
+        "quote": "7 Orchard Passage; Bellaria"
+      }
+    ],
+    "authority_mail_id": null,
+    "history": [],
+    "open_question": "Требуется подтверждение для «ORB-MK-23 / Адрес изготовителя»."
+  },
+  {
+    "object": "ORB-MK-23",
+    "field": "Изготовитель",
+    "status": "Нет подтверждения",
+    "values": [
+      "Maison Virel"
+    ],
+    "sources": [
+      {
+        "mail_id": 8,
+        "attachment": "catalog-v1.csv",
+        "attachment_sha256": "50f309ea490acef0065b51ad686257383702ef881986d61f7c3317697ded3841",
+        "locator": "CSV row 7 column manufacturer",
+        "quote": "Maison Virel"
+      },
+      {
+        "mail_id": 13,
+        "attachment": "catalog-v1.csv",
+        "attachment_sha256": "50f309ea490acef0065b51ad686257383702ef881986d61f7c3317697ded3841",
+        "locator": "CSV row 7 column manufacturer",
+        "quote": "Maison Virel"
+      },
+      {
+        "mail_id": 36,
+        "attachment": "component-labels.csv",
+        "attachment_sha256": "b6c600a4f6c2deba75a9a1cafd6ae695120e5c26ab6ed5aaad38efde7540dc7f",
+        "locator": "CSV row 6 column manufacturer",
+        "quote": "Maison Virel"
+      },
+      {
+        "mail_id": 49,
+        "attachment": "catalog-v1.csv",
+        "attachment_sha256": "50f309ea490acef0065b51ad686257383702ef881986d61f7c3317697ded3841",
+        "locator": "CSV row 7 column manufacturer",
+        "quote": "Maison Virel"
+      },
+      {
+        "mail_id": 70,
+        "attachment": "component-labels.csv",
+        "attachment_sha256": "b6c600a4f6c2deba75a9a1cafd6ae695120e5c26ab6ed5aaad38efde7540dc7f",
+        "locator": "CSV row 6 column manufacturer",
+        "quote": "Maison Virel"
+      },
+      {
+        "mail_id": 74,
+        "attachment": "component-labels.csv",
+        "attachment_sha256": "b6c600a4f6c2deba75a9a1cafd6ae695120e5c26ab6ed5aaad38efde7540dc7f",
+        "locator": "CSV row 6 column manufacturer",
+        "quote": "Maison Virel"
+      }
+    ],
+    "authority_mail_id": null,
+    "history": [],
+    "open_question": "Требуется подтверждение для «ORB-MK-23 / Изготовитель»."
+  },
+  {
+    "object": "ORB-MK-23",
+    "field": "Код маркировки",
+    "status": "Нет подтверждения",
+    "values": [
+      "No"
+    ],
+    "sources": [
+      {
+        "mail_id": 8,
+        "attachment": "catalog-v1.csv",
+        "attachment_sha256": "50f309ea490acef0065b51ad686257383702ef881986d61f7c3317697ded3841",
+        "locator": "CSV row 7 column cm",
+        "quote": "No"
+      },
+      {
+        "mail_id": 13,
+        "attachment": "catalog-v1.csv",
+        "attachment_sha256": "50f309ea490acef0065b51ad686257383702ef881986d61f7c3317697ded3841",
+        "locator": "CSV row 7 column cm",
+        "quote": "No"
+      },
+      {
+        "mail_id": 49,
+        "attachment": "catalog-v1.csv",
+        "attachment_sha256": "50f309ea490acef0065b51ad686257383702ef881986d61f7c3317697ded3841",
+        "locator": "CSV row 7 column cm",
+        "quote": "No"
+      },
+      {
+        "mail_id": 50,
+        "attachment": "marking-stock.csv",
+        "attachment_sha256": "5b403cc6653f439b142db75b488a105a00ce634eac73344dbf013663deca4206",
+        "locator": "CSV row 6 column scan_result",
+        "quote": "No"
+      }
+    ],
+    "authority_mail_id": null,
+    "history": [],
+    "open_question": "Требуется подтверждение для «ORB-MK-23 / Код маркировки»."
+  },
+  {
+    "object": "ORB-MK-23",
+    "field": "Название компонента",
+    "status": "Нет подтверждения",
+    "values": [
+      "Mareliax Mask C"
+    ],
+    "sources": [
+      {
+        "mail_id": 8,
+        "attachment": "catalog-v1.csv",
+        "attachment_sha256": "50f309ea490acef0065b51ad686257383702ef881986d61f7c3317697ded3841",
+        "locator": "CSV row 7 column name",
+        "quote": "Mareliax Mask C"
+      },
+      {
+        "mail_id": 13,
+        "attachment": "catalog-v1.csv",
+        "attachment_sha256": "50f309ea490acef0065b51ad686257383702ef881986d61f7c3317697ded3841",
+        "locator": "CSV row 7 column name",
+        "quote": "Mareliax Mask C"
+      },
+      {
+        "mail_id": 36,
+        "attachment": "component-labels.csv",
+        "attachment_sha256": "b6c600a4f6c2deba75a9a1cafd6ae695120e5c26ab6ed5aaad38efde7540dc7f",
+        "locator": "CSV row 6 column printed_name",
+        "quote": "Mareliax Mask C"
+      },
+      {
+        "mail_id": 49,
+        "attachment": "catalog-v1.csv",
+        "attachment_sha256": "50f309ea490acef0065b51ad686257383702ef881986d61f7c3317697ded3841",
+        "locator": "CSV row 7 column name",
+        "quote": "Mareliax Mask C"
+      },
+      {
+        "mail_id": 70,
+        "attachment": "component-labels.csv",
+        "attachment_sha256": "b6c600a4f6c2deba75a9a1cafd6ae695120e5c26ab6ed5aaad38efde7540dc7f",
+        "locator": "CSV row 6 column printed_name",
+        "quote": "Mareliax Mask C"
+      },
+      {
+        "mail_id": 74,
+        "attachment": "component-labels.csv",
+        "attachment_sha256": "b6c600a4f6c2deba75a9a1cafd6ae695120e5c26ab6ed5aaad38efde7540dc7f",
+        "locator": "CSV row 6 column printed_name",
+        "quote": "Mareliax Mask C"
+      }
+    ],
+    "authority_mail_id": null,
+    "history": [],
+    "open_question": "Требуется подтверждение для «ORB-MK-23 / Название компонента»."
+  },
+  {
+    "object": "ORB-MK-23",
+    "field": "Номинальный объём",
+    "status": "Подтверждено",
+    "values": [
+      "15 ml"
+    ],
+    "sources": [
+      {
+        "mail_id": 40,
+        "locator": "body",
+        "quote": "Верно. Моё письмо не меняет изготовителей и происхождение шампуня или кондиционера. Отдельно подтверждаю номинальные объёмы по продуктовой спецификации: ORB-SH-11 — 250 ml; ORB-CD-12 — 200 ml; ORB-MK-21, ORB-MK-22 и ORB-MK-23 — по 15 ml."
+      }
+    ],
+    "authority_mail_id": 4,
+    "history": [],
+    "open_question": null
+  },
+  {
+    "object": "ORB-MK-23",
+    "field": "Страна изготовления",
+    "status": "Подтверждено",
+    "values": [
+      "Италия"
+    ],
+    "sources": [
+      {
+        "mail_id": 38,
+        "locator": "body",
+        "quote": "Подтверждаю: все три маски для комплекта произведены в Италии. Эта запись заменяет Францию в каталожной выгрузке. Решение относится только к ORB-MK-21, ORB-MK-22 и ORB-MK-23."
+      }
+    ],
+    "authority_mail_id": 4,
+    "history": [
+      {
+        "value": "France",
+        "confirmed": false,
+        "source": {
+          "mail_id": 8,
+          "attachment": "catalog-v1.csv",
+          "attachment_sha256": "50f309ea490acef0065b51ad686257383702ef881986d61f7c3317697ded3841",
+          "locator": "CSV row 7 column origin",
+          "quote": "France"
+        }
+      }
+    ],
+    "open_question": null
+  },
+  {
+    "object": "ORB-MK-23",
+    "field": "Штрихкод компонента",
+    "status": "Нет подтверждения",
+    "values": [
+      "SIM-P023"
+    ],
+    "sources": [
+      {
+        "mail_id": 8,
+        "attachment": "catalog-v1.csv",
+        "attachment_sha256": "50f309ea490acef0065b51ad686257383702ef881986d61f7c3317697ded3841",
+        "locator": "CSV row 7 column barcode",
+        "quote": "SIM-P023"
+      },
+      {
+        "mail_id": 13,
+        "attachment": "catalog-v1.csv",
+        "attachment_sha256": "50f309ea490acef0065b51ad686257383702ef881986d61f7c3317697ded3841",
+        "locator": "CSV row 7 column barcode",
+        "quote": "SIM-P023"
+      },
+      {
+        "mail_id": 49,
+        "attachment": "catalog-v1.csv",
+        "attachment_sha256": "50f309ea490acef0065b51ad686257383702ef881986d61f7c3317697ded3841",
+        "locator": "CSV row 7 column barcode",
+        "quote": "SIM-P023"
+      }
+    ],
+    "authority_mail_id": null,
+    "history": [],
+    "open_question": "Требуется подтверждение для «ORB-MK-23 / Штрихкод компонента»."
+  },
+  {
+    "object": "ORB-SH-11",
+    "field": "INCI",
+    "status": "Нет подтверждения",
+    "values": [
+      "Aqua; Betaine; Citrus Leaf Extract"
+    ],
+    "sources": [
+      {
+        "mail_id": 36,
+        "attachment": "component-labels.csv",
+        "attachment_sha256": "b6c600a4f6c2deba75a9a1cafd6ae695120e5c26ab6ed5aaad38efde7540dc7f",
+        "locator": "CSV row 2 column ingredients",
+        "quote": "Aqua; Betaine; Citrus Leaf Extract"
+      },
+      {
+        "mail_id": 70,
+        "attachment": "component-labels.csv",
+        "attachment_sha256": "b6c600a4f6c2deba75a9a1cafd6ae695120e5c26ab6ed5aaad38efde7540dc7f",
+        "locator": "CSV row 2 column ingredients",
+        "quote": "Aqua; Betaine; Citrus Leaf Extract"
+      },
+      {
+        "mail_id": 74,
+        "attachment": "component-labels.csv",
+        "attachment_sha256": "b6c600a4f6c2deba75a9a1cafd6ae695120e5c26ab6ed5aaad38efde7540dc7f",
+        "locator": "CSV row 2 column ingredients",
+        "quote": "Aqua; Betaine; Citrus Leaf Extract"
+      }
+    ],
+    "authority_mail_id": null,
+    "history": [],
+    "open_question": "Требуется подтверждение для «ORB-SH-11 / INCI»."
+  },
+  {
+    "object": "ORB-SH-11",
+    "field": "Адрес изготовителя",
+    "status": "Нет подтверждения",
+    "values": [
+      "12 Glass Garden Way; Virelia"
+    ],
+    "sources": [
+      {
+        "mail_id": 36,
+        "attachment": "component-labels.csv",
+        "attachment_sha256": "b6c600a4f6c2deba75a9a1cafd6ae695120e5c26ab6ed5aaad38efde7540dc7f",
+        "locator": "CSV row 2 column address",
+        "quote": "12 Glass Garden Way; Virelia"
+      },
+      {
+        "mail_id": 70,
+        "attachment": "component-labels.csv",
+        "attachment_sha256": "b6c600a4f6c2deba75a9a1cafd6ae695120e5c26ab6ed5aaad38efde7540dc7f",
+        "locator": "CSV row 2 column address",
+        "quote": "12 Glass Garden Way; Virelia"
+      },
+      {
+        "mail_id": 74,
+        "attachment": "component-labels.csv",
+        "attachment_sha256": "b6c600a4f6c2deba75a9a1cafd6ae695120e5c26ab6ed5aaad38efde7540dc7f",
+        "locator": "CSV row 2 column address",
+        "quote": "12 Glass Garden Way; Virelia"
+      }
+    ],
+    "authority_mail_id": null,
+    "history": [],
+    "open_question": "Требуется подтверждение для «ORB-SH-11 / Адрес изготовителя»."
+  },
+  {
+    "object": "ORB-SH-11",
+    "field": "Изготовитель",
+    "status": "Нет подтверждения",
+    "values": [
+      "Orbelin Labs"
+    ],
+    "sources": [
+      {
+        "mail_id": 8,
+        "attachment": "catalog-v1.csv",
+        "attachment_sha256": "50f309ea490acef0065b51ad686257383702ef881986d61f7c3317697ded3841",
+        "locator": "CSV row 3 column manufacturer",
+        "quote": "Orbelin Labs"
+      },
+      {
+        "mail_id": 13,
+        "attachment": "catalog-v1.csv",
+        "attachment_sha256": "50f309ea490acef0065b51ad686257383702ef881986d61f7c3317697ded3841",
+        "locator": "CSV row 3 column manufacturer",
+        "quote": "Orbelin Labs"
+      },
+      {
+        "mail_id": 36,
+        "attachment": "component-labels.csv",
+        "attachment_sha256": "b6c600a4f6c2deba75a9a1cafd6ae695120e5c26ab6ed5aaad38efde7540dc7f",
+        "locator": "CSV row 2 column manufacturer",
+        "quote": "Orbelin Labs"
+      },
+      {
+        "mail_id": 49,
+        "attachment": "catalog-v1.csv",
+        "attachment_sha256": "50f309ea490acef0065b51ad686257383702ef881986d61f7c3317697ded3841",
+        "locator": "CSV row 3 column manufacturer",
+        "quote": "Orbelin Labs"
+      },
+      {
+        "mail_id": 70,
+        "attachment": "component-labels.csv",
+        "attachment_sha256": "b6c600a4f6c2deba75a9a1cafd6ae695120e5c26ab6ed5aaad38efde7540dc7f",
+        "locator": "CSV row 2 column manufacturer",
+        "quote": "Orbelin Labs"
+      },
+      {
+        "mail_id": 74,
+        "attachment": "component-labels.csv",
+        "attachment_sha256": "b6c600a4f6c2deba75a9a1cafd6ae695120e5c26ab6ed5aaad38efde7540dc7f",
+        "locator": "CSV row 2 column manufacturer",
+        "quote": "Orbelin Labs"
+      }
+    ],
+    "authority_mail_id": null,
+    "history": [],
+    "open_question": "Требуется подтверждение для «ORB-SH-11 / Изготовитель»."
+  },
+  {
+    "object": "ORB-SH-11",
+    "field": "Код маркировки",
+    "status": "Есть расхождение",
+    "values": [
+      "Yes",
+      "No"
+    ],
+    "sources": [
+      {
+        "mail_id": 8,
+        "attachment": "catalog-v1.csv",
+        "attachment_sha256": "50f309ea490acef0065b51ad686257383702ef881986d61f7c3317697ded3841",
+        "locator": "CSV row 3 column cm",
+        "quote": "Yes"
+      },
+      {
+        "mail_id": 13,
+        "attachment": "catalog-v1.csv",
+        "attachment_sha256": "50f309ea490acef0065b51ad686257383702ef881986d61f7c3317697ded3841",
+        "locator": "CSV row 3 column cm",
+        "quote": "Yes"
+      },
+      {
+        "mail_id": 49,
+        "attachment": "catalog-v1.csv",
+        "attachment_sha256": "50f309ea490acef0065b51ad686257383702ef881986d61f7c3317697ded3841",
+        "locator": "CSV row 3 column cm",
+        "quote": "Yes"
+      },
+      {
+        "mail_id": 50,
+        "attachment": "marking-stock.csv",
+        "attachment_sha256": "5b403cc6653f439b142db75b488a105a00ce634eac73344dbf013663deca4206",
+        "locator": "CSV row 2 column scan_result",
+        "quote": "No"
+      }
+    ],
+    "authority_mail_id": null,
+    "history": [],
+    "open_question": "Какое значение утвердить для «ORB-SH-11 / Код маркировки»: Yes или No?"
+  },
+  {
+    "object": "ORB-SH-11",
+    "field": "Название компонента",
+    "status": "Нет подтверждения",
+    "values": [
+      "Mareliax Shine Wash"
+    ],
+    "sources": [
+      {
+        "mail_id": 8,
+        "attachment": "catalog-v1.csv",
+        "attachment_sha256": "50f309ea490acef0065b51ad686257383702ef881986d61f7c3317697ded3841",
+        "locator": "CSV row 3 column name",
+        "quote": "Mareliax Shine Wash"
+      },
+      {
+        "mail_id": 13,
+        "attachment": "catalog-v1.csv",
+        "attachment_sha256": "50f309ea490acef0065b51ad686257383702ef881986d61f7c3317697ded3841",
+        "locator": "CSV row 3 column name",
+        "quote": "Mareliax Shine Wash"
+      },
+      {
+        "mail_id": 36,
+        "attachment": "component-labels.csv",
+        "attachment_sha256": "b6c600a4f6c2deba75a9a1cafd6ae695120e5c26ab6ed5aaad38efde7540dc7f",
+        "locator": "CSV row 2 column printed_name",
+        "quote": "Mareliax Shine Wash"
+      },
+      {
+        "mail_id": 49,
+        "attachment": "catalog-v1.csv",
+        "attachment_sha256": "50f309ea490acef0065b51ad686257383702ef881986d61f7c3317697ded3841",
+        "locator": "CSV row 3 column name",
+        "quote": "Mareliax Shine Wash"
+      },
+      {
+        "mail_id": 70,
+        "attachment": "component-labels.csv",
+        "attachment_sha256": "b6c600a4f6c2deba75a9a1cafd6ae695120e5c26ab6ed5aaad38efde7540dc7f",
+        "locator": "CSV row 2 column printed_name",
+        "quote": "Mareliax Shine Wash"
+      },
+      {
+        "mail_id": 74,
+        "attachment": "component-labels.csv",
+        "attachment_sha256": "b6c600a4f6c2deba75a9a1cafd6ae695120e5c26ab6ed5aaad38efde7540dc7f",
+        "locator": "CSV row 2 column printed_name",
+        "quote": "Mareliax Shine Wash"
+      }
+    ],
+    "authority_mail_id": null,
+    "history": [],
+    "open_question": "Требуется подтверждение для «ORB-SH-11 / Название компонента»."
+  },
+  {
+    "object": "ORB-SH-11",
+    "field": "Номинальный объём",
+    "status": "Подтверждено",
+    "values": [
+      "250 ml"
+    ],
+    "sources": [
+      {
+        "mail_id": 40,
+        "locator": "body",
+        "quote": "Верно. Моё письмо не меняет изготовителей и происхождение шампуня или кондиционера. Отдельно подтверждаю номинальные объёмы по продуктовой спецификации: ORB-SH-11 — 250 ml; ORB-CD-12 — 200 ml; ORB-MK-21, ORB-MK-22 и ORB-MK-23 — по 15 ml."
+      }
+    ],
+    "authority_mail_id": 4,
+    "history": [],
+    "open_question": null
+  },
+  {
+    "object": "ORB-SH-11",
+    "field": "Страна изготовления",
+    "status": "Нет подтверждения",
+    "values": [
+      "Italy"
+    ],
+    "sources": [
+      {
+        "mail_id": 8,
+        "attachment": "catalog-v1.csv",
+        "attachment_sha256": "50f309ea490acef0065b51ad686257383702ef881986d61f7c3317697ded3841",
+        "locator": "CSV row 3 column origin",
+        "quote": "Italy"
+      },
+      {
+        "mail_id": 13,
+        "attachment": "catalog-v1.csv",
+        "attachment_sha256": "50f309ea490acef0065b51ad686257383702ef881986d61f7c3317697ded3841",
+        "locator": "CSV row 3 column origin",
+        "quote": "Italy"
+      },
+      {
+        "mail_id": 49,
+        "attachment": "catalog-v1.csv",
+        "attachment_sha256": "50f309ea490acef0065b51ad686257383702ef881986d61f7c3317697ded3841",
+        "locator": "CSV row 3 column origin",
+        "quote": "Italy"
+      }
+    ],
+    "authority_mail_id": null,
+    "history": [],
+    "open_question": "Требуется подтверждение для «ORB-SH-11 / Страна изготовления»."
+  },
+  {
+    "object": "ORB-SH-11",
+    "field": "Штрихкод компонента",
+    "status": "Нет подтверждения",
+    "values": [
+      "SIM-P011"
+    ],
+    "sources": [
+      {
+        "mail_id": 8,
+        "attachment": "catalog-v1.csv",
+        "attachment_sha256": "50f309ea490acef0065b51ad686257383702ef881986d61f7c3317697ded3841",
+        "locator": "CSV row 3 column barcode",
+        "quote": "SIM-P011"
+      },
+      {
+        "mail_id": 13,
+        "attachment": "catalog-v1.csv",
+        "attachment_sha256": "50f309ea490acef0065b51ad686257383702ef881986d61f7c3317697ded3841",
+        "locator": "CSV row 3 column barcode",
+        "quote": "SIM-P011"
+      },
+      {
+        "mail_id": 49,
+        "attachment": "catalog-v1.csv",
+        "attachment_sha256": "50f309ea490acef0065b51ad686257383702ef881986d61f7c3317697ded3841",
+        "locator": "CSV row 3 column barcode",
+        "quote": "SIM-P011"
+      }
+    ],
+    "authority_mail_id": null,
+    "history": [],
+    "open_question": "Требуется подтверждение для «ORB-SH-11 / Штрихкод компонента»."
+  },
+  {
+    "object": "Переменные данные",
+    "field": "Применимость шаблона к ORBIT",
+    "status": "Нет подтверждения",
+    "values": [
+      "общий шаблон партии"
+    ],
+    "sources": [
+      {
+        "mail_id": 45,
+        "attachment": "lot-template.txt",
+        "attachment_sha256": "5142825a813f2fe6dd531c1e99875a8f58421a5fd724d53b58a2785e7f7ba752",
+        "locator": "section [shared variable-data request]",
+        "quote": "A separate template can hold a lot code and best-before date. This request does not specify the dimensions or stock of the main KIT-ORBIT-731 label."
+      }
+    ],
+    "authority_mail_id": null,
+    "history": [],
+    "open_question": "Требуется подтверждение для «Переменные данные / Применимость шаблона к ORBIT»."
+  },
+  {
+    "object": "Основная этикетка",
+    "field": "Формат исходника",
+    "values": [],
+    "sources": [
+      {
+        "mail_id": 5,
+        "locator": "body",
+        "quote": "Подскажите, пожалуйста, ограничения печати именно для KIT-ORBIT-731: размер, материал, принтер и формат исходника."
+      }
+    ],
+    "status": "Нет подтверждения",
+    "open_question": "Уточните поле «Формат исходника» для объекта «Основная этикетка»."
+  },
+  {
+    "object": "KIT-ORBIT-731",
+    "field": "Ширина основной этикетки",
+    "values": [],
+    "sources": [
+      {
+        "mail_id": 6,
+        "attachment": "print-capabilities.txt",
+        "attachment_sha256": "cb7bb617d32b758e1c68d31612efb74134056ea0a4df5dba6917f9b06990375b",
+        "locator": "section [other order]",
+        "quote": "The shared printer can feed stock up to 86 mm wide. One test file for a different product used 300 dpi. Neither value is an approved label size for KIT-ORBIT-731."
+      },
+      {
+        "mail_id": 26,
+        "locator": "body",
+        "quote": "Нужны согласованные ширина и высота наклейки ORBIT, а также носитель. Ограничение подачи принтера из другого заказа не отвечает на эти вопросы."
+      },
+      {
+        "mail_id": 27,
+        "locator": "body",
+        "quote": "Для этой позиции заказа на макет и замера короба у печати нет. Нужны данные от владельца упаковки."
+      }
+    ],
+    "status": "Нет подтверждения",
+    "open_question": "Уточните поле «Ширина основной этикетки» для объекта «KIT-ORBIT-731»."
+  },
+  {
+    "object": "Основная этикетка",
+    "field": "Тираж",
+    "values": [],
+    "sources": [
+      {
+        "mail_id": 11,
+        "locator": "body",
+        "quote": "Склад получил запрос на 240 комплектов. Количество собранных коробок не равно тиражу основной наклейки: ещё нужны проба и резерв."
+      },
+      {
+        "mail_id": 65,
+        "locator": "body",
+        "quote": "240 комплектов — план сборки. Тираж этикеток с пробой и запасом ещё не рассчитан."
+      }
+    ],
+    "status": "Нет подтверждения",
+    "open_question": "Сколько наклеек печатать с учётом пробы и запаса?"
+  },
+  {
+    "object": "Короб",
+    "field": "Код материала",
+    "values": [],
+    "sources": [
+      {
+        "mail_id": 21,
+        "attachment": "carton-spec.csv",
+        "attachment_sha256": "a2f23cdb36b62f0e45671ea7de8bc8e84c735da87497c951cb7ea8c80aecc516",
+        "locator": "CSV row 2 column material_code",
+        "quote": "not entered"
+      },
+      {
+        "mail_id": 57,
+        "attachment": "carton-spec.csv",
+        "attachment_sha256": "a2f23cdb36b62f0e45671ea7de8bc8e84c735da87497c951cb7ea8c80aecc516",
+        "locator": "CSV row 2 column material_code",
+        "quote": "not entered"
+      }
+    ],
+    "status": "Нет подтверждения",
+    "open_question": "Уточните поле «Код материала» для объекта «Короб»."
+  },
+  {
+    "object": "KIT-ORBIT-731",
+    "field": "Высота основной этикетки",
+    "values": [],
+    "sources": [
+      {
+        "mail_id": 26,
+        "locator": "body",
+        "quote": "Нужны согласованные ширина и высота наклейки ORBIT, а также носитель. Ограничение подачи принтера из другого заказа не отвечает на эти вопросы."
+      }
+    ],
+    "status": "Нет подтверждения",
+    "open_question": "Уточните поле «Высота основной этикетки» для объекта «KIT-ORBIT-731»."
+  },
+  {
+    "object": "Основная этикетка",
+    "field": "Материал и клеевой слой",
+    "values": [],
+    "sources": [
+      {
+        "mail_id": 26,
+        "locator": "body",
+        "quote": "Нужны согласованные ширина и высота наклейки ORBIT, а также носитель. Ограничение подачи принтера из другого заказа не отвечает на эти вопросы."
+      },
+      {
+        "mail_id": 27,
+        "locator": "body",
+        "quote": "Для этой позиции заказа на макет и замера короба у печати нет. Нужны данные от владельца упаковки."
+      }
+    ],
+    "status": "Нет подтверждения",
+    "open_question": "Уточните поле «Материал и клеевой слой» для объекта «Основная этикетка»."
+  },
+  {
+    "object": "Основная этикетка",
+    "field": "Принтер",
+    "values": [],
+    "sources": [
+      {
+        "mail_id": 62,
+        "locator": "body",
+        "quote": "Для ORBIT принтер ещё не назначили. Возможности общей линии — только справочная информация."
+      }
+    ],
+    "status": "Нет подтверждения",
+    "open_question": "Уточните поле «Принтер» для объекта «Основная этикетка»."
+  },
+  {
+    "object": "KIT-ORBIT-731",
+    "field": "Размещение INCI на общей этикетке",
+    "values": [],
+    "sources": [
+      {
+        "mail_id": 71,
+        "locator": "body",
+        "quote": "В индивидуальной таблице есть разные перечни ингредиентов. Нужно решить, печатать ли полные перечни на общей коробке или сослаться на упаковки."
+      },
+      {
+        "mail_id": 72,
+        "locator": "body",
+        "quote": "Без спецификации носителя и проверки требований не утверждаю способ размещения составов на общей коробке."
+      }
+    ],
+    "status": "Нет подтверждения",
+    "open_question": "Печатать полные составы на коробке или сослаться на упаковки?"
+  }
+]

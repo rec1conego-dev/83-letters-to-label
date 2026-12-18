@@ -1,0 +1,276 @@
+{
+  "schema_version": 1,
+  "authority": {"mail_id": 4, "locator": "body", "quote": "Я веду спецификацию комплекта и могу подтвердить страну происхождения компонентов, состав набора, номинальные объёмы компонентов и штрихкод набора."},
+  "requirements": [
+    {
+      "object": "KIT-ORBIT-731",
+      "field": "Состав комплекта",
+      "status": "Подтверждено",
+      "reason": "Владелец спецификации явно подтверждает коды всех пяти компонентов.",
+      "open_question": null,
+      "values": [{
+        "value": "ORB-SH-11; ORB-CD-12; ORB-MK-21; ORB-MK-22; ORB-MK-23",
+        "authority_role": "product_owner",
+        "sources": [{"mail_id": 10, "locator": "body", "quote": "Подтверждаю для заказа KIT-ORBIT-731: шампунь ORB-SH-11, кондиционер ORB-CD-12 и маски ORB-MK-21, ORB-MK-22, ORB-MK-23."}]
+      }]
+    },
+    {
+      "object": "KIT-ORBIT-731",
+      "field": "Штрихкод набора",
+      "status": "Подтверждено",
+      "reason": "Владелец подтверждает синтетический код набора, не коды его компонентов.",
+      "open_question": null,
+      "values": [{
+        "value": "SIM-K731",
+        "authority_role": "product_owner",
+        "sources": [{"mail_id": 67, "locator": "body", "quote": "Подтверждаю SIM-K731 для комплекта KIT-ORBIT-731."}]
+      }]
+    },
+    {
+      "object": "KIT-ORBIT-731",
+      "field": "Название на лицевой стороне",
+      "status": "Есть расхождение",
+      "reason": "Каталог содержит учётное название, маркетинг предлагает иной заголовок; руководитель марки не выбрал и не отменил ни один.",
+      "open_question": "Какой точный заголовок утверждает руководитель марки и какой вариант заменить?",
+      "values": [
+        {
+          "value": "Mareliax набор: дуэт и три маски",
+          "sources": [{"mail_id": 16, "locator": "body", "quote": "Текущее учётное название комплекта: «Mareliax набор: дуэт и три маски»."}]
+        },
+        {
+          "value": "Mareliax by Avenor — ритуал обновления",
+          "sources": [{"mail_id": 17, "attachment": "name-proposals.txt", "attachment_sha256": "8df500610db14e0294fd26f3f38657e347c8325d5a02911d9afbd10e7da5ac52", "locator": "section [marketing]", "quote": "Mareliax by Avenor — ритуал обновления"}]
+        }
+      ]
+    },
+    {
+      "object": "ORB-SH-11",
+      "field": "Код маркировки",
+      "status": "Есть расхождение",
+      "reason": "Каталог говорит Yes, складская выборка No; физическая маркировка конкретной партии не проверена.",
+      "open_question": "Есть ли код маркировки на физической упаковке ORB-SH-11 в этой партии?",
+      "values": [
+        {
+          "value": "Yes",
+          "sources": [{"mail_id": 49, "attachment": "catalog-v1.csv", "attachment_sha256": "50f309ea490acef0065b51ad686257383702ef881986d61f7c3317697ded3841", "locator": "CSV row 3 column cm", "quote": "Yes"}]
+        },
+        {
+          "value": "No",
+          "sources": [{"mail_id": 50, "attachment": "marking-stock.csv", "attachment_sha256": "5b403cc6653f439b142db75b488a105a00ce634eac73344dbf013663deca4206", "locator": "CSV row 2 column scan_result", "quote": "No"}]
+        }
+      ]
+    },
+    {
+      "object": "KIT-ORBIT-731",
+      "field": "Ширина основной этикетки",
+      "status": "Нет подтверждения",
+      "reason": "86 mm — предел оборудования на другом заказе, прямо не утверждённый размером этикетки ORBIT.",
+      "open_question": "Какова утверждённая ширина наклейки для KIT-ORBIT-731?",
+      "values": [{
+        "value": null,
+        "sources": [
+          {"mail_id": 6, "attachment": "print-capabilities.txt", "attachment_sha256": "cb7bb617d32b758e1c68d31612efb74134056ea0a4df5dba6917f9b06990375b", "locator": "section [other order]", "quote": "The shared printer can feed stock up to 86 mm wide."},
+          {"mail_id": 27, "locator": "body", "quote": "Для этой позиции заказа на макет и замера короба у печати нет."}
+        ]
+      }]
+    },
+    {
+      "object": "Основная этикетка",
+      "field": "Материал и клеевой слой",
+      "status": "Нет подтверждения",
+      "reason": "В переписке не назван носитель для основной этикетки.",
+      "open_question": "Какой материал и клеевой слой выбрать для внешнего короба?",
+      "values": [{"value": null, "sources": [{"mail_id": 27, "locator": "body", "quote": "Для этой позиции заказа на макет и замера короба у печати нет."}]}]
+    },
+    {
+      "object": "Короб",
+      "field": "Код материала",
+      "status": "Нет подтверждения",
+      "reason": "В спецификации поле не заполнено; тип короба не заменяет код материала.",
+      "open_question": "Какой материал указан производителем внешней коробки?",
+      "values": [{
+        "value": null,
+        "sources": [{"mail_id": 57, "attachment": "carton-spec.csv", "attachment_sha256": "a2f23cdb36b62f0e45671ea7de8bc8e84c735da87497c951cb7ea8c80aecc516", "locator": "CSV row 2 column material_code", "quote": "not entered"}]
+      }]
+    },
+    {
+      "object": "Переменные данные",
+      "field": "Применимость шаблона к ORBIT",
+      "status": "Нет подтверждения",
+      "reason": "Справка описывает общий шаблон для партии, но не подтверждает его применение к заказу ORBIT.",
+      "open_question": "Нужен ли отдельный шаблон для ORBIT и кто наносит переменные сведения?",
+      "values": [{
+        "value": "общий шаблон партии",
+        "sources": [{"mail_id": 45, "attachment": "lot-template.txt", "attachment_sha256": "5142825a813f2fe6dd531c1e99875a8f58421a5fd724d53b58a2785e7f7ba752", "locator": "section [shared variable-data request]", "quote": "A separate template can hold a lot code and best-before date."}]
+      }]
+    },
+    {
+      "object": "Основная этикетка",
+      "field": "Тираж",
+      "status": "Нет подтверждения",
+      "reason": "240 — план сборки комплектов; тираж наклеек с пробой и запасом отдельно не рассчитан.",
+      "open_question": "Сколько основных этикеток печатать, включая пробу и резерв?",
+      "values": [{
+        "value": null,
+        "sources": [
+          {"mail_id": 11, "locator": "body", "quote": "Склад получил запрос на 240 комплектов."},
+          {"mail_id": 65, "locator": "body", "quote": "240 комплектов — план сборки. Тираж этикеток с пробой и запасом ещё не рассчитан."}
+        ]
+      }]
+    },
+    {
+      "object": "KIT-ORBIT-731", "field": "Высота основной этикетки",
+      "status": "Нет подтверждения", "reason": "Высота запрошена, замера пока нет.",
+      "open_question": "Какова утверждённая высота наклейки?",
+      "values": [{"value": null, "sources": [{"mail_id": 26, "locator": "body", "quote": "Нужны согласованные ширина и высота наклейки ORBIT, а также носитель."}]}]
+    },
+    {
+      "object": "Основная этикетка", "field": "Принтер",
+      "status": "Нет подтверждения", "reason": "Оборудование не назначено.",
+      "open_question": "На каком принтере будут печатать этикетку?",
+      "values": [{"value": null, "sources": [{"mail_id": 62, "locator": "body", "quote": "Для ORBIT принтер ещё не назначили."}]}]
+    },
+    {
+      "object": "Основная этикетка", "field": "Формат исходника",
+      "status": "Нет подтверждения", "reason": "Формат запрошен без ответа.",
+      "open_question": "В каком формате передать исходник?",
+      "values": [{"value": null, "sources": [{"mail_id": 5, "locator": "body", "quote": "размер, материал, принтер и формат исходника."}]}]
+    },
+    {
+      "object": "ORB-SH-11",
+      "field": "Номинальный объём",
+      "status": "Подтверждено",
+      "reason": "Владелец спецификации отдельно подтверждает номинальный объём продукта.",
+      "open_question": null,
+      "values": [{"value": "250 ml", "authority_role": "product_owner", "sources": [{"mail_id": 40, "locator": "body", "quote": "ORB-SH-11 — 250 ml"}]}]
+    },
+    {
+      "object": "ORB-CD-12",
+      "field": "Номинальный объём",
+      "status": "Подтверждено",
+      "reason": "Владелец спецификации отдельно подтверждает номинальный объём продукта.",
+      "open_question": null,
+      "values": [{"value": "200 ml", "authority_role": "product_owner", "sources": [{"mail_id": 40, "locator": "body", "quote": "ORB-CD-12 — 200 ml"}]}]
+    },
+    {
+      "object": "ORB-MK-21",
+      "field": "Номинальный объём",
+      "status": "Подтверждено",
+      "reason": "Владелец спецификации подтверждает объём компонента.",
+      "open_question": null,
+      "values": [{"value": "15 ml", "authority_role": "product_owner", "sources": [{"mail_id": 40, "locator": "body", "quote": "ORB-MK-21, ORB-MK-22 и ORB-MK-23 — по 15 ml."}]}]
+    },
+    {
+      "object": "ORB-MK-22",
+      "field": "Номинальный объём",
+      "status": "Подтверждено",
+      "reason": "Владелец спецификации подтверждает объём компонента.",
+      "open_question": null,
+      "values": [{"value": "15 ml", "authority_role": "product_owner", "sources": [{"mail_id": 40, "locator": "body", "quote": "ORB-MK-21, ORB-MK-22 и ORB-MK-23 — по 15 ml."}]}]
+    },
+    {
+      "object": "ORB-MK-23",
+      "field": "Номинальный объём",
+      "status": "Подтверждено",
+      "reason": "Владелец спецификации подтверждает объём компонента.",
+      "open_question": null,
+      "values": [{"value": "15 ml", "authority_role": "product_owner", "sources": [{"mail_id": 40, "locator": "body", "quote": "ORB-MK-21, ORB-MK-22 и ORB-MK-23 — по 15 ml."}]}]
+    },
+    {
+      "object": "ORB-MK-21",
+      "field": "Страна изготовления",
+      "status": "Подтверждено",
+      "reason": "Владелец спецификации явно выбрал Италию и отменил раннее значение Франция.",
+      "open_question": null,
+      "history": [{"value": "France", "state": "superseded", "sources": [{"mail_id": 13, "attachment": "catalog-v1.csv", "attachment_sha256": "50f309ea490acef0065b51ad686257383702ef881986d61f7c3317697ded3841", "locator": "CSV row 5 column origin", "quote": "France"}]}],
+      "values": [{"value": "Италия", "authority_role": "product_owner", "sources": [{"mail_id": 38, "locator": "body", "quote": "Подтверждаю: все три маски для комплекта произведены в Италии."}]}]
+    },
+    {
+      "object": "ORB-MK-22",
+      "field": "Страна изготовления",
+      "status": "Подтверждено",
+      "reason": "Владелец спецификации явно выбрал Италию и отменил раннее значение Франция.",
+      "open_question": null,
+      "history": [{"value": "France", "state": "superseded", "sources": [{"mail_id": 13, "attachment": "catalog-v1.csv", "attachment_sha256": "50f309ea490acef0065b51ad686257383702ef881986d61f7c3317697ded3841", "locator": "CSV row 6 column origin", "quote": "France"}]}],
+      "values": [{"value": "Италия", "authority_role": "product_owner", "sources": [{"mail_id": 38, "locator": "body", "quote": "все три маски для комплекта произведены в Италии."}]}]
+    },
+    {
+      "object": "ORB-MK-23",
+      "field": "Страна изготовления",
+      "status": "Подтверждено",
+      "reason": "Владелец спецификации явно выбрал Италию и отменил раннее значение Франция.",
+      "open_question": null,
+      "history": [{"value": "France", "state": "superseded", "sources": [{"mail_id": 13, "attachment": "catalog-v1.csv", "attachment_sha256": "50f309ea490acef0065b51ad686257383702ef881986d61f7c3317697ded3841", "locator": "CSV row 7 column origin", "quote": "France"}]}],
+      "values": [{"value": "Италия", "authority_role": "product_owner", "sources": [{"mail_id": 38, "locator": "body", "quote": "все три маски для комплекта произведены в Италии."}]}]
+    },
+    {"object": "ORB-SH-11", "field": "Название компонента", "status": "Нет подтверждения", "reason": "Каталог и таблица надписей совпадают, но фото упаковки отсутствует.", "open_question": "Сверьте название с упаковкой.", "values": [{"value": "Mareliax Shine Wash", "sources": [{"mail_id": 13, "attachment": "catalog-v1.csv", "attachment_sha256": "50f309ea490acef0065b51ad686257383702ef881986d61f7c3317697ded3841", "locator": "CSV row 3 column name", "quote": "Mareliax Shine Wash"}, {"mail_id": 36, "attachment": "component-labels.csv", "attachment_sha256": "b6c600a4f6c2deba75a9a1cafd6ae695120e5c26ab6ed5aaad38efde7540dc7f", "locator": "CSV row 2 column printed_name", "quote": "Mareliax Shine Wash"}]}]},
+    {"object": "ORB-CD-12", "field": "Название компонента", "status": "Нет подтверждения", "reason": "Каталог и таблица надписей совпадают, но фото упаковки отсутствует.", "open_question": "Сверьте название с упаковкой.", "values": [{"value": "Mareliax Soft Rinse", "sources": [{"mail_id": 13, "attachment": "catalog-v1.csv", "attachment_sha256": "50f309ea490acef0065b51ad686257383702ef881986d61f7c3317697ded3841", "locator": "CSV row 4 column name", "quote": "Mareliax Soft Rinse"}, {"mail_id": 36, "attachment": "component-labels.csv", "attachment_sha256": "b6c600a4f6c2deba75a9a1cafd6ae695120e5c26ab6ed5aaad38efde7540dc7f", "locator": "CSV row 3 column printed_name", "quote": "Mareliax Soft Rinse"}]}]},
+    {"object": "ORB-MK-21", "field": "Название компонента", "status": "Нет подтверждения", "reason": "Каталог и таблица надписей совпадают, но фото упаковки отсутствует.", "open_question": "Сверьте название с упаковкой.", "values": [{"value": "Mareliax Mask A", "sources": [{"mail_id": 13, "attachment": "catalog-v1.csv", "attachment_sha256": "50f309ea490acef0065b51ad686257383702ef881986d61f7c3317697ded3841", "locator": "CSV row 5 column name", "quote": "Mareliax Mask A"}, {"mail_id": 36, "attachment": "component-labels.csv", "attachment_sha256": "b6c600a4f6c2deba75a9a1cafd6ae695120e5c26ab6ed5aaad38efde7540dc7f", "locator": "CSV row 4 column printed_name", "quote": "Mareliax Mask A"}]}]},
+    {"object": "ORB-MK-22", "field": "Название компонента", "status": "Нет подтверждения", "reason": "Каталог и таблица надписей совпадают, но фото упаковки отсутствует.", "open_question": "Сверьте название с упаковкой.", "values": [{"value": "Mareliax Mask B", "sources": [{"mail_id": 13, "attachment": "catalog-v1.csv", "attachment_sha256": "50f309ea490acef0065b51ad686257383702ef881986d61f7c3317697ded3841", "locator": "CSV row 6 column name", "quote": "Mareliax Mask B"}, {"mail_id": 36, "attachment": "component-labels.csv", "attachment_sha256": "b6c600a4f6c2deba75a9a1cafd6ae695120e5c26ab6ed5aaad38efde7540dc7f", "locator": "CSV row 5 column printed_name", "quote": "Mareliax Mask B"}]}]},
+    {"object": "ORB-MK-23", "field": "Название компонента", "status": "Нет подтверждения", "reason": "Каталог и таблица надписей совпадают, но фото упаковки отсутствует.", "open_question": "Сверьте название с упаковкой.", "values": [{"value": "Mareliax Mask C", "sources": [{"mail_id": 13, "attachment": "catalog-v1.csv", "attachment_sha256": "50f309ea490acef0065b51ad686257383702ef881986d61f7c3317697ded3841", "locator": "CSV row 7 column name", "quote": "Mareliax Mask C"}, {"mail_id": 36, "attachment": "component-labels.csv", "attachment_sha256": "b6c600a4f6c2deba75a9a1cafd6ae695120e5c26ab6ed5aaad38efde7540dc7f", "locator": "CSV row 6 column printed_name", "quote": "Mareliax Mask C"}]}]},
+    {"object": "ORB-SH-11", "field": "Штрихкод компонента", "status": "Нет подтверждения", "reason": "Код из мастер-данных не проверен сканированием.", "open_question": "Подтвердите код с физической упаковки.", "values": [{"value": "SIM-P011", "sources": [{"mail_id": 13, "attachment": "catalog-v1.csv", "attachment_sha256": "50f309ea490acef0065b51ad686257383702ef881986d61f7c3317697ded3841", "locator": "CSV row 3 column barcode", "quote": "SIM-P011"}]}]},
+    {"object": "ORB-CD-12", "field": "Штрихкод компонента", "status": "Нет подтверждения", "reason": "Код из мастер-данных не проверен сканированием.", "open_question": "Подтвердите код с физической упаковки.", "values": [{"value": "SIM-P012", "sources": [{"mail_id": 13, "attachment": "catalog-v1.csv", "attachment_sha256": "50f309ea490acef0065b51ad686257383702ef881986d61f7c3317697ded3841", "locator": "CSV row 4 column barcode", "quote": "SIM-P012"}]}]},
+    {"object": "ORB-MK-21", "field": "Штрихкод компонента", "status": "Нет подтверждения", "reason": "Код из мастер-данных не проверен сканированием.", "open_question": "Подтвердите код с физической упаковки.", "values": [{"value": "SIM-P021", "sources": [{"mail_id": 13, "attachment": "catalog-v1.csv", "attachment_sha256": "50f309ea490acef0065b51ad686257383702ef881986d61f7c3317697ded3841", "locator": "CSV row 5 column barcode", "quote": "SIM-P021"}]}]},
+    {"object": "ORB-MK-22", "field": "Штрихкод компонента", "status": "Нет подтверждения", "reason": "Код из мастер-данных не проверен сканированием.", "open_question": "Подтвердите код с физической упаковки.", "values": [{"value": "SIM-P022", "sources": [{"mail_id": 13, "attachment": "catalog-v1.csv", "attachment_sha256": "50f309ea490acef0065b51ad686257383702ef881986d61f7c3317697ded3841", "locator": "CSV row 6 column barcode", "quote": "SIM-P022"}]}]},
+    {"object": "ORB-MK-23", "field": "Штрихкод компонента", "status": "Нет подтверждения", "reason": "Код из мастер-данных не проверен сканированием.", "open_question": "Подтвердите код с физической упаковки.", "values": [{"value": "SIM-P023", "sources": [{"mail_id": 13, "attachment": "catalog-v1.csv", "attachment_sha256": "50f309ea490acef0065b51ad686257383702ef881986d61f7c3317697ded3841", "locator": "CSV row 7 column barcode", "quote": "SIM-P023"}]}]},
+    {"object": "ORB-SH-11", "field": "Изготовитель", "status": "Нет подтверждения", "reason": "Сведения в таблицах не подтверждены фото актуальной маркировки.", "open_question": "Подтвердите изготовителя по упаковке.", "values": [{"value": "Orbelin Labs", "sources": [{"mail_id": 13, "attachment": "catalog-v1.csv", "attachment_sha256": "50f309ea490acef0065b51ad686257383702ef881986d61f7c3317697ded3841", "locator": "CSV row 3 column manufacturer", "quote": "Orbelin Labs"}]}]},
+    {"object": "ORB-CD-12", "field": "Изготовитель", "status": "Нет подтверждения", "reason": "Сведения в таблицах не подтверждены фото актуальной маркировки.", "open_question": "Подтвердите изготовителя по упаковке.", "values": [{"value": "Orbelin Labs", "sources": [{"mail_id": 13, "attachment": "catalog-v1.csv", "attachment_sha256": "50f309ea490acef0065b51ad686257383702ef881986d61f7c3317697ded3841", "locator": "CSV row 4 column manufacturer", "quote": "Orbelin Labs"}]}]},
+    {"object": "ORB-MK-21", "field": "Изготовитель", "status": "Нет подтверждения", "reason": "Сведения в таблице не подтверждены фото актуальной маркировки.", "open_question": "Подтвердите изготовителя по упаковке.", "values": [{"value": "Maison Virel", "sources": [{"mail_id": 36, "attachment": "component-labels.csv", "attachment_sha256": "b6c600a4f6c2deba75a9a1cafd6ae695120e5c26ab6ed5aaad38efde7540dc7f", "locator": "CSV row 4 column manufacturer", "quote": "Maison Virel"}]}]},
+    {"object": "ORB-MK-22", "field": "Изготовитель", "status": "Нет подтверждения", "reason": "Сведения в таблице не подтверждены фото актуальной маркировки.", "open_question": "Подтвердите изготовителя по упаковке.", "values": [{"value": "Maison Virel", "sources": [{"mail_id": 36, "attachment": "component-labels.csv", "attachment_sha256": "b6c600a4f6c2deba75a9a1cafd6ae695120e5c26ab6ed5aaad38efde7540dc7f", "locator": "CSV row 5 column manufacturer", "quote": "Maison Virel"}]}]},
+    {"object": "ORB-MK-23", "field": "Изготовитель", "status": "Нет подтверждения", "reason": "Сведения в таблице не подтверждены фото актуальной маркировки.", "open_question": "Подтвердите изготовителя по упаковке.", "values": [{"value": "Maison Virel", "sources": [{"mail_id": 36, "attachment": "component-labels.csv", "attachment_sha256": "b6c600a4f6c2deba75a9a1cafd6ae695120e5c26ab6ed5aaad38efde7540dc7f", "locator": "CSV row 6 column manufacturer", "quote": "Maison Virel"}]}]},
+    {"object": "ORB-SH-11", "field": "Адрес изготовителя", "status": "Нет подтверждения", "reason": "Адрес в приложении не сверен с актуальной маркировкой.", "open_question": "Подтвердите адрес по упаковке.", "values": [{"value": "12 Glass Garden Way; Virelia", "sources": [{"mail_id": 36, "attachment": "component-labels.csv", "attachment_sha256": "b6c600a4f6c2deba75a9a1cafd6ae695120e5c26ab6ed5aaad38efde7540dc7f", "locator": "CSV row 2 column address", "quote": "12 Glass Garden Way; Virelia"}]}]},
+    {"object": "ORB-CD-12", "field": "Адрес изготовителя", "status": "Нет подтверждения", "reason": "Адрес в приложении не сверен с актуальной маркировкой.", "open_question": "Подтвердите адрес по упаковке.", "values": [{"value": "12 Glass Garden Way; Virelia", "sources": [{"mail_id": 36, "attachment": "component-labels.csv", "attachment_sha256": "b6c600a4f6c2deba75a9a1cafd6ae695120e5c26ab6ed5aaad38efde7540dc7f", "locator": "CSV row 3 column address", "quote": "12 Glass Garden Way; Virelia"}]}]},
+    {"object": "ORB-MK-21", "field": "Адрес изготовителя", "status": "Нет подтверждения", "reason": "Адрес в приложении не сверен с актуальной маркировкой.", "open_question": "Подтвердите адрес по упаковке.", "values": [{"value": "7 Orchard Passage; Bellaria", "sources": [{"mail_id": 36, "attachment": "component-labels.csv", "attachment_sha256": "b6c600a4f6c2deba75a9a1cafd6ae695120e5c26ab6ed5aaad38efde7540dc7f", "locator": "CSV row 4 column address", "quote": "7 Orchard Passage; Bellaria"}]}]},
+    {"object": "ORB-MK-22", "field": "Адрес изготовителя", "status": "Нет подтверждения", "reason": "Адрес в приложении не сверен с актуальной маркировкой.", "open_question": "Подтвердите адрес по упаковке.", "values": [{"value": "7 Orchard Passage; Bellaria", "sources": [{"mail_id": 36, "attachment": "component-labels.csv", "attachment_sha256": "b6c600a4f6c2deba75a9a1cafd6ae695120e5c26ab6ed5aaad38efde7540dc7f", "locator": "CSV row 5 column address", "quote": "7 Orchard Passage; Bellaria"}]}]},
+    {"object": "ORB-MK-23", "field": "Адрес изготовителя", "status": "Нет подтверждения", "reason": "Адрес в приложении не сверен с актуальной маркировкой.", "open_question": "Подтвердите адрес по упаковке.", "values": [{"value": "7 Orchard Passage; Bellaria", "sources": [{"mail_id": 36, "attachment": "component-labels.csv", "attachment_sha256": "b6c600a4f6c2deba75a9a1cafd6ae695120e5c26ab6ed5aaad38efde7540dc7f", "locator": "CSV row 6 column address", "quote": "7 Orchard Passage; Bellaria"}]}]},
+    {
+      "object": "KIT-ORBIT-731",
+      "field": "Размещение INCI на общей этикетке",
+      "status": "Нет подтверждения",
+      "reason": "Индивидуальные перечни приложены, но способ размещения на общей коробке не утверждён.",
+      "open_question": "Печатать полные перечни на общей этикетке или сослаться на индивидуальные упаковки?",
+      "values": [{
+        "value": null,
+        "sources": [
+          {"mail_id": 71, "locator": "body", "quote": "Нужно решить, печатать ли полные перечни на общей коробке или сослаться на упаковки."},
+          {"mail_id": 72, "locator": "body", "quote": "не утверждаю способ размещения составов на общей коробке."}
+        ]
+      }]
+    },
+    {"object": "ORB-SH-11", "field": "INCI", "status": "Нет подтверждения", "reason": "Текст приложен без фото актуальной маркировки.", "open_question": "Сверьте INCI на упаковке ORB-SH-11.", "values": [{"value": "Aqua; Betaine; Citrus Leaf Extract", "sources": [{"mail_id": 36, "attachment": "component-labels.csv", "attachment_sha256": "b6c600a4f6c2deba75a9a1cafd6ae695120e5c26ab6ed5aaad38efde7540dc7f", "locator": "CSV row 2 column ingredients", "quote": "Aqua; Betaine; Citrus Leaf Extract"}]}]},
+    {"object": "ORB-CD-12", "field": "INCI", "status": "Нет подтверждения", "reason": "Текст приложен без фото актуальной маркировки.", "open_question": "Сверьте INCI на упаковке ORB-CD-12.", "values": [{"value": "Aqua; Shea Fraction; Oat Sugar", "sources": [{"mail_id": 36, "attachment": "component-labels.csv", "attachment_sha256": "b6c600a4f6c2deba75a9a1cafd6ae695120e5c26ab6ed5aaad38efde7540dc7f", "locator": "CSV row 3 column ingredients", "quote": "Aqua; Shea Fraction; Oat Sugar"}]}]},
+    {"object": "ORB-MK-21", "field": "INCI", "status": "Нет подтверждения", "reason": "Текст приложен без фото актуальной маркировки.", "open_question": "Сверьте INCI на упаковке ORB-MK-21.", "values": [{"value": "Aqua; Rice Protein; Softening Blend", "sources": [{"mail_id": 36, "attachment": "component-labels.csv", "attachment_sha256": "b6c600a4f6c2deba75a9a1cafd6ae695120e5c26ab6ed5aaad38efde7540dc7f", "locator": "CSV row 4 column ingredients", "quote": "Aqua; Rice Protein; Softening Blend"}]}]},
+    {"object": "ORB-MK-22", "field": "INCI", "status": "Нет подтверждения", "reason": "Текст приложен без фото актуальной маркировки.", "open_question": "Сверьте INCI на упаковке ORB-MK-22.", "values": [{"value": "Aqua; Fig Leaf; Softening Blend", "sources": [{"mail_id": 36, "attachment": "component-labels.csv", "attachment_sha256": "b6c600a4f6c2deba75a9a1cafd6ae695120e5c26ab6ed5aaad38efde7540dc7f", "locator": "CSV row 5 column ingredients", "quote": "Aqua; Fig Leaf; Softening Blend"}]}]},
+    {"object": "ORB-MK-23", "field": "INCI", "status": "Нет подтверждения", "reason": "Текст приложен без фото актуальной маркировки.", "open_question": "Сверьте INCI на упаковке ORB-MK-23.", "values": [{"value": "Aqua; Meadow Seed; Softening Blend", "sources": [{"mail_id": 36, "attachment": "component-labels.csv", "attachment_sha256": "b6c600a4f6c2deba75a9a1cafd6ae695120e5c26ab6ed5aaad38efde7540dc7f", "locator": "CSV row 6 column ingredients", "quote": "Aqua; Meadow Seed; Softening Blend"}]}]},
+    {"object": "ORB-SH-11", "field": "Страна изготовления", "status": "Нет подтверждения", "reason": "Каталог содержит значение, но отдельного подтверждения по маркировке нет.", "open_question": "Подтвердите страну по упаковке ORB-SH-11.", "values": [{"value": "Italy", "sources": [{"mail_id": 13, "attachment": "catalog-v1.csv", "attachment_sha256": "50f309ea490acef0065b51ad686257383702ef881986d61f7c3317697ded3841", "locator": "CSV row 3 column origin", "quote": "Italy"}]}]},
+    {"object": "ORB-CD-12", "field": "Страна изготовления", "status": "Нет подтверждения", "reason": "Каталог содержит значение, но отдельного подтверждения по маркировке нет.", "open_question": "Подтвердите страну по упаковке ORB-CD-12.", "values": [{"value": "Italy", "sources": [{"mail_id": 13, "attachment": "catalog-v1.csv", "attachment_sha256": "50f309ea490acef0065b51ad686257383702ef881986d61f7c3317697ded3841", "locator": "CSV row 4 column origin", "quote": "Italy"}]}]},
+    {"object": "ORB-CD-12", "field": "Код маркировки", "status": "Нет подтверждения", "reason": "Две таблицы совпадают, но физической проверки маркировки партии нет.", "open_question": "Подтвердите наличие кода маркировки на упаковке ORB-CD-12.", "values": [{"value": "Yes", "sources": [{"mail_id": 49, "attachment": "catalog-v1.csv", "attachment_sha256": "50f309ea490acef0065b51ad686257383702ef881986d61f7c3317697ded3841", "locator": "CSV row 4 column cm", "quote": "Yes"}, {"mail_id": 50, "attachment": "marking-stock.csv", "attachment_sha256": "5b403cc6653f439b142db75b488a105a00ce634eac73344dbf013663deca4206", "locator": "CSV row 3 column scan_result", "quote": "Yes"}]}]},
+    {"object": "ORB-MK-21", "field": "Код маркировки", "status": "Нет подтверждения", "reason": "Две таблицы совпадают, но фото физической маркировки партии нет.", "open_question": "Подтвердите наличие кода маркировки на упаковке ORB-MK-21.", "values": [{"value": "No", "sources": [{"mail_id": 49, "attachment": "catalog-v1.csv", "attachment_sha256": "50f309ea490acef0065b51ad686257383702ef881986d61f7c3317697ded3841", "locator": "CSV row 5 column cm", "quote": "No"}, {"mail_id": 50, "attachment": "marking-stock.csv", "attachment_sha256": "5b403cc6653f439b142db75b488a105a00ce634eac73344dbf013663deca4206", "locator": "CSV row 4 column scan_result", "quote": "No"}]}]},
+    {"object": "ORB-MK-22", "field": "Код маркировки", "status": "Нет подтверждения", "reason": "Две таблицы совпадают, но фото физической маркировки партии нет.", "open_question": "Подтвердите наличие кода маркировки на упаковке ORB-MK-22.", "values": [{"value": "No", "sources": [{"mail_id": 49, "attachment": "catalog-v1.csv", "attachment_sha256": "50f309ea490acef0065b51ad686257383702ef881986d61f7c3317697ded3841", "locator": "CSV row 6 column cm", "quote": "No"}, {"mail_id": 50, "attachment": "marking-stock.csv", "attachment_sha256": "5b403cc6653f439b142db75b488a105a00ce634eac73344dbf013663deca4206", "locator": "CSV row 5 column scan_result", "quote": "No"}]}]},
+    {"object": "ORB-MK-23", "field": "Код маркировки", "status": "Нет подтверждения", "reason": "Две таблицы совпадают, но фото физической маркировки партии нет.", "open_question": "Подтвердите наличие кода маркировки на упаковке ORB-MK-23.", "values": [{"value": "No", "sources": [{"mail_id": 49, "attachment": "catalog-v1.csv", "attachment_sha256": "50f309ea490acef0065b51ad686257383702ef881986d61f7c3317697ded3841", "locator": "CSV row 7 column cm", "quote": "No"}, {"mail_id": 50, "attachment": "marking-stock.csv", "attachment_sha256": "5b403cc6653f439b142db75b488a105a00ce634eac73344dbf013663deca4206", "locator": "CSV row 6 column scan_result", "quote": "No"}]}]}
+  ],
+  "duplicate_adjudications": [
+    {
+      "mail_ids": [33, 34],
+      "message_id": "<collision-77@vendors.test>",
+      "decision": "keep_separate",
+      "reviewer_role": "project_lead",
+      "reason": "Одинаковый Message-ID при разных датах и содержимом; это две отдельные отправки, зафиксированные вручную до подсчёта.",
+      "sources": [
+        {"mail_id": 33, "locator": "body", "quote": "Нужен ли сегодня черновик вопросов владельцу?"},
+        {"mail_id": 34, "locator": "body", "quote": "Исправление: дату встречи перенесли на завтра."}
+      ]
+    },
+    {
+      "mail_ids": [75, 76],
+      "message_id": "<reused-note@supplylane.test>",
+      "decision": "keep_separate",
+      "reviewer_role": "project_lead",
+      "reason": "Ручная проверка отправителя, дат, темы и тел установила две разные отправки с ошибочно повторённым Message-ID.",
+      "sources": [
+        {"mail_id": 75, "locator": "body", "quote": "адрес Bellaria указан как рабочая площадка"},
+        {"mail_id": 76, "locator": "body", "quote": "юридическое наименование остаётся Maison Virel"}
+      ]
+    }
+  ]
+}

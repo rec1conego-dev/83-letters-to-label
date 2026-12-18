@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Как я работала с агентом</title>
+<style>
+  :root{--ink:#1f1b2e;--muted:#5b5475;--line:#e7e3f3;--bg:#f7f6fc;--card:#fff;--accent:#6C5CE7;--accent2:#A99BFF;--good:#1f9d6b;--bad:#d64545}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 -apple-system,"Segoe UI",Inter,Roboto,sans-serif}
+  .wrap{max-width:920px;margin:0 auto;padding:40px 20px 64px}
+  .hero{background:linear-gradient(135deg,#6C5CE7 0%,#8B7CF6 55%,#A99BFF 100%);color:#fff;border-radius:18px;padding:28px 30px}
+  .hero small{opacity:.85;letter-spacing:.04em;text-transform:uppercase;font-size:12px}
+  .hero h1{margin:6px 0 10px;font-size:30px;line-height:1.2}
+  .hero p{margin:0;font-size:17px;max-width:720px}
+  .meta{margin-top:14px;font-size:13px;opacity:.9}
+  h2{font-size:20px;margin:36px 0 12px}
+  .kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin-top:20px}
+  .kpi{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+  .kpi b{display:block;font-size:26px;line-height:1.2}
+  .kpi span{color:var(--muted);font-size:13px}
+  .kpi i{font-style:normal;font-size:13px}
+  .up{color:var(--good)} .down{color:var(--bad)}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+  .bar{display:grid;grid-template-columns:150px 1fr 110px;gap:10px;align-items:center;margin:8px 0;font-size:14px}
+  .bar .track{background:#efedf8;border-radius:6px;height:14px;overflow:hidden}
+  .bar .fill{background:linear-gradient(90deg,var(--accent),var(--accent2));height:100%;border-radius:6px}
+  .bar .v{text-align:right;font-variant-numeric:tabular-nums}
+  table{width:100%;border-collapse:collapse;font-size:14px}
+  th,td{padding:9px 10px;border-bottom:1px solid var(--line);text-align:left}
+  th{color:var(--muted);font-weight:600;font-size:12px;text-transform:uppercase;letter-spacing:.03em}
+  td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+  ul{margin:0;padding-left:20px}
+  .foot{margin-top:40px;color:var(--muted);font-size:12px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <section class="hero">
+    <small>02 / 02 · Харнесс</small>
+    <h1>Как я работала с агентом</h1>
+    <p>Дизайнер → OpenCode (GPT-6.3 Astra) → AGENTS.md → plan-reviewer, html-report, MCP → scripts/build.py → data/ → reports/. Дизайнер ставит задачу и проверяет источники, а агент следует правилам проекта и запускает воспроизводимую сборку.</p>
+    <div class="meta">17.12.2026 — 18.12.2026 · данные: data/actions.csv · PLAN_REVIEW.md · AGENTS.md · собрано 18.12.2026</div>
+  </section>
+
+  <div class="kpis">
+    <!-- KPI: повторить блок 3-4 раза -->
+    <div class="kpi"><span>Файлы EML</span><b>83</b><i class="">в учебной выгрузке</i></div>
+    <div class="kpi"><span>Уникальные письма</span><b>82</b><i class="">после удаления байтового дубля</i></div>
+    <div class="kpi"><span>Проверенные поля</span><b>52</b><i class="">сверены с учебным ключом</i></div>
+    <div class="kpi"><span>Записи журнала</span><b>18</b><i class="">по всем ролям</i></div>
+  </div>
+
+  <h2>Записи журнала по ролям · всего 18</h2>
+  <div class="card">
+    <!-- Бар: width = доля от максимума, в процентах -->
+    <div class="bar"><span>Агент</span><div class="track"><div class="fill" style="width:100.00%"></div></div><span class="v">16</span></div>
+    <div class="bar"><span>Дизайнер</span><div class="track"><div class="fill" style="width:6.25%"></div></div><span class="v">1</span></div>
+    <div class="bar"><span>Ревьюер</span><div class="track"><div class="fill" style="width:6.25%"></div></div><span class="v">1</span></div>
+  </div>
+
+  <h2>Элементы харнесса, назначение и права</h2>
+  <div class="card">
+    <table>
+      <thead><tr><th>Элемент / файл или среда / назначение / права</th><th class="n">Источники</th></tr></thead>
+      <tbody>
+        <tr><td><b>OpenCode</b><br>CLI-сессия дизайнера<br>Ведёт работу по плану и запускает пересборку.<br>Права: В рамках поручения и правил проекта.</td><td class="n"><a href="../data/actions.csv">data/<wbr>actions.csv</a> · <a href="../AGENTS.md">AGENTS.md</a></td></tr>
+        <tr><td><b>GPT-6.3 Astra</b><br>Финальная сессия OpenCode<br>Помогала подготовить учебный комплект.<br>Права: Доступ опосредован инструментами агента.</td><td class="n"><a href="../data/actions.csv">data/<wbr>actions.csv</a> · <a href="../data/README.md">data/<wbr>README.md</a></td></tr>
+        <tr><td><b>AGENTS.md</b><br>Файл правил проекта<br>Ограничивает учебную сборку вымышленными материалами.<br>Права: Правила сами не выдают прав.</td><td class="n"><a href="../AGENTS.md">AGENTS.md</a> · <a href="../scripts/build.py">scripts/<wbr>build.py</a></td></tr>
+        <tr><td><b>plan-reviewer</b><br>Субагент OpenCode<br>Проверяет план. Вердикт от 17.12 относится к DEMO-47; контрольный от 18.12 — к локальному повторению 1.2.0.<br>Права: Чтение *.md и .gitignore; webfetch только к https://www.rfc-editor.org/rfc/*; вызов skill. Без записи и доступа к data/raw/*.eml и *.json.</td><td class="n"><a href="../.opencode/agents/plan-reviewer.md">.opencode/<wbr>agents/<wbr>plan-reviewer.md</a> · <a href="../PLAN_REVIEW.md">PLAN_REVIEW.md</a></td></tr>
+        <tr><td><b>html-report</b><br>Локальный скилл<br>Задаёт структуру двух учебных отчётов.<br>Права: Чтение шаблона; скилл не выдаёт прав.</td><td class="n"><a href="../.opencode/skills/html-report/SKILL.md">.opencode/<wbr>skills/<wbr>html-report/<wbr>SKILL.md</a> · <a href="../.opencode/skills/html-report/template.html">.opencode/<wbr>skills/<wbr>html-report/<wbr>template.html</a></td></tr>
+        <tr><td><b>scripts/build.py</b><br>Python · локальная сборка<br>Запускает изолированное извлечение, сверку и рендеринг.<br>Права: Чтение учебных входов, запись реестров и HTML.</td><td class="n"><a href="../scripts/build.py">scripts/<wbr>build.py</a> · <a href="../data/processed/verification.json">data/<wbr>processed/<wbr>verification.json</a></td></tr>
+        <tr><td><b>Basic Memory MCP</b><br>Внешний MCP<br>Проверить требования уроков 4.3 и 4.4. Прочитаны конспекты курса; сборка не обращается к памяти.<br>Права: Чтение конспектов вне сборки.</td><td class="n"><a href="../data/actions.csv">data/<wbr>actions.csv</a></td></tr>
+        <tr><td><b>Субагенты general</b><br>Внешние субагенты сессии OpenCode<br>Подготовить сборку и документацию. Подготовлены исходник сборки и инструкция запуска.<br>Права: В пределах поручений сессии.</td><td class="n"><a href="../scripts/build.py">scripts/<wbr>build.py</a></td></tr>
+        <tr><td><b>Неподключённые элементы</b><br>В комплекте нет opencode.json.<br>Playwright и другие внешние инструменты сессии для пересборки не нужны.<br>Права: Сборка не обращается к внешним инструментам.</td><td class="n"><a href="../README.md">README.md</a> · <a href="../data/actions.csv">data/<wbr>actions.csv</a></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>Как считали</h2>
+  <div class="card"><ul>
+    <li>Источник: <a href="../data/actions.csv">data/<wbr>actions.csv</a> · <a href="../PLAN.md">PLAN.md</a> · <a href="../PLAN_REVIEW.md">PLAN_REVIEW.md</a> · <a href="../AGENTS.md">AGENTS.md</a> · <a href="../data/processed/summary.json">data/<wbr>processed/<wbr>summary.json</a></li>
+    <li>Скрипт: <code><a href="../scripts/build.py">scripts/<wbr>build.py</a></code></li>
+    <li>В <a href="../data/actions.csv">data/<wbr>actions.csv</a> учитываем каждую из 18 строк данных один раз по роли. Период — от первой до последней даты в журнале.</li><li>Файлы, подтверждающие записи журнала: <a href="../AGENTS.md">AGENTS.md</a> · <a href="../PLAN.md">PLAN.md</a> · <a href="../PLAN_REVIEW.md">PLAN_REVIEW.md</a> · <a href="../data/README.md">data/<wbr>README.md</a> · <a href="../data/actions.csv">data/<wbr>actions.csv</a> · <a href="../data/processed/verification.json">data/<wbr>processed/<wbr>verification.json</a> · <a href="../data/reference/manifest.json">data/<wbr>reference/<wbr>manifest.json</a> · <a href="../scripts/analyze_training.py">scripts/<wbr>analyze_training.py</a> · <a href="../scripts/build.py">scripts/<wbr>build.py</a> · <a href="../scripts/check_training.py">scripts/<wbr>check_training.py</a> · <a href="../scripts/generate_training.py">scripts/<wbr>generate_training.py</a> · <a href="../scripts/test_training.py">scripts/<wbr>test_training.py</a> · <a href="../scripts/verify_training.py">scripts/<wbr>verify_training.py</a></li><li>Для пересборки: <code>python -B -X utf8 scripts/build.py</code>. <a href="report.html">Аналитический отчёт: поля ТЗ и письма-источники</a>.</li>
+  </ul></div>
+
+  <h2>Ограничения</h2>
+  <div class="card"><ul>
+    <li>Журнал включает историю подготовки двух версий.</li><li>Самоссылки на data/actions.csv: 3. Эти строки фиксируют запись в журнале, но не дают отдельного артефакта вызова.</li><li>Журнал не измеряет время и не является полной записью вызовов. Модель указана только для финального этапа.</li><li>Внешние инструменты сессии: Basic Memory MCP, локальный Playwright, глобальные скиллы humanizer и editorial-design, а также скилл оформления cosiera-html из исторических строк до разделения комплектов. Они не входят в .opencode/ этой версии и не нужны для scripts/build.py. Проектного opencode.json нет.</li>
+  </ul></div>
+
+  <p class="foot">Отчёт собран CLI-агентом по шаблону html-report. Цифры проверены запуском скрипта.</p>
+</div>
+</body>
+</html>

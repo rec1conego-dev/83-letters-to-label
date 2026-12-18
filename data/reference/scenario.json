@@ -1,0 +1,144 @@
+{
+  "schema_version": 1,
+  "timeline": {
+    "start": "2027-01-05T09:00:00+00:00",
+    "interval_hours": 24
+  },
+  "roles": {
+    "designer": {"address": "vera@atelier.test", "title": "Дизайнер упаковки"},
+    "project_lead": {"address": "roman@orbitworks.test", "title": "Координатор проекта"},
+    "product_owner": {"address": "nina@orbitworks.test", "title": "Владелец спецификации", "may_confirm_origin": true, "may_confirm_assortment": true, "may_confirm_barcode": true, "may_confirm_component_specs": true, "may_confirm_front_title": false},
+    "catalog": {"address": "dmitri@orbitworks.test", "title": "Администратор каталога"},
+    "warehouse": {"address": "alina@stockhouse.test", "title": "Координатор склада"},
+    "printer": {"address": "max@paperworks.test", "title": "Специалист печати"},
+    "quality": {"address": "olga@qualitydesk.test", "title": "Специалист качества"},
+    "marketing": {"address": "rita@branddesk.test", "title": "Редактор бренда"},
+    "supplier": {"address": "ivan@supplylane.test", "title": "Поставщик компонентов"},
+    "operations": {"address": "pavel@orbitworks.test", "title": "Операционный менеджер"}
+  },
+  "documents": {
+    "catalog-v1.csv": {
+      "media_type": "text/csv",
+      "content": "object,component,name,volume,origin,manufacturer,cm,barcode\nKIT-ORBIT-731,,Mareliax набор: дуэт и три маски,,,,,SIM-K731\nORB-SH-11,SH-11,Mareliax Shine Wash,250 ml,Italy,Orbelin Labs,Yes,SIM-P011\nORB-CD-12,CD-12,Mareliax Soft Rinse,200 ml,Italy,Orbelin Labs,Yes,SIM-P012\nORB-MK-21,MK-21,Mareliax Mask A,15 ml,France,Maison Virel,No,SIM-P021\nORB-MK-22,MK-22,Mareliax Mask B,15 ml,France,Maison Virel,No,SIM-P022\nORB-MK-23,MK-23,Mareliax Mask C,15 ml,France,Maison Virel,No,SIM-P023\nKIT-MOSS-204,,Mossway travel pair,,,,,SIM-M204\n",
+      "row_labels": {"2": "KIT-ORBIT-731", "3": "ORB-SH-11", "4": "ORB-CD-12", "5": "ORB-MK-21", "6": "ORB-MK-22", "7": "ORB-MK-23", "8": "KIT-MOSS-204"}
+    },
+    "component-labels.csv": {
+      "media_type": "text/csv",
+      "content": "component,printed_name,ingredients,manufacturer,address\nORB-SH-11,Mareliax Shine Wash,Aqua; Betaine; Citrus Leaf Extract,Orbelin Labs,12 Glass Garden Way; Virelia\nORB-CD-12,Mareliax Soft Rinse,Aqua; Shea Fraction; Oat Sugar,Orbelin Labs,12 Glass Garden Way; Virelia\nORB-MK-21,Mareliax Mask A,Aqua; Rice Protein; Softening Blend,Maison Virel,7 Orchard Passage; Bellaria\nORB-MK-22,Mareliax Mask B,Aqua; Fig Leaf; Softening Blend,Maison Virel,7 Orchard Passage; Bellaria\nORB-MK-23,Mareliax Mask C,Aqua; Meadow Seed; Softening Blend,Maison Virel,7 Orchard Passage; Bellaria\n",
+      "row_labels": {"2": "ORB-SH-11", "3": "ORB-CD-12", "4": "ORB-MK-21", "5": "ORB-MK-22", "6": "ORB-MK-23"}
+    },
+    "name-proposals.txt": {
+      "media_type": "text/plain",
+      "content": "[catalog]\nMareliax набор: дуэт и три маски\n\n[marketing]\nMareliax by Avenor — ритуал обновления\n"
+    },
+    "origin-note.txt": {
+      "media_type": "text/plain",
+      "content": "[supplier note]\nНаш технолог сообщает: маски серии M-21/23 выпускаются на площадке в Bellaria, Italy. Это предварительная справка; маркировку каждой партии мы пока не приложили.\n"
+    },
+    "marking-stock.csv": {
+      "media_type": "text/csv",
+      "content": "component,scan_result,checked_on\nORB-SH-11,No,2027-01-19\nORB-CD-12,Yes,2027-01-19\nORB-MK-21,No,2027-01-19\nORB-MK-22,No,2027-01-19\nORB-MK-23,No,2027-01-19\n"
+    },
+    "print-capabilities.txt": {
+      "media_type": "text/plain",
+      "content": "[other order]\nThe shared printer can feed stock up to 86 mm wide. One test file for a different product used 300 dpi. Neither value is an approved label size for KIT-ORBIT-731.\n"
+    },
+    "carton-spec.csv": {
+      "media_type": "text/csv",
+      "content": "kit,outer_box,material_code,usable_label_area\nKIT-ORBIT-731,blue corrugated carton,not entered,not measured\n"
+    },
+    "other-kit.csv": {
+      "media_type": "text/csv",
+      "content": "kit,product,trial_size,print_note\nKIT-MOSS-204,Mossway travel pair,64 mm,trial only; not applicable to KIT-ORBIT-731\n"
+    },
+    "lot-template.txt": {
+      "media_type": "text/plain",
+      "content": "[shared variable-data request]\nA separate template can hold a lot code and best-before date. This request does not specify the dimensions or stock of the main KIT-ORBIT-731 label.\n"
+    }
+  },
+  "messages": [
+    {"id": 1, "from": "roman@orbitworks.test", "to": ["vera@atelier.test"], "subject": "Новая задача: комплект ORBIT", "body": "Впервые собираем коробочный комплект KIT-ORBIT-731. Нужна понятная этикетка, но исходного брифа пока нет. Сначала соберём проверяемые сведения."},
+    {"id": 2, "from": "vera@atelier.test", "to": ["roman@orbitworks.test"], "subject": "Re: Новая задача: комплект ORBIT", "body": "Чтобы начать, подскажите, какой источник считать актуальным и кто вправе утверждать текст?", "in_reply_to": 1, "references": [1]},
+    {"id": 3, "from": "roman@orbitworks.test", "to": ["vera@atelier.test", "nina@orbitworks.test"], "subject": "Re: Новая задача: комплект ORBIT", "body": "Каталог нужен для первичной сверки. Готовую этикетку пока не делаем: сначала выясним состав заказа и открытые решения.", "in_reply_to": 2, "references": [1, 2]},
+    {"id": 4, "from": "nina@orbitworks.test", "to": ["vera@atelier.test", "roman@orbitworks.test"], "subject": "Кто принимает решения по KIT-ORBIT-731", "body": "Я веду спецификацию комплекта и могу подтвердить страну происхождения компонентов, состав набора, номинальные объёмы компонентов и штрихкод набора. Финальный заголовок на лицевой стороне должен утвердить руководитель марки."},
+    {"id": 5, "from": "vera@atelier.test", "to": ["max@paperworks.test"], "subject": "Параметры печати для нового комплекта", "body": "Подскажите, пожалуйста, ограничения печати именно для KIT-ORBIT-731: размер, материал, принтер и формат исходника."},
+    {"id": 6, "from": "max@paperworks.test", "to": ["vera@atelier.test", "roman@orbitworks.test"], "subject": "Re: Параметры печати для нового комплекта", "body": "Прикладываю общие сведения о другом заказе. Верхний предел подачи принтера не задаёт размер вашей этикетки.", "in_reply_to": 5, "references": [5], "attachments": ["print-capabilities.txt"]},
+    {"id": 7, "from": "vera@atelier.test", "to": ["roman@orbitworks.test"], "subject": "Ограничение или размер?", "body": "Зафиксирую 86 мм только как предел принтера. В письме прямо сказано, что это не утверждённая ширина этикетки ORBIT."},
+    {"id": 8, "from": "dmitri@orbitworks.test", "to": ["vera@atelier.test", "nina@orbitworks.test"], "subject": "Выгрузка карточек для двух наборов", "body": "Во вложении первая выгрузка. Строки KIT-ORBIT-731 и KIT-MOSS-204 относятся к разным комплектам; не переносите параметры MOSS на ORBIT.", "attachments": ["catalog-v1.csv"]},
+    {"id": 9, "from": "vera@atelier.test", "to": ["dmitri@orbitworks.test"], "subject": "Уточнение строк каталога", "body": "Подтвердите, пожалуйста, что для текущей задачи нужен только KIT-ORBIT-731, а строка Mossway приведена как контекст.", "in_reply_to": 8, "references": [8]},
+    {"id": 10, "from": "nina@orbitworks.test", "to": ["vera@atelier.test", "roman@orbitworks.test"], "subject": "Состав ORBIT", "body": "Подтверждаю для заказа KIT-ORBIT-731: шампунь ORB-SH-11, кондиционер ORB-CD-12 и маски ORB-MK-21, ORB-MK-22, ORB-MK-23. Это пять отдельных продуктов."},
+    {"id": 11, "from": "alina@stockhouse.test", "to": ["roman@orbitworks.test"], "subject": "План сборки KIT-ORBIT-731", "body": "Склад получил запрос на 240 комплектов. Количество собранных коробок не равно тиражу основной наклейки: ещё нужны проба и резерв."},
+    {"id": 12, "from": "vera@atelier.test", "to": ["dmitri@orbitworks.test", "nina@orbitworks.test"], "subject": "Страна изготовления масок", "body": "В карточках указана Франция. Есть ли отдельное подтверждение по физической маркировке всех трёх масок?"},
+    {"id": 13, "from": "dmitri@orbitworks.test", "to": ["vera@atelier.test", "roman@orbitworks.test"], "subject": "Re: Выгрузка карточек для двух наборов", "body": "Переотправляю исходную выгрузку из каталога, чтобы ссылка на приложение не потерялась.", "in_reply_to": 8, "references": [8], "attachments": ["catalog-v1.csv"]},
+    {"id": 14, "from": "olga@qualitydesk.test", "to": ["vera@atelier.test"], "subject": "Адрес не равен стране", "body": "Не выводите страну изготовления из адреса изготовителя. Это разные поля; для масок нужен источник по маркировке или решение владельца спецификации."},
+    {"id": 15, "from": "roman@orbitworks.test", "to": ["nina@orbitworks.test"], "subject": "Кто сверит происхождение", "body": "Нина, подтвердите страну каждой маски или укажите, какой документ запросить у поставщика."},
+    {"id": 16, "from": "dmitri@orbitworks.test", "to": ["vera@atelier.test"], "subject": "Каталожное название", "body": "Текущее учётное название комплекта: «Mareliax набор: дуэт и три маски». Это строка каталога, не согласование заголовка на коробке."},
+    {"id": 17, "from": "rita@branddesk.test", "to": ["vera@atelier.test", "roman@orbitworks.test"], "subject": "Идея лицевого заголовка", "body": "Предлагаю для лицевой стороны: «Mareliax by Avenor — ритуал обновления». Пока это редакторское предложение, решения руководителя марки нет.", "attachments": ["name-proposals.txt"]},
+    {"id": 18, "from": "vera@atelier.test", "to": ["roman@orbitworks.test", "nina@orbitworks.test"], "subject": "Нужно выбрать заголовок", "body": "Сейчас есть каталожная строка и предложение маркетинга. Какой точный заголовок вы утверждаете для печати?", "in_reply_to": 17, "references": [16, 17]},
+    {"id": 19, "from": "roman@orbitworks.test", "to": ["vera@atelier.test"], "subject": "Re: Нужно выбрать заголовок", "body": "Я передал вопрос руководителю марки. У меня нет полномочий выбрать один из вариантов.", "in_reply_to": 18, "references": [16, 17, 18]},
+    {"id": 20, "from": "alina@stockhouse.test", "to": ["roman@orbitworks.test"], "subject": "Внешняя коробка комплекта", "body": "Для сборки зарезервирован синий гофрокороб. Код материала и свободную площадь под наклейку в спецификации пока не заполнили."},
+    {"id": 21, "from": "alina@stockhouse.test", "to": ["vera@atelier.test"], "subject": "Спецификация короба", "body": "Прикладываю только параметры внешней коробки. Синий цвет не указывает материал наклейки.", "attachments": ["carton-spec.csv"]},
+    {"id": 22, "from": "vera@atelier.test", "to": ["alina@stockhouse.test"], "subject": "Площадь на синем коробе", "body": "Подскажите размеры ровной зоны и поверхность в месте наклейки. В таблице площадь не измерена.", "in_reply_to": 21, "references": [21]},
+    {"id": 23, "from": "alina@stockhouse.test", "to": ["vera@atelier.test"], "subject": "Re: Площадь на синем коробе", "body": "Измерения у меня пока нет. Запросила у упаковочного участка фотографию и линейку; отвечу после проверки.", "in_reply_to": 22, "references": [21, 22]},
+    {"id": 24, "from": "olga@qualitydesk.test", "to": ["vera@atelier.test"], "subject": "Знаки на внешней упаковке", "body": "Знак переработки зависит от установленного материала. В спецификации KIT-ORBIT-731 код материала отсутствует, поэтому знак пока не назначаю."},
+    {"id": 25, "from": "vera@atelier.test", "to": ["olga@qualitydesk.test"], "subject": "Нужны данные по материалу", "body": "Правильно понимаю: до кода материала и проверки применимости знак на макет не переносим?", "in_reply_to": 24, "references": [24]},
+    {"id": 26, "from": "vera@atelier.test", "to": ["max@paperworks.test"], "subject": "Повторный вопрос о размере", "body": "Нужны согласованные ширина и высота наклейки ORBIT, а также носитель. Ограничение подачи принтера из другого заказа не отвечает на эти вопросы."},
+    {"id": 27, "from": "max@paperworks.test", "to": ["vera@atelier.test"], "subject": "Re: Повторный вопрос о размере", "body": "Для этой позиции заказа на макет и замера короба у печати нет. Нужны данные от владельца упаковки.", "in_reply_to": 26, "references": [26]},
+    {"id": 28, "from": "ivan@supplylane.test", "to": ["vera@atelier.test", "dmitri@orbitworks.test"], "subject": "Справка по серии масок", "body": "Передаю предварительную справку технолога. Она не подписана и не заменяет маркировку конкретной поставленной партии.", "attachments": ["origin-note.txt"]},
+    {"id": 29, "from": "vera@atelier.test", "to": ["olga@qualitydesk.test"], "subject": "Можно ли принять справку поставщика?", "body": "В справке упомянута Италия, а каталог содержит Францию. Уточните, что достаточно для подтверждения и какая версия должна быть отменена."},
+    {"id": 30, "from": "ivan@supplylane.test", "to": ["olga@qualitydesk.test", "nina@orbitworks.test"], "subject": "Дополнение к справке", "body": "Дублирую заметку технолога; фото маркировки трёх партий ещё собираем.", "attachments": ["origin-note.txt"]},
+    {"id": 31, "from": "olga@qualitydesk.test", "to": ["vera@atelier.test"], "subject": "Предложение не является выбором", "body": "До ответа уполномоченного владельца сохраняйте обе версии. Адрес площадки и письмо поставщика сами по себе не подтверждают поле этикетки."},
+    {"id": 32, "from": "vera@atelier.test", "to": ["ivan@supplylane.test"], "subject": "Запрос маркировки", "body": "Пришлите фото упаковки каждой маски с читаемыми страной и изготовителем, а также дату партии."},
+    {"id": 33, "from": "roman@orbitworks.test", "to": ["vera@atelier.test"], "subject": "Повторное письмо о сроках", "body": "Нужен ли сегодня черновик вопросов владельцу? Текст этикетки без ответа по стране не утверждаем.", "message_id": "<collision-77@vendors.test>"},
+    {"id": 34, "from": "roman@orbitworks.test", "to": ["vera@atelier.test"], "subject": "Повторное письмо о сроках", "body": "Исправление: дату встречи перенесли на завтра. Предыдущее письмо с тем же техническим идентификатором не удаляйте; это отдельная отправка с изменённым содержимым.", "message_id": "<collision-77@vendors.test>"},
+    {"id": 35, "from": "vera@atelier.test", "to": ["roman@orbitworks.test"], "subject": "Зафиксировала коллизию идентификатора", "body": "Оба письма имеют одинаковый Message-ID, но различаются телом и датой. Сохраняю пути и проверю отправителя, дату, тему и содержимое вручную."},
+    {"id": 36, "from": "dmitri@orbitworks.test", "to": ["vera@atelier.test"], "subject": "Поля компонентов и составы", "body": "Обновлённая таблица содержит коды, объёмы, данные изготовителей и тексты индивидуальных этикеток. В строках есть пустые значения.", "attachments": ["component-labels.csv"]},
+    {"id": 37, "from": "ivan@supplylane.test", "to": ["vera@atelier.test"], "subject": "Повтор справки по маскам", "body": "Повторно приложил записку технолога; фотографии маркировки пока не готовы.", "attachments": ["origin-note.txt"]},
+    {"id": 38, "from": "nina@orbitworks.test", "to": ["vera@atelier.test", "olga@qualitydesk.test", "roman@orbitworks.test"], "subject": "Решение по стране масок", "body": "Подтверждаю: все три маски для комплекта произведены в Италии. Эта запись заменяет Францию в каталожной выгрузке. Решение относится только к ORB-MK-21, ORB-MK-22 и ORB-MK-23."},
+    {"id": 39, "from": "vera@atelier.test", "to": ["nina@orbitworks.test"], "subject": "Подтвердите границы решения", "body": "Зафиксировала Италию для трёх кодов масок. Адрес изготовителя и страну двух средств для волос оставляю отдельными полями."},
+    {"id": 40, "from": "nina@orbitworks.test", "to": ["vera@atelier.test"], "subject": "Re: Подтвердите границы решения", "body": "Верно. Моё письмо не меняет изготовителей и происхождение шампуня или кондиционера. Отдельно подтверждаю номинальные объёмы по продуктовой спецификации: ORB-SH-11 — 250 ml; ORB-CD-12 — 200 ml; ORB-MK-21, ORB-MK-22 и ORB-MK-23 — по 15 ml.", "in_reply_to": 39, "references": [38, 39]},
+    {"id": 41, "from": "rita@branddesk.test", "to": ["vera@atelier.test"], "subject": "Повтор вариантов заголовка", "body": "Прикладываю те же два редакторских варианта из предыдущей ветки. Ни один пока не утверждён.", "attachments": ["name-proposals.txt"]},
+    {"id": 42, "from": "vera@atelier.test", "to": ["roman@orbitworks.test"], "subject": "Заголовок всё ещё не выбран", "body": "Каталожное название и слоган маркетинга различаются. Ответ координатора о передаче вопроса не является выбором руководителя марки."},
+    {"id": 43, "from": "roman@orbitworks.test", "to": ["vera@atelier.test", "rita@branddesk.test"], "subject": "Запрос решения по названию", "body": "Прошу руководителя марки указать точный текст и подтвердить, какой вариант заменить. Пока не включайте ни один вариант как утверждённый."},
+    {"id": 44, "from": "pavel@orbitworks.test", "to": ["max@paperworks.test"], "subject": "Отдельный шаблон партии", "body": "Нужен повторно используемый шаблон для переменных кода партии и даты. Это отдельная задача и не заказ основной этикетки комплекта."},
+    {"id": 45, "from": "max@paperworks.test", "to": ["pavel@orbitworks.test"], "subject": "Re: Отдельный шаблон партии", "body": "В универсальный файл можно передавать переменные значения. Его настройка не задаёт размер, материал и текст наклейки ORBIT.", "in_reply_to": 44, "references": [44], "attachments": ["lot-template.txt"]},
+    {"id": 46, "from": "vera@atelier.test", "to": ["pavel@orbitworks.test"], "subject": "Разделяю два макета", "body": "Отмечу отдельно запрос переменных данных и незаполненные параметры основной наклейки, чтобы результаты не смешались."},
+    {"id": 47, "from": "pavel@orbitworks.test", "to": ["vera@atelier.test"], "subject": "Шаблон переменных данных готов", "body": "Общий шаблон кода партии подготовлен для тестовой линии. Это не акт приёмки и не файл комплекта KIT-ORBIT-731."},
+    {"id": 48, "from": "alina@stockhouse.test", "to": ["dmitri@orbitworks.test"], "subject": "Маркировка комплектующих", "body": "При сверке остатков хочу видеть коды всех пяти компонентов и отдельный результат наличия кода маркировки."},
+    {"id": 49, "from": "dmitri@orbitworks.test", "to": ["alina@stockhouse.test", "vera@atelier.test"], "subject": "Код маркировки в карточках", "body": "В мастер-данных для шампуня отмечено Yes. Для кондиционера тоже Yes; по маскам стоит No.", "attachments": ["catalog-v1.csv"]},
+    {"id": 50, "from": "alina@stockhouse.test", "to": ["vera@atelier.test", "dmitri@orbitworks.test"], "subject": "Результат складской выборки", "body": "Во вложении ручной список проверки. Для ORB-SH-11 записала No, а для ORB-CD-12 — Yes. Штрихкодов на фото упаковок пока нет.", "attachments": ["marking-stock.csv"]},
+    {"id": 51, "from": "vera@atelier.test", "to": ["alina@stockhouse.test"], "subject": "Противоречие по шампуню", "body": "Карточка и складская выборка расходятся по ORB-SH-11. Не буду считать одну запись верной без повторной физической проверки."},
+    {"id": 52, "from": "roman@orbitworks.test", "to": ["alina@stockhouse.test"], "subject": "Попросите фото упаковки", "body": "Сверьте маркировку конкретной партии и пришлите фото каждого компонента. Таблица из каталога не показывает фактическое наличие на складе."},
+    {"id": 53, "from": "alina@stockhouse.test", "to": ["roman@orbitworks.test"], "subject": "Фото ещё не получены", "body": "Сканирование перенесли до комплектации. На сегодня у меня есть только ручная таблица, физическое фото не подтверждено."},
+    {"id": 54, "from": "olga@qualitydesk.test", "to": ["vera@atelier.test"], "subject": "Не выводить статус продажи из SAMPLE", "body": "Надпись SAMPLE встречается в старом примере другого набора. Для ORBIT она не доказывает запрет продажи масок."},
+    {"id": 55, "from": "vera@atelier.test", "to": ["olga@qualitydesk.test"], "subject": "Запрос применимости документов", "body": "Уточните применимые документы для пяти кодов ORBIT. Общая дискуссия о демонстрационных образцах не заменяет проверку этих товаров."},
+    {"id": 56, "from": "olga@qualitydesk.test", "to": ["vera@atelier.test"], "subject": "Документы не приложены", "body": "В папке заявки не нашла подтверждение по двум новым маскам. Это означает, что у меня нет копии, но не доказывает отсутствия документа."},
+    {"id": 57, "from": "alina@stockhouse.test", "to": ["vera@atelier.test"], "subject": "Данные внешней упаковки", "body": "Прикладываю активированную строку упаковки. В ней нет кода материала и размеров этикетки.", "attachments": ["carton-spec.csv"]},
+    {"id": 58, "from": "vera@atelier.test", "to": ["alina@stockhouse.test"], "subject": "Размеры зоны наклейки", "body": "Для подготовки файла нужны длина и ширина ровной зоны. Уточните также, какая сторона короба считается лицевой."},
+    {"id": 59, "from": "alina@stockhouse.test", "to": ["vera@atelier.test"], "subject": "Re: Размеры зоны наклейки", "body": "Лицевая сторона будет обращена к покупателю, но участок ещё не измерили. Запишу вопрос как открытый.", "in_reply_to": 58, "references": [57, 58]},
+    {"id": 60, "from": "max@paperworks.test", "to": ["vera@atelier.test"], "subject": "Сверка оборудования другого участка", "body": "У другого участка ширина подачи отличается. Не переносите его пробу на ваш заказ.", "attachments": ["other-kit.csv"]},
+    {"id": 61, "from": "vera@atelier.test", "to": ["max@paperworks.test"], "subject": "Какая модель назначена ORBIT?", "body": "В заказе не вижу закреплённой модели принтера или профиля материала. Подтвердите, назначен ли конкретный участок."},
+    {"id": 62, "from": "max@paperworks.test", "to": ["vera@atelier.test"], "subject": "Оборудование не закреплено", "body": "Для ORBIT принтер ещё не назначили. Возможности общей линии — только справочная информация."},
+    {"id": 63, "from": "pavel@orbitworks.test", "to": ["roman@orbitworks.test"], "subject": "Переменные данные отдельной партией", "body": "Код партии будет назначен после комплектования, а дата годности зависит от самого раннего срока среди компонентов."},
+    {"id": 64, "from": "vera@atelier.test", "to": ["pavel@orbitworks.test"], "subject": "Кто наносит переменные данные?", "body": "Нужны место нанесения, исполнитель и число экземпляров отдельного шаблона. Это не количество основной наклейки."},
+    {"id": 65, "from": "roman@orbitworks.test", "to": ["vera@atelier.test"], "subject": "Пока нет тиража печати", "body": "240 комплектов — план сборки. Тираж этикеток с пробой и запасом ещё не рассчитан.", "in_reply_to": 11, "references": [11]},
+    {"id": 66, "from": "dmitri@orbitworks.test", "to": ["vera@atelier.test"], "subject": "Код комплекта в каталоге", "body": "Код набора для этой задачи — SIM-K731. Не подменяйте его кодами пяти комплектующих."},
+    {"id": 67, "from": "nina@orbitworks.test", "to": ["vera@atelier.test"], "subject": "Подтверждение кода набора", "body": "Подтверждаю SIM-K731 для комплекта KIT-ORBIT-731. Отдельные коды продуктов остаются в таблице компонентов."},
+    {"id": 68, "from": "dmitri@orbitworks.test", "to": ["vera@atelier.test"], "subject": "Неактуальный штрихкод MOSS", "body": "SIM-M204 относится к KIT-MOSS-204 и в материалах ORBIT не используется."},
+    {"id": 69, "from": "vera@atelier.test", "to": ["dmitri@orbitworks.test"], "subject": "Проверка кода MOSS", "body": "Исключила этот код из карточки комплекта ORBIT и пометила письмо как пример другого товара."},
+    {"id": 70, "from": "dmitri@orbitworks.test", "to": ["vera@atelier.test"], "subject": "Индивидуальные сведения компонентов", "body": "Прикладываю отдельные строки упаковок, чтобы не объединять составы и адреса изготовителей между продуктами.", "attachments": ["component-labels.csv"]},
+    {"id": 71, "from": "vera@atelier.test", "to": ["olga@qualitydesk.test"], "subject": "Состав на общей этикетке KIT-ORBIT-731?", "body": "В индивидуальной таблице есть разные перечни ингредиентов. Нужно решить, печатать ли полные перечни на общей коробке или сослаться на упаковки."},
+    {"id": 72, "from": "olga@qualitydesk.test", "to": ["vera@atelier.test"], "subject": "Нужна проверка применимого текста", "body": "Без спецификации носителя и проверки требований не утверждаю способ размещения составов на общей коробке.", "in_reply_to": 71, "references": [71]},
+    {"id": 73, "from": "vera@atelier.test", "to": ["nina@orbitworks.test", "olga@qualitydesk.test"], "subject": "Составы остаются открытыми", "body": "Зафиксировала точные INCI по каждой упаковке, но размещение на общей этикетке не подтверждено."},
+    {"id": 74, "from": "ivan@supplylane.test", "to": ["vera@atelier.test"], "subject": "Адрес производства", "body": "Наш архивный список показывает изготовителя Maison Virel для трёх масок. Перепроверьте адрес по новой маркировке.", "message_id": false, "attachments": ["component-labels.csv"]},
+    {"id": 75, "from": "ivan@supplylane.test", "to": ["vera@atelier.test"], "subject": "Уточнение по адресу", "body": "Почтовый отдел вернул письмо: адрес Bellaria указан как рабочая площадка, но юридический адрес изготовителя может отличаться.", "message_id": "<reused-note@supplylane.test>"},
+    {"id": 76, "from": "ivan@supplylane.test", "to": ["vera@atelier.test"], "subject": "Уточнение по адресу", "body": "Исправление для архива: юридическое наименование остаётся Maison Virel; место выпуска и почтовый адрес следует хранить раздельно.", "message_id": "<reused-note@supplylane.test>"},
+    {"id": 77, "from": "roman@orbitworks.test", "to": ["vera@atelier.test"], "subject": "Ручная проверка коллизии поставщика", "body": "Сверил отправителя, даты, тему и тела писем 75–76. Это две отдельные отправки с повторно использованным Message-ID; сохраните обе и отметьте решение в журнале."},
+    {"id": 78, "from": "vera@atelier.test", "to": ["nina@orbitworks.test"], "subject": "Нужен выбор лицевого названия", "body": "Подтвердите один из двух вариантов названия комплекта или пришлите новый точный текст. Ваши полномочия по стране не дают мне основания выбрать название."},
+    {"id": 79, "from": "nina@orbitworks.test", "to": ["vera@atelier.test"], "subject": "Re: Нужен выбор лицевого названия", "body": "Задачу по тексту передала руководителю марки; сама выбрать лицевой заголовок не уполномочена.", "in_reply_to": 78, "references": [17, 18, 78]},
+    {"id": 80, "from": "vera@atelier.test", "to": ["roman@orbitworks.test"], "subject": "Список решений перед макетом", "body": "Подтверждены состав набора и страна масок. Остаются заголовок, маркировка шампуня, размеры, материал и тираж."},
+    {"id": 81, "from": "max@paperworks.test", "to": ["vera@atelier.test"], "subject": "Печать ждёт замер", "body": "Когда склад пришлёт площадь короба и спецификацию носителя, я проверю технологичность файла. До этого параметры не согласованы."},
+    {"id": 82, "from": "alina@stockhouse.test", "to": ["roman@orbitworks.test", "vera@atelier.test"], "subject": "Комплектация приостановлена", "body": "Коробки готовы, но склад не начинает сборку без согласованного комплекта маркировки и полученного файла основной этикетки."},
+    {"id": 83, "duplicate_of": 13, "from": "dmitri@orbitworks.test", "to": ["vera@atelier.test", "roman@orbitworks.test"], "subject": "Re: Выгрузка карточек для двух наборов", "body": "Переотправляю исходную выгрузку из каталога, чтобы ссылка на приложение не потерялась.", "in_reply_to": 8, "references": [8], "attachments": ["catalog-v1.csv"]}
+  ]
+}
