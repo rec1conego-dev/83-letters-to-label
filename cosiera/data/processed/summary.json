@@ -1,0 +1,65 @@
+{
+  "dataset": "synthetic_training_v1",
+  "grouped": false,
+  "unlinked_evidence_count": 0,
+  "eml_files_total": 83,
+  "unique_emails": 82,
+  "byte_duplicates": [
+    {
+      "file": "083.eml",
+      "duplicate_of": "013.eml",
+      "sha256": "741067991a14622b9935cede0a9a6e06dc7bb2edc0dd52b8fbd70c8af51b7447"
+    }
+  ],
+  "missing_message_id": [
+    "074.eml"
+  ],
+  "message_id_conflicts": [
+    {
+      "message_id": "<collision-77@vendors.test>",
+      "files": [
+        "033.eml",
+        "034.eml"
+      ],
+      "mail_ids": [
+        33,
+        34
+      ],
+      "status": "requires_manual_adjudication"
+    },
+    {
+      "message_id": "<reused-note@supplylane.test>",
+      "files": [
+        "075.eml",
+        "076.eml"
+      ],
+      "mail_ids": [
+        75,
+        76
+      ],
+      "status": "requires_manual_adjudication"
+    }
+  ],
+  "attachment_parts": 17,
+  "unique_attachments": 9,
+  "emails_with_attachments": 17,
+  "emails_with_attachments_pct": 20.73,
+  "groups": {
+    "Текущий набор": 44,
+    "Прочее": 36,
+    "Другой набор": 2
+  },
+  "stages": {
+    "Уточнение ТЗ": 46,
+    "Постановка задачи": 1,
+    "Обсуждение макета": 6,
+    "Прочее": 29
+  },
+  "requirements_total": 52,
+  "requirements_by_status": {
+    "Есть расхождение": 2,
+    "Подтверждено": 10,
+    "Нет подтверждения": 40
+  },
+  "open_questions_total": 42
+}

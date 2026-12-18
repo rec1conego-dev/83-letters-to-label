@@ -1,0 +1,91 @@
+[
+  {
+    "filename": "print-capabilities.txt",
+    "content_type": "text/plain",
+    "size_bytes": 177,
+    "sha256": "cb7bb617d32b758e1c68d31612efb74134056ea0a4df5dba6917f9b06990375b",
+    "mail_ids": [
+      6
+    ]
+  },
+  {
+    "filename": "catalog-v1.csv",
+    "content_type": "text/csv",
+    "size_bytes": 546,
+    "sha256": "50f309ea490acef0065b51ad686257383702ef881986d61f7c3317697ded3841",
+    "mail_ids": [
+      8,
+      13,
+      49
+    ]
+  },
+  {
+    "filename": "name-proposals.txt",
+    "content_type": "text/plain",
+    "size_bytes": 131,
+    "sha256": "8df500610db14e0294fd26f3f38657e347c8325d5a02911d9afbd10e7da5ac52",
+    "mail_ids": [
+      17,
+      41
+    ]
+  },
+  {
+    "filename": "carton-spec.csv",
+    "content_type": "text/csv",
+    "size_bytes": 108,
+    "sha256": "a2f23cdb36b62f0e45671ea7de8bc8e84c735da87497c951cb7ea8c80aecc516",
+    "mail_ids": [
+      21,
+      57
+    ]
+  },
+  {
+    "filename": "origin-note.txt",
+    "content_type": "text/plain",
+    "size_bytes": 293,
+    "sha256": "d73651a65fc43045c44f2dc731fe1b3909fb57ad53c54e192067d7623e8bbb8d",
+    "mail_ids": [
+      28,
+      30,
+      37
+    ]
+  },
+  {
+    "filename": "component-labels.csv",
+    "content_type": "text/csv",
+    "size_bytes": 570,
+    "sha256": "b6c600a4f6c2deba75a9a1cafd6ae695120e5c26ab6ed5aaad38efde7540dc7f",
+    "mail_ids": [
+      36,
+      70,
+      74
+    ]
+  },
+  {
+    "filename": "lot-template.txt",
+    "content_type": "text/plain",
+    "size_bytes": 180,
+    "sha256": "5142825a813f2fe6dd531c1e99875a8f58421a5fd724d53b58a2785e7f7ba752",
+    "mail_ids": [
+      45
+    ]
+  },
+  {
+    "filename": "marking-stock.csv",
+    "content_type": "text/csv",
+    "size_bytes": 154,
+    "sha256": "5b403cc6653f439b142db75b488a105a00ce634eac73344dbf013663deca4206",
+    "mail_ids": [
+      50
+    ]
+  },
+  {
+    "filename": "other-kit.csv",
+    "content_type": "text/csv",
+    "size_bytes": 117,
+    "sha256": "d6caf78c6ef3059973e3c161ae83cb6197ead437197ce987d99ee1ff900f1f06",
+    "mail_ids": [
+      60
+    ]
+  }
+]

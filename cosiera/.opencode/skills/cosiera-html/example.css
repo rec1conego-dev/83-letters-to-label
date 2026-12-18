@@ -1,0 +1,49 @@
+@import url("tokens.css");
+@font-face{font-family:Inter;src:url("Inter-variable.ttf") format("truetype");font-weight:100 900;font-display:swap}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--c-bg);color:var(--c-text);font:var(--fs-body)/var(--lh-body) var(--font);margin:0;overflow-wrap:anywhere}
+main{width:min(92%,1080px);margin:4vw auto 10vh}
+#cover,#versions,.exchange{display:grid;grid-template-columns:1.35fr 1fr;gap:4%;align-items:center}
+#cover{background:var(--c-sky);color:var(--c-on-sky);padding:5%}
+#cover svg{width:100%}
+h1,h2,h3{letter-spacing:var(--ls-display);line-height:var(--lh-tight);text-wrap:balance}
+h1{font-size:var(--fs-display);margin:.5em 0}
+h2,h3{font-size:var(--fs-h1);margin:var(--section-gap) 0 32px}
+p{text-wrap:pretty}
+#versions,details{border-top:1px solid var(--c-line);padding:24px 0}
+.sky,a{color:var(--c-sky)}
+.exchange>div+div{font-size:var(--fs-lead)}
+button,summary{font:inherit;cursor:pointer}
+button{border:1px solid currentColor;color:inherit;background:transparent;border-radius:var(--r-pill);padding:8px 14px;min-height:44px;font-size:15px}
+button[aria-pressed=true]{background:var(--c-sky);color:var(--c-on-sky)}
+.btn{background:var(--c-lime);color:var(--c-on-lime);font-weight:650}
+:focus-visible{outline:3px solid var(--c-lime);outline-offset:3px}
+@media(max-width:760px){
+  #cover,#versions,.exchange{grid-template-columns:1fr;gap:8px}
+  #cover svg{width:52%;margin:auto}
+  #workflow #route div{flex-direction:column;align-items:flex-start;flex-shrink:0}
+  #workflow .trail{display:flex;align-items:center}
+  #workflow #route svg{width:65%}
+}
+#workflow .branches{display:grid;grid-template-columns:repeat(3,1fr);text-align:center;position:relative;margin:48px 0}
+#workflow>h2{text-align:center}
+#cover p,#demo-body{text-wrap:balance}
+#workflow .branches:before{content:"";position:absolute;left:16.667%;right:16.667%;top:-22px;height:16px;border:1px solid var(--c-sky);border-bottom:none;border-radius:12px 12px 0 0}
+#workflow .branches:after{content:"";position:absolute;left:50%;top:-40px;height:34px;border-left:1px solid var(--c-sky)}
+#workflow .branches b{display:block;color:var(--c-sky);font-size:clamp(28px,4vw,54px)}
+#workflow .branches span{font-size:14px;padding:0 4px}
+#workflow .trail{background:#304ab9;padding:5%;border-radius:20px;margin-bottom:48px}
+#workflow .trail svg{display:block;width:100%;margin:auto}
+#workflow .trail div,#workflow .tools,#workflow .line{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+#workflow .trail div{font-size:clamp(12px,2vw,17px)}
+#workflow .mail{background:#edf1fa;color:#10121b;padding:clamp(15px,3vw,34px);border-radius:18px}
+#workflow .line{border-bottom:1px solid #bec5d0;padding:12px 0}
+#workflow .mail button:focus-visible{outline-color:#315fcd}
+#workflow .mail output{display:block;min-height:1.6em;font-size:15px}
+#workflow .tools{justify-content:flex-start}
+#workflow .canvas{margin:18px 0;overflow:auto;background:#17171b}
+#workflow .canvas.full{max-height:70vh}
+#workflow .canvas:not(.full) img{max-height:70vh}
+#workflow .canvas img{display:block;width:auto;max-width:100%;height:auto;margin:auto}
+#workflow .canvas.full img{max-width:none}
+#workflow .canvas [hidden]{display:none}

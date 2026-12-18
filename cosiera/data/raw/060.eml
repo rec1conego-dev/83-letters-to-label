@@ -1,0 +1,29 @@
+From: max@paperworks.test
+To: vera@atelier.test
+Date: Fri, 05 Mar 2027 09:00:00 +0000
+Message-ID: <fiction-060@letters.orbitworks.test>
+Subject: =?utf-8?b?0KHQstC10YDQutCwINC+0LHQvtGA0YPQtNC+0LLQsNC90LjRjyDQtNGA?=
+ =?utf-8?b?0YPQs9C+0LPQviDRg9GH0LDRgdGC0LrQsA==?=
+MIME-Version: 1.0
+Content-Type: multipart/mixed;
+ boundary="=_fiction_87d7447b2db51716bb30f3fbe3c95ca1"
+
+--=_fiction_87d7447b2db51716bb30f3fbe3c95ca1
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: base64
+
+0KMg0LTRgNGD0LPQvtCz0L4g0YPRh9Cw0YHRgtC60LAg0YjQuNGA0LjQvdCwINC/0L7QtNCw0YfQ
+uCDQvtGC0LvQuNGH0LDQtdGC0YHRjy4g0J3QtSDQv9C10YDQtdC90L7RgdC40YLQtSDQtdCz0L4g
+0L/RgNC+0LHRgyDQvdCwINCy0LDRiCDQt9Cw0LrQsNC3Lg0K
+
+--=_fiction_87d7447b2db51716bb30f3fbe3c95ca1
+Content-Type: text/csv
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="other-kit.csv"
+MIME-Version: 1.0
+
+a2l0LHByb2R1Y3QsdHJpYWxfc2l6ZSxwcmludF9ub3RlCktJVC1NT1NTLTIwNCxNb3Nzd2F5IHRy
+YXZlbCBwYWlyLDY0IG1tLHRyaWFsIG9ubHk7IG5vdCBhcHBsaWNhYmxlIHRvIEtJVC1PUkJJVC03
+MzEK
+
+--=_fiction_87d7447b2db51716bb30f3fbe3c95ca1--

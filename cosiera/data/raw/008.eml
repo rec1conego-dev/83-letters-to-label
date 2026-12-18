@@ -1,0 +1,37 @@
+From: dmitri@orbitworks.test
+To: vera@atelier.test, nina@orbitworks.test
+Date: Tue, 12 Jan 2027 09:00:00 +0000
+Message-ID: <fiction-008@letters.orbitworks.test>
+Subject: =?utf-8?b?0JLRi9Cz0YDRg9C30LrQsCDQutCw0YDRgtC+0YfQtdC6INC00LvRjyA=?=
+ =?utf-8?b?0LTQstGD0YUg0L3QsNCx0L7RgNC+0LI=?=
+MIME-Version: 1.0
+Content-Type: multipart/mixed;
+ boundary="=_fiction_6ed025913769aef050ba5d75ce7b4de9"
+
+--=_fiction_6ed025913769aef050ba5d75ce7b4de9
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: base64
+
+0JLQviDQstC70L7QttC10L3QuNC4INC/0LXRgNCy0LDRjyDQstGL0LPRgNGD0LfQutCwLiDQodGC
+0YDQvtC60LggS0lULU9SQklULTczMSDQuCBLSVQtTU9TUy0yMDQg0L7RgtC90L7RgdGP0YLRgdGP
+INC6INGA0LDQt9C90YvQvCDQutC+0LzQv9C70LXQutGC0LDQvDsg0L3QtSDQv9C10YDQtdC90L7R
+gdC40YLQtSDQv9Cw0YDQsNC80LXRgtGA0YsgTU9TUyDQvdCwIE9SQklULg0K
+
+--=_fiction_6ed025913769aef050ba5d75ce7b4de9
+Content-Type: text/csv
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="catalog-v1.csv"
+MIME-Version: 1.0
+
+b2JqZWN0LGNvbXBvbmVudCxuYW1lLHZvbHVtZSxvcmlnaW4sbWFudWZhY3R1cmVyLGNtLGJhcmNv
+ZGUKS0lULU9SQklULTczMSwsTWFyZWxpYXgg0L3QsNCx0L7RgDog0LTRg9GN0YIg0Lgg0YLRgNC4
+INC80LDRgdC60LgsLCwsLFNJTS1LNzMxCk9SQi1TSC0xMSxTSC0xMSxNYXJlbGlheCBTaGluZSBX
+YXNoLDI1MCBtbCxJdGFseSxPcmJlbGluIExhYnMsWWVzLFNJTS1QMDExCk9SQi1DRC0xMixDRC0x
+MixNYXJlbGlheCBTb2Z0IFJpbnNlLDIwMCBtbCxJdGFseSxPcmJlbGluIExhYnMsWWVzLFNJTS1Q
+MDEyCk9SQi1NSy0yMSxNSy0yMSxNYXJlbGlheCBNYXNrIEEsMTUgbWwsRnJhbmNlLE1haXNvbiBW
+aXJlbCxObyxTSU0tUDAyMQpPUkItTUstMjIsTUstMjIsTWFyZWxpYXggTWFzayBCLDE1IG1sLEZy
+YW5jZSxNYWlzb24gVmlyZWwsTm8sU0lNLVAwMjIKT1JCLU1LLTIzLE1LLTIzLE1hcmVsaWF4IE1h
+c2sgQywxNSBtbCxGcmFuY2UsTWFpc29uIFZpcmVsLE5vLFNJTS1QMDIzCktJVC1NT1NTLTIwNCws
+TW9zc3dheSB0cmF2ZWwgcGFpciwsLCwsU0lNLU0yMDQK
+
+--=_fiction_6ed025913769aef050ba5d75ce7b4de9--

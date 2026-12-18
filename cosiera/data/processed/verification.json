@@ -1,0 +1,334 @@
+{
+  "reference_schema_version": 1,
+  "reviewed_collisions": [
+    {
+      "mail_ids": [
+        33,
+        34
+      ],
+      "message_id": "<collision-77@vendors.test>",
+      "decision": "keep_separate",
+      "reviewer_role": "project_lead",
+      "reason": "Одинаковый Message-ID при разных датах и содержимом; это две отдельные отправки, зафиксированные вручную до подсчёта.",
+      "sources": [
+        {
+          "mail_id": 33,
+          "locator": "body",
+          "quote": "Нужен ли сегодня черновик вопросов владельцу?"
+        },
+        {
+          "mail_id": 34,
+          "locator": "body",
+          "quote": "Исправление: дату встречи перенесли на завтра."
+        }
+      ],
+      "files": [
+        "033.eml",
+        "034.eml"
+      ]
+    },
+    {
+      "mail_ids": [
+        75,
+        76
+      ],
+      "message_id": "<reused-note@supplylane.test>",
+      "decision": "keep_separate",
+      "reviewer_role": "project_lead",
+      "reason": "Ручная проверка отправителя, дат, темы и тел установила две разные отправки с ошибочно повторённым Message-ID.",
+      "sources": [
+        {
+          "mail_id": 75,
+          "locator": "body",
+          "quote": "адрес Bellaria указан как рабочая площадка"
+        },
+        {
+          "mail_id": 76,
+          "locator": "body",
+          "quote": "юридическое наименование остаётся Maison Virel"
+        }
+      ],
+      "files": [
+        "075.eml",
+        "076.eml"
+      ]
+    }
+  ],
+  "reference_sha256": "4944fa56ff51d4850cf3537e15dd7d26a31c3aeb83c1b6221984b865bf811bca",
+  "reference_total": 52,
+  "extracted_total": 52,
+  "exact_matches_count": 52,
+  "source_mismatches_count": 0,
+  "source_mismatches": [],
+  "match_definition": "Объект, поле, статус и значения. Покрытие эталонных источников проверено отдельно.",
+  "missing_count": 0,
+  "extra_count": 0,
+  "status_mismatches_count": 0,
+  "value_mismatches_count": 0,
+  "exact_matches": [
+    {
+      "object": "KIT-ORBIT-731",
+      "field": "Высота основной этикетки",
+      "status": "Нет подтверждения"
+    },
+    {
+      "object": "KIT-ORBIT-731",
+      "field": "Название на лицевой стороне",
+      "status": "Есть расхождение"
+    },
+    {
+      "object": "KIT-ORBIT-731",
+      "field": "Размещение INCI на общей этикетке",
+      "status": "Нет подтверждения"
+    },
+    {
+      "object": "KIT-ORBIT-731",
+      "field": "Состав комплекта",
+      "status": "Подтверждено"
+    },
+    {
+      "object": "KIT-ORBIT-731",
+      "field": "Ширина основной этикетки",
+      "status": "Нет подтверждения"
+    },
+    {
+      "object": "KIT-ORBIT-731",
+      "field": "Штрихкод набора",
+      "status": "Подтверждено"
+    },
+    {
+      "object": "ORB-CD-12",
+      "field": "INCI",
+      "status": "Нет подтверждения"
+    },
+    {
+      "object": "ORB-CD-12",
+      "field": "Адрес изготовителя",
+      "status": "Нет подтверждения"
+    },
+    {
+      "object": "ORB-CD-12",
+      "field": "Изготовитель",
+      "status": "Нет подтверждения"
+    },
+    {
+      "object": "ORB-CD-12",
+      "field": "Код маркировки",
+      "status": "Нет подтверждения"
+    },
+    {
+      "object": "ORB-CD-12",
+      "field": "Название компонента",
+      "status": "Нет подтверждения"
+    },
+    {
+      "object": "ORB-CD-12",
+      "field": "Номинальный объём",
+      "status": "Подтверждено"
+    },
+    {
+      "object": "ORB-CD-12",
+      "field": "Страна изготовления",
+      "status": "Нет подтверждения"
+    },
+    {
+      "object": "ORB-CD-12",
+      "field": "Штрихкод компонента",
+      "status": "Нет подтверждения"
+    },
+    {
+      "object": "ORB-MK-21",
+      "field": "INCI",
+      "status": "Нет подтверждения"
+    },
+    {
+      "object": "ORB-MK-21",
+      "field": "Адрес изготовителя",
+      "status": "Нет подтверждения"
+    },
+    {
+      "object": "ORB-MK-21",
+      "field": "Изготовитель",
+      "status": "Нет подтверждения"
+    },
+    {
+      "object": "ORB-MK-21",
+      "field": "Код маркировки",
+      "status": "Нет подтверждения"
+    },
+    {
+      "object": "ORB-MK-21",
+      "field": "Название компонента",
+      "status": "Нет подтверждения"
+    },
+    {
+      "object": "ORB-MK-21",
+      "field": "Номинальный объём",
+      "status": "Подтверждено"
+    },
+    {
+      "object": "ORB-MK-21",
+      "field": "Страна изготовления",
+      "status": "Подтверждено"
+    },
+    {
+      "object": "ORB-MK-21",
+      "field": "Штрихкод компонента",
+      "status": "Нет подтверждения"
+    },
+    {
+      "object": "ORB-MK-22",
+      "field": "INCI",
+      "status": "Нет подтверждения"
+    },
+    {
+      "object": "ORB-MK-22",
+      "field": "Адрес изготовителя",
+      "status": "Нет подтверждения"
+    },
+    {
+      "object": "ORB-MK-22",
+      "field": "Изготовитель",
+      "status": "Нет подтверждения"
+    },
+    {
+      "object": "ORB-MK-22",
+      "field": "Код маркировки",
+      "status": "Нет подтверждения"
+    },
+    {
+      "object": "ORB-MK-22",
+      "field": "Название компонента",
+      "status": "Нет подтверждения"
+    },
+    {
+      "object": "ORB-MK-22",
+      "field": "Номинальный объём",
+      "status": "Подтверждено"
+    },
+    {
+      "object": "ORB-MK-22",
+      "field": "Страна изготовления",
+      "status": "Подтверждено"
+    },
+    {
+      "object": "ORB-MK-22",
+      "field": "Штрихкод компонента",
+      "status": "Нет подтверждения"
+    },
+    {
+      "object": "ORB-MK-23",
+      "field": "INCI",
+      "status": "Нет подтверждения"
+    },
+    {
+      "object": "ORB-MK-23",
+      "field": "Адрес изготовителя",
+      "status": "Нет подтверждения"
+    },
+    {
+      "object": "ORB-MK-23",
+      "field": "Изготовитель",
+      "status": "Нет подтверждения"
+    },
+    {
+      "object": "ORB-MK-23",
+      "field": "Код маркировки",
+      "status": "Нет подтверждения"
+    },
+    {
+      "object": "ORB-MK-23",
+      "field": "Название компонента",
+      "status": "Нет подтверждения"
+    },
+    {
+      "object": "ORB-MK-23",
+      "field": "Номинальный объём",
+      "status": "Подтверждено"
+    },
+    {
+      "object": "ORB-MK-23",
+      "field": "Страна изготовления",
+      "status": "Подтверждено"
+    },
+    {
+      "object": "ORB-MK-23",
+      "field": "Штрихкод компонента",
+      "status": "Нет подтверждения"
+    },
+    {
+      "object": "ORB-SH-11",
+      "field": "INCI",
+      "status": "Нет подтверждения"
+    },
+    {
+      "object": "ORB-SH-11",
+      "field": "Адрес изготовителя",
+      "status": "Нет подтверждения"
+    },
+    {
+      "object": "ORB-SH-11",
+      "field": "Изготовитель",
+      "status": "Нет подтверждения"
+    },
+    {
+      "object": "ORB-SH-11",
+      "field": "Код маркировки",
+      "status": "Есть расхождение"
+    },
+    {
+      "object": "ORB-SH-11",
+      "field": "Название компонента",
+      "status": "Нет подтверждения"
+    },
+    {
+      "object": "ORB-SH-11",
+      "field": "Номинальный объём",
+      "status": "Подтверждено"
+    },
+    {
+      "object": "ORB-SH-11",
+      "field": "Страна изготовления",
+      "status": "Нет подтверждения"
+    },
+    {
+      "object": "ORB-SH-11",
+      "field": "Штрихкод компонента",
+      "status": "Нет подтверждения"
+    },
+    {
+      "object": "Короб",
+      "field": "Код материала",
+      "status": "Нет подтверждения"
+    },
+    {
+      "object": "Основная этикетка",
+      "field": "Материал и клеевой слой",
+      "status": "Нет подтверждения"
+    },
+    {
+      "object": "Основная этикетка",
+      "field": "Принтер",
+      "status": "Нет подтверждения"
+    },
+    {
+      "object": "Основная этикетка",
+      "field": "Тираж",
+      "status": "Нет подтверждения"
+    },
+    {
+      "object": "Основная этикетка",
+      "field": "Формат исходника",
+      "status": "Нет подтверждения"
+    },
+    {
+      "object": "Переменные данные",
+      "field": "Применимость шаблона к ORBIT",
+      "status": "Нет подтверждения"
+    }
+  ],
+  "missing": [],
+  "extra": [],
+  "status_mismatches": [],
+  "value_mismatches": []
+}
